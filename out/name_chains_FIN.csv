@@ -1,0 +1,9 @@
+A,B,n,lag_median,lag_p25,lag_p75,projects,reverse_n,direction,A_name,B_name
+71,45,197,347.0,217.0,592.0,73,87,2.25,architecture & engineering design,construction works
+45,71,87,266.0,149.5,456.0,39,197,0.4444444444444444,construction works,architecture & engineering design
+71,34,18,157.5,57.5,204.75,6,4,3.8,architecture & engineering design,vehicles
+31,45,18,232.0,179.5,739.0,9,1,9.5,electrical equipment & lighting,construction works
+90,45,16,147.5,69.75,306.5,9,6,2.4285714285714284,waste & cleaning,construction works
+45,39,15,351.0,168.5,403.0,8,3,4.0,construction works,furniture & interiors
+60,90,14,301.5,155.75,479.75,8,7,1.875,transport,waste & cleaning
+71,90,11,356.0,329.0,358.0,6,2,4.0,architecture & engineering design,waste & cleaning

@@ -1,0 +1,26 @@
+a_cpv2,b_cpv2,projects,buyers,lag_median,lag_p25,lag_p75,backward,directionality,a_label,b_label
+31,45,12,8,267.5,173.75,606.75,2,4.333333333333333,electrical & lighting,construction works
+60,79,6,4,212.0,133.75,270.0,1,3.5,transport,business services & consulting
+42,45,5,5,235.0,171.0,258.0,1,3.0,industrial & kitchen machinery,construction works
+72,48,7,7,227.0,113.0,942.0,2,2.6666666666666665,IT services,software
+42,31,10,5,199.5,91.25,408.0,4,2.2,industrial & kitchen machinery,electrical & lighting
+70,45,7,7,628.0,467.5,657.5,3,2.0,real estate,construction works
+45,50,5,4,530.0,116.0,844.0,2,2.0,construction works,repair & maintenance
+60,90,10,2,496.5,198.5,715.75,5,1.8333333333333333,transport,"waste, cleaning & environment"
+71,90,8,6,358.0,275.0,672.0,4,1.8,architecture & engineering,"waste, cleaning & environment"
+45,44,6,6,340.0,160.0,512.5,3,1.75,construction works,construction materials
+71,45,88,36,371.0,178.5,532.5,51,1.7115384615384615,architecture & engineering,construction works
+45,39,10,10,393.5,220.5,527.75,6,1.5714285714285714,construction works,furniture & interiors
+45,60,8,6,299.5,213.25,620.25,5,1.5,construction works,transport
+71,34,5,4,185.0,120.0,521.0,3,1.5,architecture & engineering,vehicles
+79,71,5,5,235.0,228.0,325.0,3,1.5,business services & consulting,architecture & engineering
+71,50,6,5,380.0,255.75,470.5,4,1.4,architecture & engineering,repair & maintenance
+90,45,12,11,313.0,169.5,651.0,9,1.3,"waste, cleaning & environment",construction works
+50,34,5,5,321.0,144.0,385.0,4,1.2,repair & maintenance,vehicles
+60,71,6,6,266.0,119.75,431.75,5,1.1666666666666667,transport,architecture & engineering
+71,60,5,4,391.0,182.0,455.0,6,0.8571428571428571,architecture & engineering,transport
+45,90,9,7,395.0,329.0,857.0,12,0.7692307692307693,construction works,"waste, cleaning & environment"
+60,45,5,4,392.0,167.0,606.0,8,0.6666666666666666,transport,construction works
+39,45,6,5,467.5,201.5,749.25,10,0.6363636363636364,furniture & interiors,construction works
+45,71,51,19,284.0,168.0,482.5,88,0.5842696629213483,construction works,architecture & engineering
+90,60,5,2,299.0,223.0,432.0,10,0.5454545454545454,"waste, cleaning & environment",transport

@@ -1,0 +1,12 @@
+# raw and cached data: reproduce with fetch_ted.py
+data/
+__pycache__/
+*.pyc
+out/*.log
+# derived from Viran's gated Hugging Face dataset: not redistributed (accept its terms and rerun ted_to_national.py / docs_playbook.py)
+out/ted_to_national.csv
+out/docs_separate_FI.csv
+# pickled intermediate results
+out/*.pkl
+# early loose-matching run, superseded by run_all.py
+out/expiry_backtest_FIN.csv

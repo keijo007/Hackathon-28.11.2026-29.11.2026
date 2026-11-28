@@ -1,0 +1,70 @@
+[
+ {
+  "country": "NOR",
+  "notices": {
+   "cn": 22872,
+   "can": 10435,
+   "pin": 3935,
+   "mod": 1421
+  },
+  "chains": [
+   {
+    "rule": "71 -> 45",
+    "precursors": 110,
+    "followed_2y": 23,
+    "precision_2y": 0.209,
+    "projects": 32,
+    "buyers": 19,
+    "lag_median": 345.0,
+    "lag_p25": 233.0,
+    "lag_p75": 519.0
+   },
+   {
+    "rule": "45 -> 39/32/38/33/37/42",
+    "precursors": 400,
+    "followed_2y": 15,
+    "precision_2y": 0.038,
+    "projects": 15,
+    "buyers": 12,
+    "lag_median": 515.0,
+    "lag_p25": 274.0,
+    "lag_p75": 696.0
+   },
+   {
+    "rule": "72 -> 48",
+    "precursors": 96,
+    "followed_2y": 0,
+    "precision_2y": 0.0,
+    "projects": 1,
+    "buyers": 1,
+    "lag_median": 118.0,
+    "lag_p25": 118.0,
+    "lag_p75": 118.0
+   }
+  ],
+  "chain_radar_open": 804,
+  "failed": {
+   "n_failed": 1245,
+   "rate_failed": 0.549,
+   "n_control": 6547,
+   "rate_control": 0.116,
+   "lag_median": 18.0
+  },
+  "pin": {
+   "n": 1297,
+   "after": 0.478,
+   "before": 0.137,
+   "lift": 3.483
+  },
+  "expiry": {
+   "calls_2026": 5520,
+   "on_clock": 145,
+   "share": 0.026,
+   "warning_median": 489.0,
+   "warning_p25": 249.0,
+   "warning_p75": 651.0,
+   "end_known_share": 0.621
+  },
+  "single_bid_share": 0.208
+ }
+]
