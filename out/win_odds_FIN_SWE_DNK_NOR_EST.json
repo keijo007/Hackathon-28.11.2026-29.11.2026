@@ -1,0 +1,190 @@
+{
+ "countries": [
+  "FIN",
+  "SWE",
+  "DNK",
+  "NOR",
+  "EST"
+ ],
+ "split": "2025-12-01",
+ "pairs": 5456,
+ "train": 2458,
+ "test": 2998,
+ "rewin_rate_all": 0.218,
+ "rewin_by_country": {
+  "DNK": 0.19,
+  "EST": 0.324,
+  "FIN": 0.227,
+  "NOR": 0.177,
+  "SWE": 0.15
+ },
+ "test_auc": 0.655,
+ "test_auc_baseline_country_only": 0.61,
+ "coefficients": {
+  "intercept": -1.705,
+  "prev_single_bid": 0.622,
+  "few_bids": 0.016,
+  "many_bids": -0.058,
+  "bids_unknown": -0.057,
+  "buyer_rewin_rate": 0.656,
+  "no_history": 0.306,
+  "multi_winner": -0.586,
+  "framework": -0.356,
+  "log_value": 0.087,
+  "value_unknown": 0.341,
+  "c_SWE": -0.407,
+  "c_DNK": -0.484,
+  "c_NOR": -0.434,
+  "c_EST": 0.476
+ },
+ "calibration_test": [
+  {
+   "bin": "(0.0, 0.2]",
+   "n": 1561,
+   "predicted": 0.14,
+   "actual": 0.147
+  },
+  {
+   "bin": "(0.2, 0.4]",
+   "n": 1286,
+   "predicted": 0.264,
+   "actual": 0.25
+  },
+  {
+   "bin": "(0.4, 0.6]",
+   "n": 148,
+   "predicted": 0.472,
+   "actual": 0.628
+  },
+  {
+   "bin": "(0.6, 0.8]",
+   "n": 3,
+   "predicted": 0.629,
+   "actual": 0.667
+  }
+ ],
+ "buckets": [
+  {
+   "bucket": "all pairs",
+   "pairs": 5456,
+   "rewin_rate": 0.218
+  },
+  {
+   "bucket": "one winner both rounds",
+   "pairs": 3193,
+   "rewin_rate": 0.246
+  },
+  {
+   "bucket": "several winners (framework)",
+   "pairs": 2263,
+   "rewin_rate": 0.179
+  },
+  {
+   "bucket": "previous round: single bid",
+   "pairs": 945,
+   "rewin_rate": 0.369
+  },
+  {
+   "bucket": "previous round: 2-4 bids",
+   "pairs": 1695,
+   "rewin_rate": 0.217
+  },
+  {
+   "bucket": "previous round: 5+ bids",
+   "pairs": 1121,
+   "rewin_rate": 0.143
+  },
+  {
+   "bucket": "buyer usually gets <=2 bids",
+   "pairs": 1849,
+   "rewin_rate": 0.279
+  },
+  {
+   "bucket": "buyer usually gets 5+ bids",
+   "pairs": 719,
+   "rewin_rate": 0.159
+  },
+  {
+   "bucket": "buyer's earlier rounds: incumbent always lost",
+   "pairs": 933,
+   "rewin_rate": 0.181
+  },
+  {
+   "bucket": "buyer's earlier rounds: incumbent won at least half",
+   "pairs": 440,
+   "rewin_rate": 0.368
+  },
+  {
+   "bucket": "first round we see for this buyer",
+   "pairs": 830,
+   "rewin_rate": 0.212
+  },
+  {
+   "bucket": "CPV 33",
+   "pairs": 483,
+   "rewin_rate": 0.294
+  },
+  {
+   "bucket": "CPV 34",
+   "pairs": 193,
+   "rewin_rate": 0.337
+  },
+  {
+   "bucket": "CPV 38",
+   "pairs": 118,
+   "rewin_rate": 0.246
+  },
+  {
+   "bucket": "CPV 45",
+   "pairs": 542,
+   "rewin_rate": 0.192
+  },
+  {
+   "bucket": "CPV 50",
+   "pairs": 180,
+   "rewin_rate": 0.167
+  },
+  {
+   "bucket": "CPV 60",
+   "pairs": 931,
+   "rewin_rate": 0.245
+  },
+  {
+   "bucket": "CPV 71",
+   "pairs": 623,
+   "rewin_rate": 0.101
+  },
+  {
+   "bucket": "CPV 72",
+   "pairs": 306,
+   "rewin_rate": 0.183
+  },
+  {
+   "bucket": "CPV 77",
+   "pairs": 130,
+   "rewin_rate": 0.162
+  },
+  {
+   "bucket": "CPV 79",
+   "pairs": 180,
+   "rewin_rate": 0.178
+  },
+  {
+   "bucket": "CPV 80",
+   "pairs": 155,
+   "rewin_rate": 0.187
+  },
+  {
+   "bucket": "CPV 85",
+   "pairs": 346,
+   "rewin_rate": 0.118
+  },
+  {
+   "bucket": "CPV 90",
+   "pairs": 285,
+   "rewin_rate": 0.221
+  }
+ ],
+ "due_18m": 13167,
+ "due_18m_challenger_ge_50pct": 12972
+}

@@ -1,0 +1,42 @@
+{
+ "all buyers": [
+  {
+   "density": "1",
+   "projects": 915,
+   "came_true": 14.4,
+   "placebo": 1.9
+  },
+  {
+   "density": "2",
+   "projects": 128,
+   "came_true": 27.3,
+   "placebo": 1.6
+  },
+  {
+   "density": "3+",
+   "projects": 73,
+   "came_true": 46.6,
+   "placebo": 11.0
+  }
+ ],
+ "without road and rail agencies": [
+  {
+   "density": "1",
+   "projects": 683,
+   "came_true": 13.3,
+   "placebo": 0.9
+  },
+  {
+   "density": "2",
+   "projects": 87,
+   "came_true": 23.0,
+   "placebo": 0.0
+  },
+  {
+   "density": "3+",
+   "projects": 44,
+   "came_true": 31.8,
+   "placebo": 0.0
+  }
+ ]
+}

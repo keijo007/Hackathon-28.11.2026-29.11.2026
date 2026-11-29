@@ -1,0 +1,307 @@
+{
+ "FIN": {
+  "chains": {
+   "mode": "fixed",
+   "rules_pre_cutoff": [
+    "construction works -> furniture & interiors: 6 projects, 2 reverse, lag 164-371 d",
+    "construction works -> AV & telecom equipment: 1 projects, 0 reverse, lag 455-455 d",
+    "construction works -> sports & play equipment: 1 projects, 0 reverse, lag 152-152 d",
+    "IT services -> software: 3 projects, 2 reverse, lag 67-150 d",
+    "architecture & engineering -> construction works: 41 projects, 31 reverse, lag 125-446 d"
+   ],
+   "n": 883,
+   "hits": 46,
+   "precision": 0.052,
+   "placebo": 0.0023,
+   "in_window": 38,
+   "median_days_after_cutoff": 111.5,
+   "median_warning": 404.0,
+   "target_calls": 1877,
+   "coverage": 0.023,
+   "by_rule": {
+    "IT services -> software": {
+     "n": 244,
+     "hits": 2,
+     "precision": 0.008,
+     "placebo": 0.0,
+     "in_window": 1,
+     "median_days_after_cutoff": 164.5,
+     "median_warning": 197.0
+    },
+    "architecture & engineering -> construction works": {
+     "n": 206,
+     "hits": 38,
+     "precision": 0.184,
+     "placebo": 0.0049,
+     "in_window": 33,
+     "median_days_after_cutoff": 106.0,
+     "median_warning": 413.0
+    },
+    "construction works -> AV & telecom equipment/medical equipment/sports & play equipment/lab & measuring instruments/furniture & interiors/industrial & kitchen machinery": {
+     "n": 433,
+     "hits": 6,
+     "precision": 0.014,
+     "placebo": 0.0023,
+     "in_window": 4,
+     "median_days_after_cutoff": 193.5,
+     "median_warning": 390.0
+    }
+   }
+  },
+  "clock": {
+   "due": 10,
+   "due_hit": 1,
+   "due_rate": 0.1,
+   "due_in_window": 1,
+   "due_in_window_rate": 0.1,
+   "not_due": 2141,
+   "not_due_rate": 0.099,
+   "lift": 1.01,
+   "median_days_after_cutoff": 129.0,
+   "median_warning": 575.0
+  }
+ },
+ "SWE": {
+  "chains": {
+   "mode": "fixed",
+   "rules_pre_cutoff": [
+    "construction works -> furniture & interiors: 3 projects, 0 reverse, lag 273-467 d",
+    "construction works -> medical equipment: 1 projects, 0 reverse, lag 476-476 d",
+    "IT services -> software: 1 projects, 0 reverse, lag 482-482 d",
+    "architecture & engineering -> construction works: 76 projects, 48 reverse, lag 213-402 d"
+   ],
+   "n": 1513,
+   "hits": 54,
+   "precision": 0.036,
+   "placebo": 0.0026,
+   "in_window": 28,
+   "median_days_after_cutoff": 176.0,
+   "median_warning": 448.5,
+   "target_calls": 3222,
+   "coverage": 0.017,
+   "by_rule": {
+    "IT services -> software": {
+     "n": 224,
+     "hits": 0,
+     "precision": 0.0,
+     "placebo": 0.0,
+     "in_window": 0,
+     "median_days_after_cutoff": null,
+     "median_warning": null
+    },
+    "architecture & engineering -> construction works": {
+     "n": 431,
+     "hits": 51,
+     "precision": 0.118,
+     "placebo": 0.0093,
+     "in_window": 27,
+     "median_days_after_cutoff": 176.0,
+     "median_warning": 455.0
+    },
+    "construction works -> AV & telecom equipment/medical equipment/sports & play equipment/lab & measuring instruments/furniture & interiors/industrial & kitchen machinery": {
+     "n": 858,
+     "hits": 3,
+     "precision": 0.003,
+     "placebo": 0.0,
+     "in_window": 1,
+     "median_days_after_cutoff": 121.0,
+     "median_warning": 214.0
+    }
+   }
+  },
+  "clock": {
+   "due": 31,
+   "due_hit": 6,
+   "due_rate": 0.194,
+   "due_in_window": 6,
+   "due_in_window_rate": 0.194,
+   "not_due": 5213,
+   "not_due_rate": 0.102,
+   "lift": 1.9,
+   "median_days_after_cutoff": 102.5,
+   "median_warning": 605.0
+  }
+ },
+ "DNK": {
+  "chains": {
+   "mode": "fixed",
+   "rules_pre_cutoff": [
+    "architecture & engineering -> construction works: 17 projects, 4 reverse, lag 286-419 d",
+    "construction works -> furniture & interiors: 1 projects, 0 reverse, lag 360-360 d"
+   ],
+   "n": 717,
+   "hits": 34,
+   "precision": 0.047,
+   "placebo": 0.0014,
+   "in_window": 17,
+   "median_days_after_cutoff": 174.0,
+   "median_warning": 496.0,
+   "target_calls": 1001,
+   "coverage": 0.034,
+   "by_rule": {
+    "IT services -> software": {
+     "n": 102,
+     "hits": 0,
+     "precision": 0.0,
+     "placebo": 0.0,
+     "in_window": 0,
+     "median_days_after_cutoff": null,
+     "median_warning": null
+    },
+    "architecture & engineering -> construction works": {
+     "n": 231,
+     "hits": 33,
+     "precision": 0.143,
+     "placebo": 0.0043,
+     "in_window": 16,
+     "median_days_after_cutoff": 176.0,
+     "median_warning": 495.0
+    },
+    "construction works -> AV & telecom equipment/medical equipment/sports & play equipment/lab & measuring instruments/furniture & interiors/industrial & kitchen machinery": {
+     "n": 384,
+     "hits": 1,
+     "precision": 0.003,
+     "placebo": 0.0,
+     "in_window": 1,
+     "median_days_after_cutoff": 99.0,
+     "median_warning": 596.0
+    }
+   }
+  },
+  "clock": {
+   "due": 4,
+   "due_hit": 0,
+   "due_rate": 0.0,
+   "due_in_window": 0,
+   "due_in_window_rate": 0.0,
+   "not_due": 2466,
+   "not_due_rate": 0.092,
+   "lift": 0.0,
+   "median_days_after_cutoff": null,
+   "median_warning": null
+  }
+ },
+ "NOR": {
+  "chains": {
+   "mode": "fixed",
+   "rules_pre_cutoff": [
+    "construction works -> AV & telecom equipment: 1 projects, 0 reverse, lag 63-63 d",
+    "construction works -> medical equipment: 1 projects, 0 reverse, lag 439-439 d",
+    "construction works -> furniture & interiors: 4 projects, 2 reverse, lag 303-368 d",
+    "construction works -> industrial & kitchen machinery: 2 projects, 1 reverse, lag 568-648 d",
+    "architecture & engineering -> construction works: 17 projects, 18 reverse, lag 139-375 d",
+    "IT services -> software: 1 projects, 3 reverse, lag 118-118 d"
+   ],
+   "n": 710,
+   "hits": 21,
+   "precision": 0.03,
+   "placebo": 0.0028,
+   "in_window": 10,
+   "median_days_after_cutoff": 158.0,
+   "median_warning": 524.0,
+   "target_calls": 1631,
+   "coverage": 0.013,
+   "by_rule": {
+    "IT services -> software": {
+     "n": 125,
+     "hits": 3,
+     "precision": 0.024,
+     "placebo": 0.0,
+     "in_window": 3,
+     "median_days_after_cutoff": 281.0,
+     "median_warning": 594.0
+    },
+    "architecture & engineering -> construction works": {
+     "n": 149,
+     "hits": 10,
+     "precision": 0.067,
+     "placebo": 0.0,
+     "in_window": 4,
+     "median_days_after_cutoff": 124.5,
+     "median_warning": 470.5
+    },
+    "construction works -> AV & telecom equipment/medical equipment/sports & play equipment/lab & measuring instruments/furniture & interiors/industrial & kitchen machinery": {
+     "n": 436,
+     "hits": 8,
+     "precision": 0.018,
+     "placebo": 0.0046,
+     "in_window": 3,
+     "median_days_after_cutoff": 194.5,
+     "median_warning": 629.5
+    }
+   }
+  },
+  "clock": {
+   "due": 10,
+   "due_hit": 2,
+   "due_rate": 0.2,
+   "due_in_window": 2,
+   "due_in_window_rate": 0.2,
+   "not_due": 946,
+   "not_due_rate": 0.163,
+   "lift": 1.23,
+   "median_days_after_cutoff": 80.0,
+   "median_warning": 328.5
+  }
+ },
+ "EST": {
+  "chains": {
+   "mode": "fixed",
+   "rules_pre_cutoff": [
+    "construction works -> furniture & interiors: 6 projects, 1 reverse, lag 226-389 d",
+    "IT services -> software: 2 projects, 0 reverse, lag 151-187 d",
+    "architecture & engineering -> construction works: 18 projects, 10 reverse, lag 192-476 d"
+   ],
+   "n": 341,
+   "hits": 17,
+   "precision": 0.05,
+   "placebo": 0.0,
+   "in_window": 8,
+   "median_days_after_cutoff": 158.0,
+   "median_warning": 540.0,
+   "target_calls": 745,
+   "coverage": 0.023,
+   "by_rule": {
+    "IT services -> software": {
+     "n": 148,
+     "hits": 1,
+     "precision": 0.007,
+     "placebo": 0.0,
+     "in_window": 1,
+     "median_days_after_cutoff": 98.0,
+     "median_warning": 615.0
+    },
+    "architecture & engineering -> construction works": {
+     "n": 99,
+     "hits": 7,
+     "precision": 0.071,
+     "placebo": 0.0,
+     "in_window": 3,
+     "median_days_after_cutoff": 205.0,
+     "median_warning": 623.0
+    },
+    "construction works -> AV & telecom equipment/medical equipment/sports & play equipment/lab & measuring instruments/furniture & interiors/industrial & kitchen machinery": {
+     "n": 94,
+     "hits": 9,
+     "precision": 0.096,
+     "placebo": 0.0,
+     "in_window": 4,
+     "median_days_after_cutoff": 158.0,
+     "median_warning": 492.0
+    }
+   }
+  },
+  "clock": {
+   "due": 4,
+   "due_hit": 1,
+   "due_rate": 0.25,
+   "due_in_window": 1,
+   "due_in_window_rate": 0.25,
+   "not_due": 1056,
+   "not_due_rate": 0.17,
+   "lift": 1.47,
+   "median_days_after_cutoff": 78.0,
+   "median_warning": 175.0
+  }
+ }
+}

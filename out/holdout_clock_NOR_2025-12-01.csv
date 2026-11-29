@@ -1,0 +1,957 @@
+group,award_pub,award_date,buyer,title,cpv,est_end,end_basis,bids,hit,call_pub,call_date,call_title,in_window,days_after_cutoff,warning_days,country
+due,614016-2024,2024-10-11,UNIVERSITETET I BERGEN,"ANSK-24-0223 Framework agreement for keys, locks, fittings and material.",44000000,2026-08-30,stated end date,2.0,False,,,,False,,,NOR
+due,754088-2025,2025-11-13,SYKEHUSINNKJØP HF,Lorries for Oslo University Hospital.,34100000,2026-08-30,stated end date,,True,281106-2026,2026-04-24,Refrigeration services for Oslo University Hospital.,True,144.0,162.0,NOR
+due,659107-2024,2024-10-30,Åseral kommune,Ground and machine work,71500000,2026-08-30,stated end date,,False,,,,False,,,NOR
+due,481749-2024,2024-08-09,Øvre Romerike Innkjøpssamarbeid,Construction materials Nes municipality,44400000,2026-08-28,stated end date,1.0,True,840985-2025,2025-12-17,Construction materials Gjerdrum,True,16.0,495.0,NOR
+due,556990-2024,2024-09-17,Volda Kommune,Framework agreement iPad,30000000,2026-08-30,stated end date,6.0,False,,,,False,,,NOR
+due,319951-2024,2024-05-30,Oslo kommune v/ Utviklings- og kompetanseetaten,Medical consumables as well as a stand-by warehouse.,33000000,2026-08-30,stated end date,,False,,,,False,,,NOR
+due,660298-2024,2024-10-30,Åseral kommune,Framework agreement building engineering work (joinery services),50000000,2026-08-30,stated end date,,False,,,,False,,,NOR
+due,660891-2024,2024-10-30,Åseral kommune,Framework agreement electrician services,50000000,2026-08-30,stated end date,,False,,,,False,,,NOR
+due,423647-2025,2025-07-01,Bane NOR SF,Train parking in Mysen Rakkestad (HMR) - procurement of a consultant,71000000,2026-08-28,stated end date,,False,,,,False,,,NOR
+due,351223-2024,2024-06-13,Gran Kommune,"Tradesman services, framework agreement",50000000,2026-08-30,stated end date,,False,,,,False,,,NOR
+not_due,548859-2025,2025-08-22,Risør- og Tvedestrandsregionens Avfallsselskap AS (RTA),Collection and transport of sludge,90513600,2032-08-19,start + duration,,False,,,,False,,,NOR
+not_due,327753-2025,2025-05-21,Universitetet i Sørøst-Norge (USN),Liquid nitrogen for the MST laboratory at campus Vestfold,24111800,2029-05-18,stated end date,2.0,False,,,,False,,,NOR
+not_due,243432-2024,2024-04-24,VESTLAND FYLKESKOMMUNE SKYSS,Operation of the ferry service Breistein-Valestrand,60000000,2028-12-31,stated end date,,False,,,,False,,,NOR
+not_due,355589-2025,2025-06-03,Direktoratet for medisinske produkter,Cleaning services for the Norwegian Directorate for Medical Products in Oslo.,90919000,2029-05-31,stated end date,,False,,,,False,,,NOR
+not_due,111184-2024,2024-02-22,Søre Sunnmøre IKT,Søre Sunnmøre IKT (SSIKT) – Framework agreement for the purchase of network equipment,32420000,2028-02-01,stated end date,,False,,,,False,,,NOR
+not_due,331029-2025,2025-05-22,HOVEDREDNINGSSENTRALEN,Consultancy services - Legal assistance,79111000,2028-07-31,stated end date,,True,434839-2026,2026-06-25,Procurement of Operative Consultant Assistance,False,206.0,399.0,NOR
+not_due,92008-2025,2025-02-11,Norges vassdrags- og energidirektorat (NVE),Procurement of a Resource Management Tool,72000000,2030-12-20,stated end date,3.0,False,,,,False,,,NOR
+not_due,166802-2024,2024-03-20,Trøndelag fylkeskommune,Operational contract 5001 Gauldal Oppdal 2024 - 2029,45233141,2029-08-31,stated end date,,False,,,,False,,,NOR
+not_due,696456-2025,2025-10-22,Vestfoldmuseene IKS,Procurement of graphic design etc.,79822500,2029-10-13,start + duration,,False,,,,False,,,NOR
+not_due,521337-2024,2024-08-30,Vestfold fylkeskommune,Research-based brokering,73000000,2027-12-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,240039-2025,2025-04-14,Statens vegvesen,"Operational contract, electrical installations Midtre Hålogaland",65320000,2030-08-31,stated end date,4.0,True,117838-2026,2026-02-19,E9452 - Operation and maintenance contract - Electrical contract Møre og Romsdal 2026 - 2031,False,80.0,311.0,NOR
+not_due,739659-2024,2024-12-04,Horten kommune,Start loan and grants loan administration,66140000,2032-11-30,stated end date,,False,,,,False,,,NOR
+not_due,264013-2025,2025-04-24,Stiftelsen Tradebroker,HVAC and water and sewage materials.,44160000,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,769086-2025,2025-11-20,Norsk Helsenett SF,Case handling system (prequalification),72268000,2029-11-03,start + duration,4.0,False,,,,False,,,NOR
+not_due,762483-2025,2025-11-18,NORGES BANK,Google Cloud Platform Reseller,72000000,2029-11-06,start + duration,4.0,False,,,,False,,,NOR
+not_due,715918-2025,2025-10-29,Fredrikstad kommune,Hire multifunction machines - print as a service,30232100,2031-10-29,start + duration,0.0,True,50531-2026,2026-01-23,Hire multi-function machines - print as a service_2-time publication.,False,53.0,86.0,NOR
+not_due,264038-2025,2025-04-24,Stiftelsen Tradebroker,Electrical material,31700000,2028-06-30,stated end date,0.0,False,,,,False,,,NOR
+not_due,294105-2024,2024-05-17,Oslo kommune v/ Eiendoms- og byfornyelsesetaten,Procurement of a framework agreement for technical consultancy services.,71300000,2028-02-19,stated end date,,False,,,,False,,,NOR
+not_due,732634-2025,2025-11-05,Returkraft AS,"Collection, transport and approved final treatment of filter dust.",90513400,2029-07-07,start + duration,1.0,False,,,,False,,,NOR
+not_due,641519-2025,2025-10-01,"Lier Vei, Vann og Avløp Kf","Land acquisition, framework agreement",70000000,2029-09-22,stated end date,,False,,,,False,,,NOR
+not_due,448534-2025,2025-07-10,Trøndelag fylkeskommune,Brokerage services related to insurance contracts - second publication,66518100,2028-03-17,stated end date,2.0,False,,,,False,,,NOR
+not_due,664357-2025,2025-10-09,SYKEHUSINNKJØP HF,Picture management for Ringerike Sykehus HF,33110000,2035-10-08,start + duration,8.0,False,,,,False,,,NOR
+not_due,379005-2025,2025-06-12,GKI Grenlandskommunenes Innkjøpsenhet,Self-Cost Services Contract,79412000,2032-06-04,start + duration,,False,,,,False,,,NOR
+not_due,784085-2025,2025-11-26,Follo Ren IKS,"Container management, transport and reception/treatment of wood from recycling stations",90510000,2027-12-31,stated end date,4.0,True,722991-2026,2026-10-20,"Container management, transport and treatment of porcelain and ceramics.",False,323.0,328.0,NOR
+not_due,661818-2025,2025-10-09,Oslo kommune v/ Oslobygg KF,Energy follow-up system,71314000,2030-09-30,start + duration,7.0,False,,,,False,,,NOR
+not_due,615712-2025,2025-09-19,Lillesand kommune,25/1366 Framework agreement for Legal assistance - Lillesand municipality 2025 - 2029,75231000,2029-11-01,stated end date,2.0,False,,,,False,,,NOR
+not_due,240884-2025,2025-04-14,Drammen Eiendom KF,"Framework agreement painting, wallpapering and floor coverings",45442100,2029-04-02,stated end date,11.0,False,,,,False,,,NOR
+not_due,92564-2025,2025-02-11,The National Archives of Norway,Cleaning services,90910000,2030-01-31,stated end date,5.0,False,,,,False,,,NOR
+not_due,6825-2025,2025-01-07,Forsvarsbygg,R01716 Residential units for students at sjøkrigsskolen,55100000,2032-01-02,stated end date,5.0,False,,,,False,,,NOR
+not_due,676963-2025,2025-10-15,The Norwegian Police,Cleaning services,90900000,2031-10-08,start + duration,2.0,False,,,,False,,,NOR
+not_due,66034-2025,2025-01-30,Bjerkreim Kommune,Procurement of kitchen equipment for health center.,39314000,2028-09-15,stated end date,4.0,False,,,,False,,,NOR
+not_due,676232-2025,2025-10-15,Stortinget,Framework agreement for the operation and care of outdoor areas.,77310000,2029-10-14,start + duration,,False,,,,False,,,NOR
+not_due,260253-2024,2024-05-02,Øvre Romerike Innkjøpssamarbeid,(2023-112) Print as a service.,75112000,2028-01-29,stated end date,,False,,,,False,,,NOR
+not_due,683408-2025,2025-10-16,Alver kommune,2023/9007 Framework agreement for the delivery of construction materials to Alver municipality - NY,44111000,2029-10-15,start + duration,,False,,,,False,,,NOR
+not_due,611145-2025,2025-09-18,Universitetet i Stavanger,Consumables and equipment for laboratories,38000000,2029-09-12,start + duration,,True,310219-2026,2026-05-06,Framework agreement for medical consumables and other equipment for the nursing laboratory.,False,156.0,230.0,NOR
+not_due,746926-2025,2025-11-11,STATSBYGG,2025/3260 Framework agreement with one tenderer for ventilation and cooling work in Agder.,45331000,2029-11-04,start + duration,4.0,True,185600-2026,2026-03-18,2025/4542 Framework agreement with one tenderer for ventilation work for properties in Tromsø.,False,107.0,127.0,NOR
+not_due,397253-2024,2024-07-04,Møre og Romsdal Fylkeskommune,2024-025 Digital cleaning system,72000000,2028-05-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,640245-2025,2025-10-01,Holmestrand kommune,(25-2241) BPA scheme - service concession contract,85000000,2030-12-31,stated end date,,False,,,,False,,,NOR
+not_due,615298-2025,2025-09-19,KRISTIANSAND KOMMUNE,Framework agreement - Bakery and bakery products,15810000,2029-04-21,stated end date,,False,,,,False,,,NOR
+not_due,727263-2025,2025-11-04,Hå kommune,Food delivery to small units in Hå municipality - Framework agreement,15000000,2029-04-01,start + duration,1.0,False,,,,False,,,NOR
+not_due,410747-2025,2025-06-25,ROLLAG KOMMUNE,Emptying sludge for Rollag and Flesberg municipalities.,90513600,2029-04-08,start + duration,,False,,,,False,,,NOR
+not_due,649895-2025,2025-10-03,Sunnfjord Miljøverk IKS (SUM),Residue waste SUM - New notice II,90510000,2029-12-31,stated end date,3.0,False,,,,False,,,NOR
+not_due,214276-2024,2024-04-11,Oppdal Kommune,"Preparation of ski slopes, Oppdal",92000000,2030-04-30,stated end date,1.0,False,,,,False,,,NOR
+not_due,316606-2025,2025-05-16,Rogaland fylkeskommune,Procurement of electricity,09310000,2029-05-14,start + duration,,False,,,,False,,,NOR
+not_due,533220-2025,2025-08-14,Arbeids- og inkluderingsdepartementet,Mapping the clarification measure.,73000000,2028-08-04,start + duration,3.0,False,,,,False,,,NOR
+not_due,144684-2025,2025-03-05,Sirkula IKS,Framework agreement for legal services,75231000,2029-03-23,stated end date,9.0,False,,,,False,,,NOR
+not_due,375509-2025,2025-06-11,Amgros I/S,Joint Nordic Procurement of Pharmaceuticals - 2025 - NF2.1303.b,33600000,2029-03-31,stated end date,3.0,True,171810-2026,2026-03-12,Joint Nordic Procurement of Pharmaceuticals 2027 NF2.701.b,False,101.0,274.0,NOR
+not_due,355351-2025,2025-06-02,Heim kommune,Preparation of a zoning plan and engineering design services for the centre nursery Målbakken – Kyrksæterøra,71000000,2027-12-31,stated end date,1.0,False,,,,False,,,NOR
+not_due,516666-2025,2025-08-07,OFA IKS,Framework agreement - Temporary staffing services.,79620000,2029-06-24,start + duration,,False,,,,False,,,NOR
+not_due,777232-2025,2025-11-24,Hamar kommune,"Occupational injury and accident insurance, framework agreement case 2025/xx",66510000,2029-11-17,start + duration,3.0,True,607306-2026,2026-09-03,"Liability/crime insurance, framework agreement case 2026/11162",False,276.0,283.0,NOR
+not_due,591984-2024,2024-10-02,Kompetansesenter for distriktsutvikling,"Follow-up research. Testing of a collaboration model and new ways of working for support, guidance and training in general community planning in Møre og Romsdal.",73000000,2028-02-29,stated end date,4.0,False,,,,False,,,NOR
+not_due,63611-2025,2025-01-30,Øvre Romerike Innkjøpssamarbeid,"Framework agreement for bulk delivery of fuel oil/bio-fuel oil, paraffin, blank and coloured diesel, lubricants/chemical products.",09000000,2029-01-04,stated end date,3.0,False,,,,False,,,NOR
+not_due,517910-2024,2024-08-29,Bane NOR SF,Framework agreement - construction - construction contracts in and by tracks in the Area East,45213000,2028-12-30,stated end date,8.0,False,,,,False,,,NOR
+not_due,790277-2025,2025-11-28,Follo Ren IKS,Operational leasing of two machines with raising cabin and bent monoboom,42418000,2030-11-28,start + duration,,True,818695-2025,2025-12-10,Operational leasing of two new machines with raising cabin and bent monobom (new notice),False,9.0,12.0,NOR
+not_due,633117-2024,2024-10-18,Politiets fellestjenester,Gift certificate,18530000,2028-11-24,stated end date,,False,,,,False,,,NOR
+not_due,110332-2025,2025-02-19,Vanylven Kommune,Emptying sludge,90000000,2028-01-31,stated end date,,False,,,,False,,,NOR
+not_due,537870-2025,2025-08-19,RENOVASJONSSELSKAPET FOR DRAMMENSREGIONEN IKS,Framework agreement for the delivery of biogas with the construction and operation of a filling station.,09120000,2032-07-09,start + duration,2.0,False,,,,False,,,NOR
+not_due,743381-2025,2025-11-10,Bane NOR Eiendom AS,Advertising business for Bane NOR,79341000,2029-12-31,stated end date,,False,,,,False,,,NOR
+not_due,745338-2025,2025-11-11,Statens vegvesen,License Plate Recognition Service (LPRS) for AutoPASS,72000000,2032-10-13,start + duration,,False,,,,False,,,NOR
+not_due,543074-2025,2025-08-20,Norges geologiske undersøkelse,"Framework Agreement - Helicopter airborne services for acquisition of aeromagnetic, radiometric and electromagnetic data in Norway",71351000,2029-07-14,start + duration,,False,,,,False,,,NOR
+not_due,577900-2025,2025-09-04,Direktoratet for samfunnssikkerhet og beredskap (DSB),Procurement of a digital requirement management tool,72000000,2029-08-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,288799-2025,2025-05-06,Oslo kommune v/ Boligbygg Oslo KF,Framework agreement for janitorial services,98341130,2029-03-10,start + duration,,False,,,,False,,,NOR
+not_due,293693-2024,2024-05-17,Statens arbeidsmiljøinstitutt,"Design ‐ production, framework agreement",79000000,2028-05-14,stated end date,,False,,,,False,,,NOR
+not_due,40043-2025,2025-01-21,Stavanger kommune,Shuttle,60100000,2029-07-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,50320-2024,2024-01-25,Innkjøpsservice Advokatfirma AS,Emptying sludge,90000000,2028-01-31,stated end date,,False,,,,False,,,NOR
+not_due,393078-2025,2025-06-18,Sarpsborg kommune,"Sweeping vehicle, type of spot sweeping, with a lift and siphon.",34144400,2030-04-30,start + duration,,False,,,,False,,,NOR
+not_due,408942-2025,2025-06-25,Sirkula IKS,(25-68) Functionality for level measurement,72000000,2028-06-30,stated end date,,False,,,,False,,,NOR
+not_due,649683-2025,2025-10-03,Haugesund Kommune,Fibre connection for Haugesund municipality,72700000,2029-08-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,449683-2025,2025-07-10,Kristiansand Havn IKS,Framework agreement for sanitation services.,90510000,2029-12-31,stated end date,,False,,,,False,,,NOR
+not_due,515253-2025,2025-08-06,INNLANDET FYLKESKOMMUNE,Public transport services 2026 - Valdres-Land Award,60100000,2039-07-12,start + duration,1.0,True,79461-2026,2026-02-04,Public transport services – Nordre Land,False,65.0,182.0,NOR
+not_due,404731-2025,2025-06-24,Vestnes kommune,Procurement of a new Electric Truck,34140000,2033-06-20,start + duration,,False,,,,False,,,NOR
+not_due,556014-2025,2025-08-26,KRISTIANSAND KOMMUNE,Framework agreement - Fuel from pumps (main tender),09134200,2029-08-06,start + duration,2.0,False,,,,False,,,NOR
+not_due,785839-2024,2024-12-20,Sarpsborg kommune,User managed personal assistance services (BPA) - Sarpsborg and Marker municipalities.,85000000,2028-12-31,stated end date,,False,,,,False,,,NOR
+not_due,331166-2025,2025-05-22,Sandnes kommune,Framework agreement for landscape architecture services,71420000,2029-03-25,start + duration,18.0,False,,,,False,,,NOR
+not_due,458826-2025,2025-07-14,Grønt Hjerte AS,Framework agreement - profitable renewable energy installations on the existing buildings - contract award notice,45000000,2028-11-19,stated end date,6.0,False,,,,False,,,NOR
+not_due,735451-2025,2025-11-06,SYKEHUSINNKJØP HF,A fully automatic PCR system for detecting CT/NG for Helse Førde HF,38000000,2035-10-23,start + duration,2.0,True,137802-2026,2026-02-26,"Fully automatic analysing instruments, immune haematology for delivery to Helse Vest RHF",False,87.0,112.0,NOR
+not_due,596393-2025,2025-09-12,Norsk Helsenett SF,Cleaning services for The Norwegian Health Network SF in Oslo.,90919000,2030-11-30,stated end date,5.0,False,,,,False,,,NOR
+not_due,769344-2025,2025-11-20,"Anskaffelser i Akershus, Buskerud og Østfold KO",Travel agency services,63510000,2029-11-20,start + duration,0.0,True,174300-2026,2026-03-12,Travel agency services,False,101.0,112.0,NOR
+not_due,356779-2025,2025-06-03,Norwegian Police Shared Services (PFT),Tyres and tyre hotel,34351000,2029-05-20,start + duration,,False,,,,False,,,NOR
+not_due,198461-2024,2024-04-04,SYKEHUSINNKJØP HF,Contract signing - Specialised rehabilitation services for Helse Vest,85100000,2027-12-31,stated end date,11.0,False,,,,False,,,NOR
+not_due,745544-2025,2025-11-11,Politiets fellestjenester,Taxi services Romerike and Buskerud,60120000,2027-11-30,stated end date,1.0,False,,,,False,,,NOR
+not_due,742342-2025,2025-11-10,Asker kommune,"(25044) Operation and maintenance, as well as upgrading of municipal street lights, framework agreement.",50000000,2028-03-31,stated end date,,False,,,,False,,,NOR
+not_due,592796-2024,2024-10-02,Tromsø kommune,Art materials,37800000,2028-08-31,stated end date,,False,,,,False,,,NOR
+not_due,350745-2024,2024-06-13,Kinect Energy AS,Procurement of electricity Melhus municipality,09310000,2028-12-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,460053-2025,2025-07-15,SYKEHUSINNKJØP HF,Liquid handling for the health authorities in Helse Sør-Øst,38437110,2029-05-28,start + duration,7.0,True,53549-2026,2026-01-26,INR apparatuses for the health authorities in Norway,False,56.0,195.0,NOR
+not_due,793036-2024,2024-12-24,Sirkula IKS,Framework agreement on wheeled waste containers - INNSIKT,34928480,2028-12-31,stated end date,3.0,False,,,,False,,,NOR
+not_due,772951-2025,2025-11-21,Rana Kommune,Framework agreement welfare technology,72400000,2029-11-21,start + duration,5.0,True,182642-2026,2026-03-17,Welfare technology,False,106.0,116.0,NOR
+not_due,29193-2025,2025-01-15,SYKEHUSINNKJØP HF,"Assembly of sleep apne rail, Hospital in Vestfold HF",85130000,2029-01-09,stated end date,4.0,False,,,,False,,,NOR
+not_due,344521-2025,2025-05-28,Oslo kommune v/ Utviklings- og kompetanseetaten,System support tool for public procurement and contract follow-up (KGV/KAV),72000000,2029-05-27,start + duration,4.0,False,,,,False,,,NOR
+not_due,714984-2025,2025-10-29,STATSBYGG,2025/3194 - Framework agreement for servers for Statsbygg,48820000,2030-10-22,start + duration,5.0,False,,,,False,,,NOR
+not_due,424869-2025,2025-07-01,VOIS - Vestfold Offentlige Innkjøpssamarbeid,"VOIS - Used white goods and brown goods, as well as small electronics",39700000,2029-07-01,start + duration,0.0,False,,,,False,,,NOR
+not_due,275377-2025,2025-04-29,Oslo kommune v/ Vann- og avløpsetaten,Planning E1 NVO,71300000,2027-12-31,stated end date,3.0,False,,,,False,,,NOR
+not_due,367005-2025,2025-06-06,Norsk Helsenett SF,Framework agreement media agency services,92400000,2029-05-31,stated end date,,False,,,,False,,,NOR
+not_due,591509-2025,2025-09-10,Utdanningsdirektoratet,Development of a competence package for work on the multi-disciplinary theme of public health and life mastering in individual subjects and across disciplines.,80420000,2027-12-31,stated end date,7.0,False,,,,False,,,NOR
+not_due,628325-2024,2024-10-17,Narvik kommune,Winter maintenance - Municipal roads in Gratangen,90620000,2028-04-30,stated end date,2.0,False,,,,False,,,NOR
+not_due,440599-2025,2025-07-07,Norges vassdrags- og energidirektorat (NVE),Execution of avalanche protection for honningsvåg centre,45000000,2028-10-31,stated end date,0.0,False,,,,False,,,NOR
+not_due,562594-2025,2025-08-28,Oslo Universitetssykehus HF (hovedenhet),"77257 UL KLM Department of Medical Genetics DNA Sequencing, Part B",33000000,2035-08-28,start + duration,,False,,,,False,,,NOR
+not_due,144712-2025,2025-03-05,Kolumbus AS,Public transport by bus in Jæren and Dalane (K24-02),60000000,2034-09-01,stated end date,,True,723987-2026,2026-10-20,Public transport by bus in Ryfylke North - K26-07,False,323.0,594.0,NOR
+not_due,490848-2025,2025-07-28,DEPARTEMENTENES DIGITALISERINGSORGANISASJON (DIO),Ny Løsning - establishment and outsourcing of central infrastructure operations and support for a transition project.,72000000,2032-06-05,start + duration,2.0,False,,,,False,,,NOR
+not_due,311646-2024,2024-05-27,Rogaland Fylkeskommune,Operational contract county road network 1107 Haugalandet 2024-2029,50230000,2029-08-31,stated end date,,True,776014-2026,2026-11-09,Operational contract road 1103 Stavanger 2027-2032,False,343.0,896.0,NOR
+not_due,767928-2025,2025-11-19,Oslo kommune v/ Vann- og avløpsetaten,Service and repair contract for Flygt pumps and agitators.,50511000,2028-11-17,start + duration,2.0,False,,,,False,,,NOR
+not_due,55039-2025,2025-01-27,HRP AS,Framework agreement for the provision of inspection services (DLE services).,50710000,2030-12-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,431253-2025,2025-07-03,Bane NOR SF,KL - AT Dovre railway,45234100,2028-06-30,stated end date,2.0,False,,,,False,,,NOR
+not_due,676479-2025,2025-10-15,KRISTIANSAND KOMMUNE,Framework agreement - Plumbing services,76600000,2033-03-01,stated end date,4.0,False,,,,False,,,NOR
+not_due,66769-2024,2024-02-01,AVINOR AS,Avinor AS - Framework agreement lawyer services,79100000,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,792127-2024,2024-12-24,Oslo kommune v/ Oslobygg KF,Framework agreement for electrical inspections and thermography.,50711000,2028-10-01,stated end date,,False,,,,False,,,NOR
+not_due,109833-2025,2025-02-18,Ringerike Kommune,Framework agreement bus transport,60172000,2029-01-31,stated end date,,False,,,,False,,,NOR
+not_due,284021-2024,2024-05-14,Vestland fylkeskommune,Audit services for Vestland County.,79200000,2028-06-29,stated end date,2.0,True,815167-2026,2026-11-24,Procurement services for Vestland county.,False,358.0,924.0,NOR
+not_due,346768-2025,2025-05-30,Oslo kommune v/ Utdanningsetaten,6-UDE-2025 - Student transport Ellingsrudåsen school 2025-2028,60140000,2028-06-30,stated end date,4.0,True,800732-2026,2026-11-18,21-UDE-2026 Bus transport to 17 May 2027-2030,False,352.0,537.0,NOR
+not_due,457639-2025,2025-07-14,IKT Nordhordland kommunalt oppgåvefellesskap,"MOM system - Licences for property management, operation and maintenance.",48421000,2033-06-15,start + duration,5.0,False,,,,False,,,NOR
+not_due,692699-2025,2025-10-21,Osterøy kommune,Framework agreement for consultancy services within organisation work.,79411100,2029-10-01,start + duration,7.0,False,,,,False,,,NOR
+not_due,712151-2025,2025-10-28,KRISTIANSAND KOMMUNE,"Framework agreement - Coaching, guidance and handling conflict",79998000,2029-10-27,start + duration,5.0,False,,,,False,,,NOR
+not_due,366035-2025,2025-06-06,SYKEHUSINNKJØP HF,Hire of loose mats for St. Olavs Hospital,39530000,2029-08-31,stated end date,3.0,False,,,,False,,,NOR
+not_due,791265-2025,2025-11-28,SYKEHUSINNKJØP HF,Competition: Orthopaedic suction/flushing and suction sets disposable for the hospitals in Helse Sør-Øst.,33140000,2030-06-11,stated end date,3.0,False,,,,False,,,NOR
+not_due,674341-2025,2025-10-14,Oslo kommune v/ Bymiljøetaten,150-BYM-2024 Project Hotel,72000000,2033-10-09,start + duration,6.0,False,,,,False,,,NOR
+not_due,419610-2025,2025-06-30,Norges vassdrags- og energidirektorat (NVE),Framework agreement on water temperature loggers,38425000,2029-05-31,stated end date,3.0,False,,,,False,,,NOR
+not_due,752402-2025,2025-11-13,BANKENES SIKRINGSFOND,Communication services connected to the knowledge of the deposit guarantee.,79340000,2029-11-01,start + duration,16.0,False,,,,False,,,NOR
+not_due,426946-2025,2025-07-02,Statens vegvesen,National road 13 Lovraeidet-Rødsliane - Procurement of engineering design manager - Follow-up in the construction phase.,71311000,2029-10-01,stated end date,3.0,False,,,,False,,,NOR
+not_due,784867-2025,2025-11-26,Innherred Anskaffelser,"New bank agreement for Steinkjer, Inderøy and Snåsa municipalities.",66110000,2028-11-24,start + duration,,False,,,,False,,,NOR
+not_due,697006-2025,2025-10-22,Sunnhordland Interkommunale Miljøverk IKS (SIM),Transport and handsaming of return wood and impregnated wood,90500000,2029-12-31,stated end date,3.0,False,,,,False,,,NOR
+not_due,658917-2025,2025-10-08,Registerenheten i Brønnøysund,Dynamic Purchasing System - Internal Audits,79212200,2029-09-22,start + duration,,False,,,,False,,,NOR
+not_due,779006-2024,2024-12-19,Forsvarsbygg,Framework agreement for forest management services.,77200000,2028-12-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,653781-2025,2025-10-06,SYKEHUSINNKJØP HF,"Various consumables within anaesthesia, treatment aids and intensive care for the health companies in Helse Vest.",33140000,2029-08-08,start + duration,9.0,True,797524-2025,2025-12-02,Pleura and ascitest app system for home care for the companies in Helse Vest.,False,1.0,57.0,NOR
+not_due,596159-2025,2025-09-12,Birkenes kommune,Framework agreement for winter maintenance for area 1 - Birkenes centre with surrounding area,90620000,2031-04-15,stated end date,1.0,False,,,,False,,,NOR
+not_due,680903-2024,2024-11-08,Møre og Romsdal Fylkeskommune,2024-024 Framework agreement for physical education equipment forsixth form colleges in Møre og Romsdal.,37400000,2028-09-30,stated end date,,False,,,,False,,,NOR
+not_due,218594-2025,2025-04-04,Avfall Sør AS,Collection and transport of waste Avfall Sør,90511000,2032-08-31,stated end date,3.0,True,851064-2025,2025-12-22,Framework agreement for the transport and disposal of hazardous waste.,False,21.0,262.0,NOR
+not_due,461977-2025,2025-07-15,Rogaland fylkeskommune,Skeisvang Sixth Form College. Renovation and new construction - E301 Plumbing work including energy wells,45330000,2028-05-29,stated end date,4.0,False,,,,False,,,NOR
+not_due,698233-2025,2025-10-23,Norges geologiske undersøkelse,Framework agreement for lawyer services,79100000,2029-10-08,start + duration,,False,,,,False,,,NOR
+not_due,709434-2025,2025-10-28,Utenriksdepartementet,"Framework agreement for strategic consultancy, subject material, research and analysis services within ICT/digitalisation.",72222000,2029-09-25,start + duration,1.0,False,,,,False,,,NOR
+not_due,792554-2025,2025-11-28,SYKEHUSINNKJØP HF,Competition: Diathermy consumables for the hospitals in Helse Sør-Øst,33161000,2029-11-08,stated end date,16.0,False,,,,False,,,NOR
+not_due,209348-2025,2025-04-01,NOTODDEN KOMMUNE,Procurement of a lorry for Notodden municipality,34000000,2030-03-11,start + duration,0.0,False,,,,False,,,NOR
+not_due,409839-2025,2025-06-25,Bærum kommune,Framework agreement for the purchase of books in physical format.,22110000,2029-10-07,stated end date,1.0,False,,,,False,,,NOR
+not_due,250980-2025,2025-04-17,Vestfold fylkeskommune,Transport services Bus Vestfold 2026 III,60000000,2036-06-30,stated end date,4.0,False,,,,False,,,NOR
+not_due,655880-2025,2025-10-07,Harstad kommune,Collection and handling of sludge,90513800,2028-12-31,stated end date,,False,,,,False,,,NOR
+not_due,87947-2025,2025-02-10,Kongsvinger Kommune,Contract award: Electricity for the municipalities and IKS in the Kongsvinger region 2025 - 2032,09310000,2032-12-31,years in title,4.0,False,,,,False,,,NOR
+not_due,110125-2025,2025-02-19,FORSVARSMATERIELL,Courses in Electronic Fusione for ESM Operators and/or Anti-Submarine Fusione for SONAR Operators on P-8A Poseidon,80600000,2032-01-24,stated end date,1.0,False,,,,False,,,NOR
+not_due,499246-2024,2024-08-20,Oslo kommune v/ Vann- og avløpsetaten,Framework agreement for the furnishing of vehicles,34000000,2032-07-16,stated end date,,True,428170-2026,2026-06-22,Framework agreement for the furnishing of vehicles,False,203.0,671.0,NOR
+not_due,704239-2025,2025-10-24,SYKEHUSINNKJØP HF,Signs and signs for Helse Bergen HF and Helse Fonna HF.,44423400,2029-08-30,stated end date,0.0,True,162340-2026,2026-03-09,Plumbing services for Helse Bergen HF and Helse Fonna HF.,False,98.0,136.0,NOR
+not_due,376656-2025,2025-06-11,Amgros I/S,Joint Nordic Procurement of Pharmaceuticals - 2025 - NF2.1301.a,33600000,2029-03-31,stated end date,1.0,True,171810-2026,2026-03-12,Joint Nordic Procurement of Pharmaceuticals 2027 NF2.701.b,False,101.0,274.0,NOR
+not_due,262059-2025,2025-04-23,Arendal kommune,Printing services (1),79800000,2029-04-30,stated end date,,False,,,,False,,,NOR
+not_due,114585-2024,2024-02-23,Sunnaas Sykehus HF,Plumbing services for Sunnaas Hospital.,45330000,2028-02-08,stated end date,,False,,,,False,,,NOR
+not_due,530688-2025,2025-08-13,Nye Veier,Operation and maintenance of electrotechnical installations (New),50230000,2030-08-31,stated end date,2.0,True,829983-2025,2025-12-15,Operation and maintenance of electrotechnical installations - E6 Trøndelag,False,14.0,124.0,NOR
+not_due,505455-2025,2025-08-01,FORSVARSMATERIELL,Prequalification for environmental clearance and technical preparation of previous coast guard vessels for target vessels.,50242000,2032-07-14,stated end date,,False,,,,False,,,NOR
+not_due,323243-2024,2024-05-31,Norsk nukleær dekommisjonering (NND),414 Cleaning services 2024-2028,90910000,2028-09-01,stated end date,2.0,False,,,,False,,,NOR
+not_due,141025-2025,2025-03-04,Nye Veier,E39 Mandal - Blørstad,45000000,2028-06-27,stated end date,3.0,False,,,,False,,,NOR
+not_due,68574-2025,2025-01-31,SYKEHUSINNKJØP HF,"Framework agreements for construction management (BL), Helse Bergen HF",71540000,2028-11-01,stated end date,,False,,,,False,,,NOR
+not_due,408679-2025,2025-06-25,Integrerings- og mangfoldsdirektoratet (IMDi),Evaluation of the strategy for every day integration EVA-EVERY,73000000,2029-06-10,start + duration,,False,,,,False,,,NOR
+not_due,742804-2025,2025-11-10,Forsvarsbygg,Framework agreements - R01782 - Consultant engineer for fire (RIBr),71310000,2030-11-05,start + duration,,False,,,,False,,,NOR
+not_due,509839-2024,2024-08-26,LYNGEN KOMMUNE,Winter maintenance Lyngen kommune 2024-2029,90620000,2029-05-01,stated end date,,False,,,,False,,,NOR
+not_due,362185-2025,2025-06-05,Oslo kommune v/ Bymiljøetaten,9-BYM-2025 - Framework agreement for removal of graffiti,90690000,2029-06-30,stated end date,2.0,False,,,,False,,,NOR
+not_due,623703-2025,2025-09-24,Drammen Eiendom KF,Framework agreement flashing and guttering work,45330000,2029-08-15,stated end date,2.0,False,,,,False,,,NOR
+not_due,780852-2025,2025-11-25,SYKEHUSINNKJØP HF,Consumables for the Reproductive Medical Department at Oslo University Hospital.,33000000,2029-07-18,start + duration,,True,238368-2026,2026-04-08,Washer decontaminators and flushing decontaminators at Oslo University Hospital.,False,128.0,134.0,NOR
+not_due,389450-2025,2025-06-17,Direktoratet for samfunnssikkerhet og beredskap (DSB),Procurement of testing and development facilities and consultancy services.,72266000,2031-12-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,574714-2024,2024-09-25,TYSNES KOMMUNE (959412340),Electrical installations and materials,45315100,2028-09-01,stated end date,,False,,,,False,,,NOR
+not_due,531643-2025,2025-08-13,Trondheim Havn IKS,"Waste services for ships, rental buildings and port areas.",90500000,2033-07-02,start + duration,,False,,,,False,,,NOR
+not_due,22267-2025,2025-01-14,Stortinget,Handling subscriptions and access to periodicals and foreign newspapers.,79980000,2032-12-31,stated end date,2.0,True,753000-2026,2026-10-30,Digital access to newspapers,False,333.0,654.0,NOR
+not_due,795566-2024,2024-12-27,Regionalt Innkjøp i Kongsvingerregionen,Prequalification: Medical consumables for the municipalities in the Kongsvinger region 2024-2028.,33140000,2028-12-31,years in title,4.0,False,,,,False,,,NOR
+not_due,240902-2025,2025-04-14,Direktoratet for byggkvalitet,Prequalification for a competition for a framework agreement for development and maintenance services connected to the Joint Services PLAN and CONSTRUCTION.,72000000,2029-05-06,stated end date,,True,668719-2026,2026-09-29,Prequalification for a competition for a framework agreement for development and maintenance of the Joint Services Plan and Building.,False,302.0,533.0,NOR
+not_due,173043-2025,2025-03-18,Bane NOR SF,"Procurement of contractors, Melhus and Ler stations, turnkey contract",45000000,2028-07-03,stated end date,5.0,False,,,,False,,,NOR
+not_due,730955-2025,2025-11-05,SYKEHUSINNKJØP HF,"SPECT/CT for Sørlandet Hospital, Kristiansand",33115100,2035-10-17,start + duration,2.0,True,280925-2026,2026-04-24,Tractors for Sørlandet Hospital Kristiansand,False,144.0,170.0,NOR
+not_due,721764-2024,2024-11-26,Stiftelsen Tradebroker,Fuel & fuel oil - Bulk products,09100000,2027-12-31,stated end date,5.0,False,,,,False,,,NOR
+not_due,327297-2024,2024-06-04,Høgskulen på Vestlandet,Framework agreement for dry suits,37412200,2028-06-02,stated end date,2.0,False,,,,False,,,NOR
+not_due,706775-2024,2024-11-20,Sandefjord Lufthavn AS,Cleaning services TORP,90911000,2029-12-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,698362-2025,2025-10-23,Direktoratet for strålevern og atomsikkerhet (DSA),Consultancy services within nuclear security and radiation protection related to handling of atomic fuel - the Norwegian Directorate for Radiation Protection and Nuclear Security (DSA).,98113100,2029-10-14,start + duration,6.0,False,,,,False,,,NOR
+not_due,636705-2025,2025-09-30,Øygarden kommune,Work with gartnar - management of greenery and park areas in Øygarden municipality.,71421000,2030-01-02,start + duration,3.0,False,,,,False,,,NOR
+not_due,611520-2025,2025-09-18,IKT Nordhordland kommunalt oppgåvefellesskap,Network equipment and software,32420000,2035-09-15,start + duration,4.0,False,,,,False,,,NOR
+not_due,648702-2024,2024-10-25,Oslo kommune v/ Eiendoms- og byfornyelsesetaten,Procurement of a framework agreement for high-level work.,98341140,2028-09-30,stated end date,1.0,False,,,,False,,,NOR
+not_due,304899-2024,2024-05-23,Universitetet i Oslo,Procurement of sanitation services for the University of Oslo.,90000000,2028-07-10,stated end date,0.0,False,,,,False,,,NOR
+not_due,637855-2025,2025-09-30,STATSBYGG,"Project New Government Block - BUT category 4 - K810 Cutlery, service and serving equipment.",39240000,2032-12-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,260984-2025,2025-04-23,VESTBY KOMMUNE,Water and sewage and sanitation materials.,44163000,2029-02-28,stated end date,,False,,,,False,,,NOR
+not_due,417460-2025,2025-06-27,NORCE Research AS,Furniture NORCE Research AS,39000000,2029-08-01,stated end date,,False,,,,False,,,NOR
+not_due,669409-2024,2024-11-05,KYSTVERKET,Framework agreement for operational leasing and vehicle administration - The Norwegian Coastal Administration.,66114000,2028-02-20,stated end date,,False,,,,False,,,NOR
+not_due,125619-2024,2024-02-29,Norsk Tipping AS,Customer Service Technology Partner,72000000,2028-02-28,stated end date,,True,138691-2026,2026-02-27,IT Security Partner,False,88.0,729.0,NOR
+not_due,749465-2025,2025-11-12,Helse Sør-Øst RHF,Prequalification 1091 Security and security - the New Rikshospitalet,79713000,2031-11-05,start + duration,2.0,True,829070-2025,2025-12-15,Prequalification Contract 7037 Gaustadalleen - New Rikshospitalet,False,14.0,33.0,NOR
+not_due,600031-2025,2025-09-15,Bodø Kommune,2025/4804 - Procurement of Veterinary duty services.,77400000,2029-09-15,start + duration,1.0,False,,,,False,,,NOR
+not_due,394917-2025,2025-06-18,Statens vegvesen,"Road markings Buskerud, Asker and Bærum 2025-2027",45000000,2029-04-24,start + duration,3.0,False,,,,False,,,NOR
+not_due,86049-2025,2025-02-07,ARBEIDS- OG VELFERDSETATEN,Kitchen assistant with vocational Norwegian and guided practice.,80590000,2028-12-31,stated end date,3.0,False,,,,False,,,NOR
+not_due,778410-2024,2024-12-19,FORSVARSMATERIELL,Procurement of a Framework Agreement for WebMethods assistance,72000000,2028-12-31,stated end date,,False,,,,False,,,NOR
+not_due,683344-2025,2025-10-16,Stortinget,Framework agreement for procurement assistance.,79418000,2029-09-30,start + duration,,False,,,,False,,,NOR
+not_due,667718-2025,2025-10-10,Sporveien AS,Retrofit traction batteries for the Sporveien metro trains,31400000,2033-09-30,start + duration,1.0,False,,,,False,,,NOR
+not_due,782957-2025,2025-11-26,Nord-gudbrandsdal Renovasjonsselskap Iks,"Transport of hook lift containers, framework agreement",90512000,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,398940-2025,2025-06-20,ARBEIDS- OG VELFERDSETATEN,Follow-up for blind and partially sighted persons,85312300,2030-07-31,stated end date,1.0,False,,,,False,,,NOR
+not_due,31415-2025,2025-01-16,Havforskningsinstituttet,24/00446 Multi-year contract hire vessel mackerel marking 2025 - 2028,60650000,2028-12-31,years in title,1.0,True,433149-2026,2026-06-25,Two hire vessels for estimation of mackerel ecosystem 2027-2028,False,206.0,525.0,NOR
+not_due,579024-2025,2025-09-04,Arbeids- og inkluderingsdepartementet,Evaluation of follow-up measures,73000000,2028-08-28,start + duration,2.0,True,717373-2026,2026-10-16,Follow-up evaluation of changes to the Integration Act.,False,319.0,407.0,NOR
+not_due,640564-2025,2025-10-01,Birkenes kommune,Framework agreement for winter maintenance for areas 2-7 in Birkenes municipality.,90620000,2031-04-15,stated end date,0.0,False,,,,False,,,NOR
+not_due,769414-2025,2025-11-20,INNOVASJON NORGE,Assistance with realising mortgage security for bankruptcy and associated services. Assistance with valuation assessments outside bankruptcy.,79000000,2030-01-01,stated end date,,True,641412-2026,2026-09-17,Assistance with implementing a mortgage on fishing vessels and additional security and services in the event of bankruptcy.,False,290.0,301.0,NOR
+not_due,405944-2024,2024-07-08,Sandefjord Lufthavn AS,Air traffic control and air navigation service at Torp,63730000,2035-12-31,stated end date,,False,,,,False,,,NOR
+not_due,743496-2024,2024-12-05,FERDE AS,Power to toll stations,31682000,2029-01-15,stated end date,2.0,False,,,,False,,,NOR
+not_due,785057-2025,2025-11-26,REMIDT IKS,"Sludge tender: Emptying sludge installations, duty scheme etc.",90000000,2029-12-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,716077-2025,2025-10-29,Trøndelag fylkeskommune,Management and procurement of electricity in Trøndelag,66140000,2029-12-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,731131-2025,2025-11-05,VOIS - Vestfold Offentlige Innkjøpssamarbeid,VOIS - Asphalt and asphalt laying,14213200,2029-12-31,stated end date,,False,,,,False,,,NOR
+not_due,367832-2024,2024-06-21,Oslo kommune v/ Bymiljøetaten,55-BYM-2023 Operation and maintenance of the road network in the south/east area of Oslo.,45233141,2029-08-31,stated end date,6.0,True,669023-2026,2026-09-29,3-BYM-2026 Operation and maintenance of the road network in the central area of Oslo.,False,302.0,830.0,NOR
+not_due,209133-2025,2025-04-01,Møre og Romsdal Fylkeskommune,Competition - Route package 6 - Agreement on the purchase of bus services - Møre og Romsdal,60000000,2036-10-05,stated end date,,False,,,,False,,,NOR
+not_due,431596-2025,2025-07-03,FØIE AS,"Electrical material for E-works, framework agreement",31000000,2029-06-30,stated end date,,False,,,,False,,,NOR
+not_due,599186-2025,2025-09-15,Eksportfinansiering Norge,"Internal auditor, framework agreement",79212200,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,786169-2025,2025-11-27,Stange kommune,25/504 Procurement of an electronic medicine system (ELS).,33100000,2035-11-25,start + duration,2.0,False,,,,False,,,NOR
+not_due,755892-2025,2025-11-14,Norsk Helsenett SF,Crisis Support Tool (prequalification),72268000,2032-11-05,start + duration,1.0,False,,,,False,,,NOR
+not_due,665447-2025,2025-10-10,Direktoratet for samfunnssikkerhet og beredskap (DSB),Framework agreement for equipment for smoke and chemical diving.,35000000,2029-07-07,stated end date,3.0,False,,,,False,,,NOR
+not_due,631448-2025,2025-09-26,Norsk Polarinstitutt,Copy of framework agreement - hire of vessels Antaarktis,60600000,2035-09-14,stated end date,,False,,,,False,,,NOR
+not_due,379457-2025,2025-06-12,Helfo,Cleaning services Helfo Fredrikstad,90910000,2031-05-31,stated end date,,False,,,,False,,,NOR
+not_due,327445-2025,2025-05-21,Jernbanedirektoratet,Operation and further development of statistical model,72220000,2028-05-18,start + duration,,False,,,,False,,,NOR
+not_due,161588-2025,2025-03-12,Gran Kommune,Framework agreement for the hire of site machines 2025,45500000,2029-03-01,stated end date,,False,,,,False,,,NOR
+not_due,727561-2025,2025-11-04,FORSVARSMATERIELL,Sports clothing category 2,18412000,2029-11-04,start + duration,,False,,,,False,,,NOR
+not_due,705420-2024,2024-11-19,Norsk rikskringkasting AS,NRK 2024/995 - Procurement of a service contract for the Data Protection Officer - stage 1,79400000,2029-01-01,stated end date,,False,,,,False,,,NOR
+not_due,688986-2025,2025-10-20,Riksrevisjonen,procurement of Microsoft licenses,48000000,2028-10-07,start + duration,2.0,False,,,,False,,,NOR
+not_due,538858-2025,2025-08-19,Patentstyret,Procurement of video animation services,92111000,2029-08-19,start + duration,11.0,True,67656-2026,2026-01-29,2025/468 : Framework agreement video animation services,False,59.0,163.0,NOR
+not_due,434195-2025,2025-07-04,Sør-Odal Kommune,Leasing vehicles for district nursing care. Sør Odal Municipality,34144900,2029-01-01,stated end date,,False,,,,False,,,NOR
+not_due,659128-2025,2025-10-08,FORBRUKERTILSYNET,"Development, operation and maintenance of websites.",72415000,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,335175-2025,2025-05-23,Bane NOR SF,Engineering design services for flood path Sundland east,71320000,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,741578-2025,2025-11-07,985198292,Procurement of a property management system for Avinor,72000000,2030-05-31,stated end date,2.0,True,140673-2026,2026-02-27,Avinor AS - T-192536 - Procurement – Property Management System (25/08517),False,88.0,112.0,NOR
+not_due,777795-2024,2024-12-18,SYKEHUSINNKJØP HF,Contract award: Exhaust cupboards and safety benches for Oslo University Hospital.,39141500,2028-10-31,stated end date,,True,414975-2026,2026-06-17,Cupboards for Oslo University Hospital.,False,198.0,546.0,NOR
+not_due,19894-2025,2025-01-13,VALIDÉR AS,Mobile Broadband (MBB) to Validér AS,64200000,2033-03-01,stated end date,,False,,,,False,,,NOR
+not_due,529311-2025,2025-08-13,Trondheim kommune,Groceries,15000000,2029-04-30,stated end date,2.0,False,,,,False,,,NOR
+not_due,757744-2025,2025-11-14,Stiftelsen Tradebroker,Hotel Services,55000000,2028-12-31,stated end date,,False,,,,False,,,NOR
+not_due,777164-2024,2024-12-18,Bane NOR SF,Prefabricated insulated rail joints 30° and 90°,34940000,2028-12-11,stated end date,4.0,False,,,,False,,,NOR
+not_due,397083-2025,2025-06-19,Norsk Polarinstitutt,"Framework agreement, transport manager",34900000,2029-06-30,stated end date,,True,841974-2025,2025-12-18,"Framework agreement, transport manager",False,17.0,182.0,NOR
+not_due,387642-2025,2025-06-16,Øygarden kommune,Framework agreement laundry services 2025-2029 - reserved contract,98310000,2029-06-12,start + duration,1.0,False,,,,False,,,NOR
+not_due,563485-2025,2025-08-29,SYKEHUSINNKJØP HF,Ultrasound apparatus for Anaesthesia and Intensive Care at St. Olavs Hospital HF (case no. 2025/39017),33112200,2028-08-28,start + duration,0.0,True,62877-2026,2026-01-28,Ultrasound apparatuses BDS for Sykehuset Innlandet HF,False,58.0,152.0,NOR
+not_due,459537-2025,2025-07-15,Rogaland fylkeskommune,Skeisvang Sixth Form College. Renovation and new construction - E401 Electrotechnical work,45310000,2028-05-29,stated end date,3.0,False,,,,False,,,NOR
+not_due,137314-2024,2024-03-06,Vestfold avfall og ressurs AS,"Storage, transport, cleaning and recycling of waste containers.",60100000,2028-04-30,stated end date,,False,,,,False,,,NOR
+not_due,736823-2024,2024-12-03,Bergen kommune - Innkjøp konsern,"IK-EEA 041-2024 Group Life Insurance, Bergen municipality",66510000,2030-12-31,stated end date,,False,,,,False,,,NOR
+not_due,317180-2025,2025-05-16,Statens vegvesen,Procurement of a chatbot as a service,72000000,2033-05-09,start + duration,3.0,False,,,,False,,,NOR
+not_due,289613-2024,2024-05-16,Directorate for Civil Protection (DSB),"Framework agreements for clothing, personal field, protection and security equipment for the Norwegian Civil Defence.",18000000,2028-05-06,stated end date,12.0,True,274144-2026,2026-04-22,Woollen clothing for the Norwegian Civil Defence,False,142.0,706.0,NOR
+not_due,345320-2025,2025-05-28,Norwegian Police Shared Services,Shield Riot Control,35200000,2029-04-11,start + duration,1.0,True,149185-2026,2026-03-04,Riot control equipment,False,93.0,280.0,NOR
+not_due,493599-2025,2025-07-29,Tønsberg kommune,Cloud-based operations,72000000,2031-06-14,stated end date,,False,,,,False,,,NOR
+not_due,571529-2025,2025-09-02,Kongsvinger Kommune,Qualification - User managed personal assistant (BPA) for municipalities in the Kongsvinger region 2025 - 2029.,85300000,2029-09-01,start + duration,6.0,False,,,,False,,,NOR
+not_due,429826-2025,2025-07-03,NORCE,Framework agreement gases for industry and laboratory use,24100000,2029-09-05,stated end date,,False,,,,False,,,NOR
+not_due,792721-2025,2025-11-28,SYKEHUSINNKJØP HF,Competition: Hemostasis products for the hospitals in Helse Sør-Øst (the south-east health region),33140000,2030-02-03,stated end date,9.0,True,31473-2026,2026-01-16,Competition: Anaesthesia and intensive products (part 1) for the health companies in Helse Sør-Øst and FMA,False,46.0,49.0,NOR
+not_due,54065-2025,2025-01-27,Arendal kommune,Printing services,79800000,2028-05-01,stated end date,0.0,False,,,,False,,,NOR
+not_due,458774-2025,2025-07-14,Oslo kommune v/ Gravplassetaten,Procurement of a new professional system for Gravplassetaten,72000000,2031-07-14,start + duration,,False,,,,False,,,NOR
+not_due,763870-2025,2025-11-18,Hamar kommune,"Group life, framework agreement case no. 25/9398",66511000,2029-11-14,start + duration,3.0,False,,,,False,,,NOR
+not_due,598968-2024,2024-10-04,Hålogaland Ressursselskap IKS,Hålogaland Ressursselskap IKS - Framework agreement electric power 2025 - 2028,09310000,2028-12-30,stated end date,,False,,,,False,,,NOR
+not_due,656421-2025,2025-10-07,BIR AS,"Procurement of fuel oil, diesel and diesel installations.",09135100,2031-09-30,start + duration,2.0,True,551840-2026,2026-08-10,"Procurement of fuel oil, diesel and diesel installations.",False,252.0,307.0,NOR
+not_due,67999-2025,2025-01-31,SYKEHUSINNKJØP HF,"Framework agreements for engineering design group management (PGL), Helse Bergen HF",71000000,2028-11-01,stated end date,,False,,,,False,,,NOR
+not_due,528426-2025,2025-08-12,Oslo kommune v/ Velferdsetaten,Procurement of temporary residential offers,85000000,2027-12-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,514161-2025,2025-08-06,Sandnes kommune,Framework agreement for the delivery of electrical services and electrical materials.,50711000,2029-08-01,start + duration,6.0,False,,,,False,,,NOR
+not_due,360408-2025,2025-06-04,Nedre Romerike vann- og avløpsselskap IKS,Procurement of AOM system,72260000,2029-05-27,stated end date,3.0,False,,,,False,,,NOR
+not_due,634593-2025,2025-09-29,SYKEHUSINNKJØP HF,Delivery to Dalane DPS,55521200,2029-09-30,stated end date,1.0,True,724417-2026,2026-10-20,Framework agreement for the delivery of pizzas to St.Olavs Hospital.,False,323.0,386.0,NOR
+not_due,274723-2025,2025-04-29,SYKEHUSINNKJØP HF,"Tool for strong two factor authentication eIDAS high level with FIDO2, Helse Nord ICT",48732000,2031-05-15,stated end date,1.0,False,,,,False,,,NOR
+not_due,641193-2025,2025-10-01,Regionalt Innkjøp i Kongsvingerregionen,Tradesman services - glass/sun screening - for the municipalities in the Kongsvinger region 2025-2029,50000000,2029-09-15,start + duration,1.0,False,,,,False,,,NOR
+not_due,426485-2025,2025-07-02,Regionalt Innkjøp i Kongsvingerregionen,Consumable equipment and waste containers for sanitation for Solør Renovasjon IKS and Glåmdal Interkommunale Renovasjonsselskap IKS 2025-2029,34928480,2029-06-18,start + duration,6.0,False,,,,False,,,NOR
+not_due,543486-2024,2024-09-10,SYKEHUSINNKJØP HF,"Framework agreements for consulting engineer electro (RIE), and consultant engineer for fire (RIBr), Helse Bergen HF",71300000,2028-11-01,stated end date,7.0,True,816419-2025,2025-12-09,"Procurement of resources as ITB responsible (ITBA) and Consulting ITB (RITB) for the project Årstadhuset, Helse Bergen HF.",False,8.0,455.0,NOR
+not_due,693104-2025,2025-10-21,Direktoratet for samfunnssikkerhet og beredskap (DSB),Framework agreement for consultancy services - knowledge based decision basis and socio-economic analyses.,73000000,2029-09-30,stated end date,13.0,False,,,,False,,,NOR
+not_due,725217-2024,2024-11-28,Trøndelag fylkeskommune,Parking services - operation of parking installations Heimdal VGS in Trondheim.,63712400,2029-10-01,stated end date,3.0,False,,,,False,,,NOR
+not_due,406528-2025,2025-06-25,Ålesund kommune,"Procurement - Production and delivery of meals to institutions and persons living at home, 2025",55520000,2028-06-19,start + duration,1.0,False,,,,False,,,NOR
+not_due,341592-2025,2025-05-27,Innkjøpsservice Advokatfirma AS,Framework agreement for consultancy services - Cooperating municipalities.,71000000,2028-05-08,stated end date,8.0,False,,,,False,,,NOR
+not_due,43444-2024,2024-01-22,STATSBYGG,Project New Government Block - H198 Consultancy assignment for economic construction assistance,71321100,2029-12-31,stated end date,,True,855459-2025,2025-12-23,Project 1283201 Reimbursement of the Sysselmestergården and Bergmesterboligen Consultancy assignments Kalkulatør H004,False,22.0,701.0,NOR
+not_due,722431-2024,2024-11-27,Bane NOR SF,Procurement - Framework agreement for security services,50220000,2028-10-31,stated end date,,False,,,,False,,,NOR
+not_due,688069-2025,2025-10-20,Utenriksdepartementet,"Independent inspections with project implementation, technical assistance and capacity building.",73000000,2029-09-17,stated end date,,False,,,,False,,,NOR
+not_due,430141-2025,2025-07-03,Rogaland fylkeskommune,Skeisvang Sixth Form College. Renovation and new construction - E206 Floor laying and painting work,45000000,2028-05-29,stated end date,1.0,False,,,,False,,,NOR
+not_due,454636-2025,2025-07-11,Innherred Renovasjon IKS,Framework agreement - Bag & Sack 2025,19640000,2029-02-07,stated end date,6.0,False,,,,False,,,NOR
+not_due,679086-2025,2025-10-15,FORSVARSMATERIELL,Framework agreement for the purchase of industrial gas,24110000,2029-09-25,start + duration,1.0,False,,,,False,,,NOR
+not_due,380930-2025,2025-06-12,Stortinget,Framework agreement for procurement assistance.,79418000,2029-06-12,start + duration,,False,,,,False,,,NOR
+not_due,746617-2025,2025-11-11,Norconsult Norge AS,Partnering contract Bodal sewage treatment facility (machine and process).,45232421,2029-12-31,stated end date,3.0,True,330321-2026,2026-05-13,Partnering contract for Bodal sewage treatment facility,False,163.0,183.0,NOR
+not_due,389926-2024,2024-07-01,Miljødirektoratet,National monitoring of river mussels 2024-2029,90721700,2029-12-31,years in title,1.0,False,,,,False,,,NOR
+not_due,228306-2024,2024-04-17,Husbanken,Procurement of a framework agreement for IT consultancy services 2024,72220000,2028-02-18,stated end date,,False,,,,False,,,NOR
+not_due,580907-2025,2025-09-05,Lier kommune,Emptying and transport of sludge from small sewage installations.,90513600,2028-12-31,stated end date,,False,,,,False,,,NOR
+not_due,399959-2025,2025-06-20,Statens vegvesen,E9551 Operational contract for electrical installations Helgeland and Salten 2025-2030,65320000,2030-08-31,stated end date,4.0,True,117838-2026,2026-02-19,E9452 - Operation and maintenance contract - Electrical contract Møre og Romsdal 2026 - 2031,False,80.0,244.0,NOR
+not_due,127703-2025,2025-02-26,Telemark fylkeskommune,School library system,72220000,2028-01-02,stated end date,2.0,False,,,,False,,,NOR
+not_due,734543-2025,2025-11-06,Norges vassdrags- og energidirektorat (NVE),Execution of avalanche protection for honningsvåg centre,45000000,2028-10-31,stated end date,1.0,False,,,,False,,,NOR
+not_due,682859-2025,2025-10-16,Digitale Gardermoen IS,Procurement of digital home nursing/home visits,85141210,2029-10-16,start + duration,,False,,,,False,,,NOR
+not_due,648733-2025,2025-10-03,Stange kommune,25/659 Winter operations for Stange municipality,90620000,2030-07-25,start + duration,0.0,False,,,,False,,,NOR
+not_due,274303-2025,2025-04-29,Løten Kommune,"ARK, RI, PL and SHA consultant",71000000,2029-08-01,stated end date,0.0,False,,,,False,,,NOR
+not_due,741251-2024,2024-12-04,Stortinget,Framework agreement - Moving services,60000000,2028-11-30,stated end date,,False,,,,False,,,NOR
+not_due,506106-2025,2025-08-01,Sandnes kommune,Books and media for Sandnes library,22113000,2029-06-17,start + duration,1.0,False,,,,False,,,NOR
+not_due,687184-2025,2025-10-20,Oslobygg KF,Project Management Services - OBF,71541000,2029-05-19,stated end date,16.0,True,465520-2026,2026-07-07,Project Director with management staff to manage the execution of the Mortensrud project,False,218.0,260.0,NOR
+not_due,541462-2025,2025-08-19,Innkjøpsservice Advokatfirma AS,Fresh fish cooperating municipalities,03310000,2029-04-03,stated end date,0.0,False,,,,False,,,NOR
+not_due,713074-2025,2025-10-29,STATSBYGG,2025/3443 Framework agreement for service and maintenance of sun screening at properties in Østfold as well as parts of Akershus and Vestfold.,50700000,2029-09-18,start + duration,4.0,True,95708-2026,2026-02-10,"2025/5926 Framework agreement for service, maintenance and replacement of gates in Østfold and the prisons in Vestfold.",False,71.0,104.0,NOR
+not_due,579141-2025,2025-09-04,Drammen Eiendom KF,"Framework agreement ventilation installations, heat pump installations and refrigeration installations.",45331210,2029-09-15,stated end date,6.0,False,,,,False,,,NOR
+not_due,141452-2025,2025-03-04,Rogaland fylkeskommune,Electro Drift Sør-Rogaland E1153 2025-2027,50230000,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,701080-2025,2025-10-23,Sirkula IKS,Framework agreement- Transport of glass and metal packaging,90500000,2029-09-30,stated end date,3.0,False,,,,False,,,NOR
+not_due,546065-2025,2025-08-21,Norsk Tipping AS,Information Security,72000000,2028-06-30,stated end date,0.0,True,138691-2026,2026-02-27,IT Security Partner,False,88.0,190.0,NOR
+not_due,83427-2024,2024-02-08,INNLANDET FYLKESKOMMUNE,Passenger car/minibus 2024: Gudbrandsdalen,60100000,2028-06-30,stated end date,,True,220269-2026,2026-03-31,Passenger transport 2027,False,120.0,782.0,NOR
+not_due,225544-2024,2024-04-17,Oslo kommune v/ Fornebubanen,"Framework, Fornebu station and base (K5A) (new)",45000000,2028-02-25,stated end date,3.0,False,,,,False,,,NOR
+not_due,297890-2025,2025-05-08,Innherred Anskaffelser,Procurement of an identity system for Digitale Innherred KO,72000000,2029-04-24,stated end date,2.0,False,,,,False,,,NOR
+not_due,609942-2025,2025-09-18,Troms fylkeskommune,Fruit and vegetables to Troms County,03220000,2029-09-09,start + duration,,False,,,,False,,,NOR
+not_due,345217-2025,2025-05-28,Utlendingsnemnda,(24/655) Cleaning services,90000000,2028-05-31,stated end date,,False,,,,False,,,NOR
+not_due,177651-2024,2024-03-25,Mjøsanlegget AS,"Electro and automation, framework agreement.",50000000,2028-04-14,stated end date,,False,,,,False,,,NOR
+not_due,261540-2025,2025-04-23,Inventura AS,"Delivery of food to Haramssenteret, including operation of production kitchens and cafeteria.",55320000,2031-05-02,stated end date,,False,,,,False,,,NOR
+not_due,146902-2024,2024-03-11,Stavanger kommune,Procurement of a flushing and suction vehicle,34144410,2030-03-31,stated end date,,True,43146-2026,2026-01-21,2025 Procurement of a new flushing and suction vehicle,False,51.0,681.0,NOR
+not_due,784126-2025,2025-11-26,Nasjonalbiblioteket,"Camera and TV production for an annual event, Fosseforedraget",92220000,2029-11-24,start + duration,,False,,,,False,,,NOR
+not_due,128957-2025,2025-02-26,Ringerike Kommune,Framework agreement for electrical services,51000000,2028-10-10,stated end date,,False,,,,False,,,NOR
+not_due,740215-2024,2024-12-04,Horten kommune,Suction and flushing services - framework agreement,90912000,2028-01-31,stated end date,1.0,False,,,,False,,,NOR
+not_due,762759-2025,2025-11-18,NORGES BANK,GYPSUM Verification Services - qualification,79000000,2029-11-15,start + duration,1.0,False,,,,False,,,NOR
+not_due,763988-2024,2024-12-13,Sirkula IKS,"(24-282) Consultancy services for building and construction projects, landfill gas, landfill andige water and surface water, framework agreement.",71000000,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,692105-2025,2025-10-21,Volda Kommune,Service agreement emptying sludge.,90513800,2030-12-31,stated end date,3.0,False,,,,False,,,NOR
+not_due,744047-2025,2025-11-10,Oslo kommune v/ Vann- og avløpsetaten,Framework agreement building materials,44110000,2028-11-09,start + duration,0.0,True,125094-2026,2026-02-23,Framework agreement building materials,False,84.0,105.0,NOR
+not_due,712166-2024,2024-11-21,Vestfold fylkeskommune,Library System,92511000,2032-10-14,stated end date,2.0,False,,,,False,,,NOR
+not_due,777265-2024,2024-12-18,Finanstilsynet,Suptech solution - hub for EU/EEA reporting (XBRL / XML),72600000,2028-12-16,stated end date,1.0,False,,,,False,,,NOR
+not_due,727950-2025,2025-11-04,Bærum kommune,Framework agreement for the procurement of services and products connected to radon measurement.,71620000,2029-10-31,stated end date,3.0,False,,,,False,,,NOR
+not_due,747212-2025,2025-11-11,Departementenes sikkerhets- og serviceorganisasjon,Canteen services,55510000,2033-10-17,start + duration,3.0,False,,,,False,,,NOR
+not_due,281038-2025,2025-04-30,Stange kommune,24/3212 Various Trade services,50000000,2028-12-31,stated end date,3.0,False,,,,False,,,NOR
+not_due,136572-2024,2024-03-06,Bjørnafjorden kommune,Operation and maintenance of water and sewage installations.,90400000,2034-05-20,stated end date,,False,,,,False,,,NOR
+not_due,111424-2025,2025-02-19,Sigdal kommune,Emptying sewage sludge in sparsely populated areas and internal transport of sludge.,90513000,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,107098-2025,2025-02-18,Stavanger kommune,"Sprinkler installations, service, improvement and maintenance.",50000000,2029-01-01,stated end date,3.0,False,,,,False,,,NOR
+not_due,769442-2025,2025-11-20,Oslo kommune v/ Boligbygg Oslo KF,"Framework agreement for engineering design services for modernisation and/or replacement of lifts, as well as condition evaluations and follow-up of service agreements.",71310000,2029-11-08,start + duration,4.0,False,,,,False,,,NOR
+not_due,396846-2025,2025-06-19,Kolumbus AS,Framework agreement for electric bicycle for bike-share - K24-39,34430000,2029-06-12,start + duration,4.0,False,,,,False,,,NOR
+not_due,265141-2024,2024-05-03,Innkjøpsservice Advokatfirma AS,"medicines, limited products and packing multi-dose, Beiarn municipality.",33000000,2028-05-12,stated end date,,False,,,,False,,,NOR
+not_due,440601-2025,2025-07-07,Forsvarsbygg,R01773 - User surveys,79311200,2029-07-04,start + duration,,False,,,,False,,,NOR
+not_due,206819-2025,2025-04-01,Statens vegvesen,Project: E134 Vågslid-Seljestad - Lot: E134 Røldal-Seljestad,45000000,2031-05-14,stated end date,3.0,False,,,,False,,,NOR
+not_due,527972-2025,2025-08-12,Departementenes sikkerhets- og serviceorganisasjon,Procurement of a general cloud (IaaS/PaaS),72000000,2032-06-10,start + duration,,False,,,,False,,,NOR
+not_due,552494-2025,2025-08-25,SYKEHUSINNKJØP HF,NEW notice: Installation services for Sykehuspartner HF,51000000,2029-08-08,start + duration,3.0,False,,,,False,,,NOR
+not_due,454280-2025,2025-07-11,Universitetet i Oslo,Cleaning services at Nedre Blindern,90919000,2029-05-30,stated end date,7.0,True,636015-2026,2026-09-16,"Cleaning services for Øvre Blindern - BL13, BL14, BL15, BL29, BL30 and BL49.",False,289.0,432.0,NOR
+not_due,457445-2025,2025-07-14,Bærum kommune,Framework agreement for procurement assistance.,79418000,2029-08-17,stated end date,9.0,False,,,,False,,,NOR
+not_due,621352-2024,2024-10-15,Norsk Helsenett SF,24/00860 Framework agreement for assistance in VAT distribution keys and government financial management - FHI,79412000,2028-12-08,stated end date,2.0,False,,,,False,,,NOR
+not_due,324658-2025,2025-05-20,Oslo kommune v/ Utviklings- og kompetanseetaten,EB23/1796 Procurement of digital medication support,85140000,2029-05-07,start + duration,2.0,False,,,,False,,,NOR
+not_due,785960-2024,2024-12-20,Lier kommune,Monitoring programme Ytre Oslofjord,73000000,2029-12-31,stated end date,,False,,,,False,,,NOR
+not_due,606418-2024,2024-10-08,Ringerike Kommune,Framework agreement - Taxi services,60120000,2028-10-01,stated end date,,False,,,,False,,,NOR
+not_due,738080-2024,2024-12-03,Bergen kommune - Innkjøp konsern,IK-EEA 039-2024 Occupational injury insurance Bergen municipality,66510000,2030-12-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,583162-2025,2025-09-08,Sandnes kommune,"Dynamic purchasing system for assistance, consultancy and project management.",72000000,2030-01-01,stated end date,,True,572249-2026,2026-08-18,Procurement of a project management tool,False,260.0,344.0,NOR
+not_due,690792-2024,2024-11-13,Oslobygg KF,Inspections in accordance with the Machine Regulations.,50000000,2028-08-04,stated end date,1.0,False,,,,False,,,NOR
+not_due,722228-2025,2025-10-31,Oslo kommune v/ Vann- og avløpsetaten,Framework agreement for servers,48820000,2033-10-07,start + duration,1.0,False,,,,False,,,NOR
+not_due,359050-2025,2025-06-04,Sunnhordland Innkjøpsforum v/ Bømlo kommune,"Framework agreement for furniture for offices, schools, nurseries and institutions with the accompanying services.",39100000,2029-06-02,start + duration,3.0,False,,,,False,,,NOR
+not_due,735691-2025,2025-11-06,STATSBYGG,2025/3832 Framework agreement with one tenderer for ventilation and cooling work in Sogn.,42500000,2029-10-27,start + duration,1.0,True,185600-2026,2026-03-18,2025/4542 Framework agreement with one tenderer for ventilation work for properties in Tromsø.,False,107.0,132.0,NOR
+not_due,556806-2025,2025-08-26,Trondheim kommune,Framework agreement for digital area protection for municipal schools and nurseries.,92222000,2029-08-15,start + duration,,False,,,,False,,,NOR
+not_due,210123-2025,2025-04-02,Bærum kommune,Framework agreement for the procurement of computer glasses and vision tests.,33734000,2029-03-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,782138-2024,2024-12-20,Råde Kommune,Cleaning products - sub-contracts,39800000,2028-09-30,stated end date,4.0,False,,,,False,,,NOR
+not_due,79653-2025,2025-02-05,Bergen kommune - Innkjøp konsern,IK-EEA 099-2024 Procurement of VMware licences for Bergen municipality,48000000,2027-12-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,675843-2025,2025-10-15,KRISTIANSAND KOMMUNE,Framework agreement - Flushing,90912000,2033-03-01,stated end date,4.0,False,,,,False,,,NOR
+not_due,502875-2024,2024-08-21,Politiets fellestjenester,Archive and case handling system for the National ID Centre (NID).,72222300,2028-06-27,stated end date,,False,,,,False,,,NOR
+not_due,406489-2025,2025-06-25,Bærum kommune,Framework agreement for the purchase of inspections and service of medical equipment and aids.,50000000,2029-06-30,stated end date,2.0,False,,,,False,,,NOR
+not_due,762934-2025,2025-11-18,Folkehallene IKS,Framework agreement consumables - sanitation and cleaning,33760000,2027-12-01,stated end date,3.0,False,,,,False,,,NOR
+not_due,245349-2025,2025-04-15,Namsskogan kommune,Winter maintenance on municipal roads and open spaces in the centre of Røyrvik.,90620000,2028-04-30,stated end date,,False,,,,False,,,NOR
+not_due,438707-2025,2025-07-07,Hadeland og Ringerike Avfallsselskap AS,Transport and treatment of residue waste - HRA,90510000,2028-12-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,582550-2025,2025-09-08,FORSVARSMATERIELL,New - procurement of consumables for service dogs.,03140000,2029-09-05,start + duration,1.0,False,,,,False,,,NOR
+not_due,443843-2025,2025-07-08,Vestland fylkeskommune,"Procurement of auditing services for performance audits, eigarskap inspections and other hourly services.",79200000,2029-06-30,stated end date,2.0,False,,,,False,,,NOR
+not_due,597390-2024,2024-10-03,Oslo kommune v/ Bydel Nordre Aker,Kjøp av varmmat til Myrer Omsorg,55520000,2028-09-30,stated end date,3.0,False,,,,False,,,NOR
+not_due,780821-2025,2025-11-25,Lillestrøm Kommune,"Framework agreement for toys, games and art materials.",37000000,2028-01-11,stated end date,,False,,,,False,,,NOR
+not_due,615834-2025,2025-09-19,Tromsø kommune,Sanitation - The Port of Tromsø,90000000,2028-02-29,stated end date,2.0,False,,,,False,,,NOR
+not_due,697356-2025,2025-10-22,Gjøvikregionen - Anskaffelser,113267 Groceries in consumer packages Gjøvik municipality,15000000,2029-11-30,stated end date,2.0,False,,,,False,,,NOR
+not_due,447048-2025,2025-07-09,Norsk pasientskadeerstatning (NPE),"Procurement scheme - Delivery of expert services from doctor specialists, dentist specialists, dentists and specialised nurses for The Norwegian Patient Injury Compensation.",75122000,2035-01-31,stated end date,1.0,False,,,,False,,,NOR
+not_due,412270-2025,2025-06-26,Miljødirektoratet,Digital Learning Platform,80420000,2028-05-27,start + duration,5.0,False,,,,False,,,NOR
+not_due,719163-2025,2025-10-30,Øvre Romerike Innkjøpssamarbeid,Project management for the procurement and implementation of a new ERP system for Ullensaker municipality.,72000000,2027-12-31,stated end date,9.0,True,220311-2026,2026-03-31,Operational control system for water and sewage Ullensaker,False,120.0,152.0,NOR
+not_due,176672-2024,2024-03-25,Trøndelag fylkeskommune,Operational contract 5004 Ytre Namdal 2024 - 2029,45233141,2029-08-31,stated end date,,False,,,,False,,,NOR
+not_due,230490-2025,2025-04-09,Indre Agder og Telemark Avfallsselskap Iks,Treatment of residue waste,90000000,2028-06-30,stated end date,,False,,,,False,,,NOR
+not_due,82400-2024,2024-02-08,Kristiansand Havn IKS,Procurement of insurance,66510000,2028-01-25,stated end date,,False,,,,False,,,NOR
+not_due,461689-2025,2025-07-15,Rogaland fylkeskommune,"Skeisvang Sixth Form College. Renovation and new construction - E204 Joinery work including fittings, roofing, glass and facade system, fire proofing and fixtures.",45000000,2028-05-29,stated end date,2.0,False,,,,False,,,NOR
+not_due,548834-2025,2025-08-22,Bodø Kommune,2025/969 - Procurement of institutional households/groceries,15000000,2029-07-07,start + duration,2.0,False,,,,False,,,NOR
+not_due,368742-2024,2024-06-21,Kinect Energy AS,Procurement of electricity Melhus municipality,09310000,2028-12-31,stated end date,,False,,,,False,,,NOR
+not_due,343493-2025,2025-05-28,Sandnes kommune,"Framework agreement - Temporary staff services, educational personnel.",80110000,2029-03-31,start + duration,,False,,,,False,,,NOR
+not_due,571162-2025,2025-09-02,Statens vegvesen,"Framework agreement for the production, distribution and distribution of vehicle registrations.",22000000,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,112736-2025,2025-02-19,FERDE AS,Main bank agreement for Ferde AS - Phase 1 qualification phase.,66110000,2029-02-28,stated end date,,False,,,,False,,,NOR
+not_due,791457-2025,2025-11-28,Vestland fylkeskommune,Reinhald to dental clinics,90910000,2029-11-27,start + duration,7.0,False,,,,False,,,NOR
+not_due,189178-2025,2025-03-25,Bærum kommune,Qualification - Partnering contract Safer everyday life 2.0 - Procurement of connected and sustainable services by the use of welfare technology and Digital home follow-up.,72220000,2030-03-04,stated end date,,False,,,,False,,,NOR
+not_due,555968-2025,2025-08-26,Møre og Romsdal Fylkeskommune,2025-032 Cleaning Services Campus Kristiansund,90919000,2030-06-16,stated end date,5.0,False,,,,False,,,NOR
+not_due,320330-2025,2025-05-19,Domstoladministrasjonen,Framework agreement av-consultant,72220000,2029-02-03,start + duration,,True,655556-2026,2026-09-23,"Framework agreement , technical consultancy services for Helgeland Havn IKS",False,296.0,492.0,NOR
+not_due,719472-2025,2025-10-30,FORSVARSMATERIELL,Contract award notice - Procurement of wool clothing lot 1,18000000,2028-04-28,stated end date,4.0,False,,,,False,,,NOR
+not_due,773097-2024,2024-12-17,Gjøvikregionen - Anskaffelser,"223056 Back-up power generator for the operation of pressure boosting stations, Østre Toten kommune",30237280,2029-05-01,stated end date,,False,,,,False,,,NOR
+not_due,457506-2025,2025-07-14,Universitetet i Stavanger,Consultancy and training services for Horizon Europe and the Research Council of Norway announcements for outstanding research.,73000000,2029-07-07,start + duration,,False,,,,False,,,NOR
+not_due,612065-2025,2025-09-18,Nye Veier,"Framework agreement, property services",98341130,2029-09-16,start + duration,3.0,False,,,,False,,,NOR
+not_due,396066-2024,2024-07-03,Midtre Namdal Avfallsselskap IKS,"Transport, reception and treatment of hazardous waste (1)",90520000,2028-08-31,stated end date,,False,,,,False,,,NOR
+not_due,660026-2024,2024-10-30,Snåsa kommune,Framework agreement winter maintenance on municipal roads - Snåsa municipality,90620000,2028-04-15,stated end date,,False,,,,False,,,NOR
+not_due,360161-2025,2025-06-04,Kongsberg kommunale eiendom KF,Winter operations and sweeping,90620000,2028-09-01,stated end date,,False,,,,False,,,NOR
+not_due,452908-2025,2025-07-11,Sunnfjord Miljøverk IKS (SUM),Residue waste SUM - New notice,90510000,2029-12-31,stated end date,0.0,False,,,,False,,,NOR
+not_due,787571-2025,2025-11-27,Justervesenet,Consultancy services for the development of an ICT system.,72000000,2029-11-27,start + duration,,True,824756-2025,2025-12-11,Consultancy services for the development of an ICT system.,False,10.0,14.0,NOR
+not_due,545947-2024,2024-09-11,Nordkapp Kommune,Collection of industrial waste,90000000,2028-08-31,stated end date,,False,,,,False,,,NOR
+not_due,788549-2025,2025-11-27,Helse Sør-Øst RHF,Contract 8240 Arts Consultant - New Aker and New Rikshospitalet,92312000,2031-11-27,start + duration,8.0,True,810991-2025,2025-12-08,Contract 8240 Arts Consultant - New Aker and New Rikshospitalet,False,7.0,11.0,NOR
+not_due,388134-2025,2025-06-16,UiT Norges arktiske universitet,(25115) Shipping services and technical operations,73000000,2029-06-30,stated end date,,False,,,,False,,,NOR
+not_due,764712-2025,2025-11-18,Modum kommune,Procurement of an establishment supervisor,79400000,2029-12-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,690005-2025,2025-10-20,"Anskaffelser i Akershus, Buskerud og Østfold KO",Procurement of digital teaching aids,80200000,2029-08-11,start + duration,2.0,False,,,,False,,,NOR
+not_due,787231-2025,2025-11-27,Bergen kommune - Innkjøp konsern,IK-EEA 063-2025 Integration Platform (iPaas),72000000,2030-12-01,stated end date,6.0,False,,,,False,,,NOR
+not_due,695760-2025,2025-10-22,Lillestrøm Kommune,Procurement of a lorry for outdoor areas,34140000,2030-10-17,start + duration,,False,,,,False,,,NOR
+not_due,262611-2025,2025-04-23,Politiets fellestjenester,Services,64100000,2028-05-25,stated end date,3.0,False,,,,False,,,NOR
+not_due,697888-2025,2025-10-22,Asker municipality,Kloppedalen BOS - total contract,45000000,2027-12-31,stated end date,6.0,False,,,,False,,,NOR
+not_due,788967-2025,2025-11-27,Tvedestrand kommune,Framework agreement ventilation services for Tvedestrand municipality,50000000,2029-11-24,start + duration,4.0,False,,,,False,,,NOR
+not_due,503676-2025,2025-08-01,STATSBYGG,Framework agreement for security guard services at Gamlehaugen,79713000,2029-07-15,start + duration,,False,,,,False,,,NOR
+not_due,91869-2025,2025-02-11,Østfoldmuseene,Framework agreement for the delivery of electricity,09310000,2029-03-19,stated end date,3.0,False,,,,False,,,NOR
+not_due,553221-2025,2025-08-25,Finansdepartementet,"Portfolio monitoring, screening and company information",73220000,2031-12-31,stated end date,,False,,,,False,,,NOR
+not_due,653821-2025,2025-10-06,Kristiansund kommune,KK - Concession contract - Hire and operation of cinemas and kiosks in Kristiansund municipality.,92100000,2037-12-31,stated end date,,False,,,,False,,,NOR
+not_due,633751-2025,2025-09-29,Norges vassdrags- og energidirektorat (NVE),"Procurement of Server, Storage and Network Equipment",48820000,2029-09-08,start + duration,2.0,False,,,,False,,,NOR
+not_due,395570-2025,2025-06-19,Åmot kommune,ÅM-25-06 Framework agreement Internet and TV for municipal residences.,72400000,2028-06-18,start + duration,,False,,,,False,,,NOR
+not_due,303905-2025,2025-05-13,Ålesund kommune,"Procurement - Transport of containers treatment facilities, Attvin, 2024",90000000,2029-04-24,start + duration,1.0,False,,,,False,,,NOR
+not_due,792395-2025,2025-11-28,Narvik kommune,Snow clearing at municipal buildings,90620000,2029-11-24,stated end date,6.0,False,,,,False,,,NOR
+not_due,767157-2025,2025-11-19,Sametinget,Framework agreement for Northern Sami teaching aids,22111000,2029-11-19,start + duration,1.0,True,818054-2025,2025-12-10,Framework agreement for lule sami teaching aids (1),False,9.0,21.0,NOR
+not_due,659503-2024,2024-10-30,Åseral kommune,Framework agreement winter maintenance,90620000,2028-10-13,stated end date,1.0,False,,,,False,,,NOR
+not_due,380049-2025,2025-06-12,Tromsø kommune,Education administrative system (OAS),72000000,2028-11-01,stated end date,,False,,,,False,,,NOR
+not_due,635798-2025,2025-09-29,Fredrikstad kommune,Sweeping and cleaning outdoor and P-house version 2,90610000,2029-09-25,start + duration,,False,,,,False,,,NOR
+not_due,388308-2025,2025-06-16,Nesodden kommune,"Collection of trade waste, service contract",90000000,2028-08-23,stated end date,,True,77374-2026,2026-02-03,Collection of industrial waste,False,64.0,232.0,NOR
+not_due,640368-2025,2025-10-01,Regionalt Innkjøp i Kongsvingerregionen,"Tradesman services - painter, wallpaper and floor coverings - for the municipalities in the Kongsvinger region 2025-2029",50000000,2029-09-24,start + duration,2.0,False,,,,False,,,NOR
+not_due,392088-2025,2025-06-18,Sunnfjord Miljøverk IKS (SUM),Transport and treatment of food waste SUM,90510000,2029-06-30,stated end date,4.0,True,190765-2026,2026-03-19,Transport and treatment of wood SUM,False,108.0,274.0,NOR
+not_due,585156-2025,2025-09-08,FORSVARSMATERIELL,"Procurement of a framework agreement for sound, pictures and white goods.",39700000,2029-09-05,start + duration,2.0,False,,,,False,,,NOR
+not_due,182060-2025,2025-03-20,Norsk filminstitutt,Public Survey,79310000,2028-12-31,stated end date,3.0,False,,,,False,,,NOR
+not_due,404734-2025,2025-06-24,Stiftelsen Tradebroker,Coffee and drink vending machines with accompanying products and services.,15860000,2028-06-30,stated end date,,False,,,,False,,,NOR
+not_due,341469-2025,2025-05-27,Bane NOR SF,Procurement of certification for welders,79132000,2030-03-31,stated end date,1.0,False,,,,False,,,NOR
+not_due,780152-2025,2025-11-25,Orkland Kommune,25/13230 Open tender competition for Veterinary duty services.,85200000,2028-12-31,stated end date,3.0,False,,,,False,,,NOR
+not_due,729062-2024,2024-11-29,FINNMARK FYLKESKOMMUNE,"Open tender contest, Framework agreement for planning and engineering design services in Finnmark county.",71310000,2028-07-09,stated end date,,False,,,,False,,,NOR
+not_due,222061-2025,2025-04-07,Nesodden kommune,Sweeping services for spaces and roads,90000000,2028-03-31,stated end date,,False,,,,False,,,NOR
+not_due,752772-2025,2025-11-13,Kunnskapsdepartementet,"R&D assignment on quality, character inflation and segregation in various private and public sixth form colleges.",73210000,2027-12-15,stated end date,5.0,False,,,,False,,,NOR
+not_due,380116-2025,2025-06-12,Norsk Helsenett SF,25/00180 Procurement of a follow-up and result evaluation of Bo safe home reform - The Norwegian Directorate of Health,73200000,2029-06-04,stated end date,,False,,,,False,,,NOR
+not_due,782111-2024,2024-12-20,VOIS - Vestfold Offentlige Innkjøpssamarbeid,"VOIS - Road lighting system - Operation, maintenance and construction.",50232100,2029-04-30,stated end date,4.0,False,,,,False,,,NOR
+not_due,600945-2025,2025-09-15,Utlendingsdirektoratet,Framework agreement for compound tradesman services for the National Arrival Centre.,71500000,2029-09-03,stated end date,4.0,False,,,,False,,,NOR
+not_due,677416-2025,2025-10-15,KRISTIANSAND KOMMUNE,Copy of Framework Agreement - Emptying Sludge,90513600,2033-03-21,stated end date,3.0,False,,,,False,,,NOR
+not_due,91128-2025,2025-02-11,The Norwegian Directorate of Immigration,Framework agreement - Project manager and project manager support with competence on construction.,71500000,2028-12-31,stated end date,,False,,,,False,,,NOR
+not_due,674461-2025,2025-10-14,Statens vegvesen,"National road 13 Lovraeidet – Rødsliane, turnkey contract",45000000,2030-10-10,start + duration,3.0,True,97467-2026,2026-02-11,National road 13 Røynevarden 2026,False,72.0,120.0,NOR
+not_due,573012-2025,2025-09-03,Bærum kommune,Procurement of camera monitoring with accompanying services.,92222000,2029-07-11,start + duration,1.0,False,,,,False,,,NOR
+not_due,497924-2024,2024-08-20,Iveland kommune,Competition for a contract for winter maintenance Iveland municipality 2024-2028/30,90620000,2028-04-05,stated end date,12.0,True,283995-2026,2026-04-24,Competition for a contract for winter maintenance Iveland municipality 2026-2028/30,False,144.0,612.0,NOR
+not_due,316926-2025,2025-05-16,Norwegian Police Shared Services,Safety helmets and filters for respiratory protection,35200000,2029-04-11,start + duration,4.0,False,,,,False,,,NOR
+not_due,628998-2024,2024-10-17,Møre og Romsdal Fylkeskommune,Cleaning services Ålesund sixth form college.,90919300,2029-09-16,stated end date,4.0,False,,,,False,,,NOR
+not_due,220017-2024,2024-04-15,Trøndelag fylkeskommune,Second publication: Service contract for multi-function printers (Print as a service).,50310000,2028-07-01,stated end date,,False,,,,False,,,NOR
+not_due,646265-2024,2024-10-24,Stryn municipality,Snow clearing and gritting lot 9.,90620000,2029-04-15,stated end date,,False,,,,False,,,NOR
+not_due,586348-2025,2025-09-09,Forsvarsbygg,"R01842 - Winter maintenance, northern region - Setermoen residential areas",90620000,2030-08-31,stated end date,1.0,True,835020-2025,2025-12-16,"R01889 - Winter maintenance, Northern Region - Evene ́s other areas.",False,15.0,98.0,NOR
+not_due,760557-2024,2024-12-12,Follo Ren IKS,Framework agreement food waste bags,19640000,2028-12-31,stated end date,6.0,False,,,,False,,,NOR
+not_due,514603-2025,2025-08-06,INNLANDET FYLKESKOMMUNE,Public transport services 2026 - Glåmdalen Award,60100000,2039-07-12,start + duration,3.0,True,79461-2026,2026-02-04,Public transport services – Nordre Land,False,65.0,182.0,NOR
+not_due,91229-2025,2025-02-11,Lier Kommune,Leasing a wheeled loader,66114000,2032-03-14,stated end date,4.0,False,,,,False,,,NOR
+not_due,39539-2024,2024-01-19,Fauske kommune,The BPA scheme (user-controlled personal assistance),85000000,2030-11-05,stated end date,,False,,,,False,,,NOR
+not_due,533329-2025,2025-08-14,Tolletaten,Framework agreement - Hand held x-ray apparatuses.,38582000,2029-07-14,start + duration,2.0,False,,,,False,,,NOR
+not_due,565267-2025,2025-08-29,Forsvarsbygg,Framework agreement for cleaning services,90910000,2030-07-02,start + duration,0.0,True,346840-2026,2026-05-21,Periodic cleaning - Trøndelag,False,171.0,265.0,NOR
+not_due,580205-2024,2024-09-26,Porsanger kommune,Snow ploughing,90620000,2028-09-16,stated end date,,False,,,,False,,,NOR
+not_due,700618-2025,2025-10-23,Sirkula IKS,Framework agreements tyres and tyre services Renovasjonsselskapet GLØR IKS,34350000,2029-04-30,stated end date,3.0,True,43150-2026,2026-01-21,Framework agreements tyres and tyre services,False,51.0,90.0,NOR
+not_due,397246-2025,2025-06-19,Statens vegvesen,9164 Buskerud Electro and Road lighting 2025-2030,65320000,2030-08-31,stated end date,3.0,True,61287-2026,2026-01-28,9152 Innlandet road lighting 2026 - 2031,False,58.0,223.0,NOR
+not_due,778804-2024,2024-12-19,Mattilsynet,Framework agreement for VMware licences,72268000,2028-12-31,stated end date,1.0,False,,,,False,,,NOR
+not_due,316627-2024,2024-05-29,Norsk Tipping AS,"Integrity, investigation and preventive services.",79000000,2028-05-30,stated end date,,False,,,,False,,,NOR
+not_due,551124-2025,2025-08-25,Utenriksdepartementet,Framework agreement for the purchase of interior architect services,79931000,2029-08-19,start + duration,15.0,False,,,,False,,,NOR
+not_due,390537-2025,2025-06-17,STATSBYGG,2025/2553 Agreement on green care the National Library of Mo i Rana,77310000,2029-06-17,start + duration,0.0,True,112505-2026,2026-02-17,2026/285 - Agreement on green care - properties in Molde.,False,78.0,245.0,NOR
+not_due,146014-2024,2024-03-11,Tromsø kommune,"Main bank agreement for Tromsø, Karlsøy, Balsfjord, Storfjord and Lyngen municipalities.",66000000,2028-05-31,stated end date,,False,,,,False,,,NOR
+not_due,673080-2025,2025-10-14,Direktoratet for samfunnssikkerhet og beredskap (DSB),"Framework agreement for graphic design, idea and concept development.",79822500,2029-10-01,stated end date,5.0,False,,,,False,,,NOR
+not_due,740647-2023,2023-12-06,Loppa Kommune,Framework agreement for electrical services including materials for Loppa municipality.,50000000,2028-02-01,stated end date,,False,,,,False,,,NOR
+not_due,41607-2025,2025-01-21,Romerike Avfallsforedling IKS,Technical system for sanitation.,30211300,2032-01-01,stated end date,3.0,False,,,,False,,,NOR
+not_due,462189-2025,2025-07-15,Rogaland fylkeskommune,Skeisvang Sixth Form College. Renovation and new construction - E205 Masonry and tiling work,45000000,2028-05-29,stated end date,2.0,False,,,,False,,,NOR
+not_due,92363-2025,2025-02-11,Lier Kommune,Service contract for track production in Lier municipality.,92610000,2032-11-11,stated end date,,False,,,,False,,,NOR
+not_due,320648-2025,2025-05-19,BIR AS,Consultancy services for IT and digitalisation.,72000000,2029-05-01,start + duration,5.0,False,,,,False,,,NOR
+not_due,395621-2025,2025-06-19,Statens vegvesen,9163 Innlandet Elektro 2025-2030,65320000,2030-08-31,stated end date,5.0,True,61287-2026,2026-01-28,9152 Innlandet road lighting 2026 - 2031,False,58.0,223.0,NOR
+not_due,662700-2025,2025-10-09,Lindesnes kommune,Framework agreement for the purchase of work wear and outdoor clothing.,18000000,2029-10-01,start + duration,4.0,False,,,,False,,,NOR
+not_due,576913-2024,2024-09-25,Renovest IKS,Final treatment of residue waste,90000000,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,154228-2025,2025-03-10,Norges vassdrags- og energidirektorat (NVE),Procurement of vessel services in the cloud,72000000,2031-01-21,stated end date,1.0,False,,,,False,,,NOR
+not_due,430912-2025,2025-07-03,Ruter As,Digital signs - Info columns,48813200,2033-06-30,start + duration,,False,,,,False,,,NOR
+not_due,739560-2024,2024-12-04,Norwegian Defence Materiel Agency,Dynamic purchasing system for ship technological services.,71300000,2031-07-31,stated end date,,False,,,,False,,,NOR
+not_due,580148-2025,2025-09-05,Narvik kommune,Winter operations for the Pavement-Stairs Narvik 2025-2030,90620000,2030-04-30,stated end date,4.0,True,296827-2026,2026-04-30,Fixed price for winter operation of the Outer Ankenes area 2026-2031,False,150.0,237.0,NOR
+not_due,356946-2025,2025-06-03,Helfo,Cleaning services Helfo Sola,90910000,2031-08-31,stated end date,,False,,,,False,,,NOR
+not_due,245210-2025,2025-04-15,INNOVASJON NORGE,Event Management Platform Solution,79952000,2032-03-14,stated end date,4.0,False,,,,False,,,NOR
+not_due,3299-2025,2025-01-03,Avfall Sør AS,ERP system,72000000,2028-04-30,stated end date,1.0,False,,,,False,,,NOR
+not_due,229883-2024,2024-04-18,"NIBIO, Norsk institutt for bioøkonomi",23/01248 Procurement of a dynamic procurement scheme for the procurement of food courses.,80590000,2029-01-19,stated end date,1.0,False,,,,False,,,NOR
+not_due,634520-2025,2025-09-29,SYKEHUSINNKJØP HF,Collection and delivery of outgoing letter post for Helse Vest,64110000,2029-10-31,stated end date,2.0,True,305112-2026,2026-05-05,Transport of letter post- Collection and delivery of outgoing letter post for Helse Stavanger HF and Helse Bergen HF.,False,155.0,218.0,NOR
+not_due,684896-2025,2025-10-17,STATSBYGG,2024/3710 Procurement of a Framework Agreement for scanning and modelling of buildings.,72242000,2029-10-07,start + duration,,False,,,,False,,,NOR
+not_due,533427-2025,2025-08-14,Troms fylkeskommune,Project manager for dental clinics - Troms County.,71541000,2028-12-31,stated end date,5.0,False,,,,False,,,NOR
+not_due,531759-2025,2025-08-13,SYKEHUSINNKJØP HF,Autopsy tables for St. Olavs Hospital,33900000,2035-04-01,stated end date,1.0,True,783534-2026,2026-11-11,"Work tables for sterile supply, St Olavs Hospital",False,345.0,455.0,NOR
+not_due,754934-2024,2024-12-10,SYKEHUSINNKJØP HF,Gift certificates for employees for the health companies in Helse Vest,18530000,2028-10-31,stated end date,3.0,True,79963-2026,2026-02-04,Blood donor gifts for the health authorities in Helse Vest,False,65.0,421.0,NOR
+not_due,341453-2025,2025-05-27,Lister og Dalane Avfallsservice AS,Container transport LIDA,90512000,2029-12-31,stated end date,1.0,False,,,,False,,,NOR
+not_due,328844-2025,2025-05-21,VESTBY KOMMUNE,Food procurement - Small procurements,15800000,2029-02-16,stated end date,,False,,,,False,,,NOR
+not_due,601629-2025,2025-09-15,Tromsø kommune,Snow clearing Tromsø Harbour - Breivika outer area,90620000,2028-05-14,stated end date,4.0,True,64454-2026,2026-01-29,"Snow clearing of area 0126 Kvaløysletta south, Kaldfjorden and Hakøya - roads",False,59.0,136.0,NOR
+not_due,692509-2025,2025-10-21,Osterøy kommune,Winter operations Osterøy municipality,90620000,2031-03-31,stated end date,6.0,True,98008-2026,2026-02-11,"Winter operations Osterøy municipality, areas 5, 6 and 7",False,72.0,113.0,NOR
+not_due,676778-2024,2024-11-06,Havforskningsinstituttet,24/01171 Seagoing Reference fleet - 10 vessels 2025-2028,63726700,2028-12-31,stated end date,11.0,True,119804-2026,2026-02-19,26/00195 The Coast Reference Fleet - 13 vessels 2026-2030,False,80.0,470.0,NOR
+not_due,674695-2024,2024-11-06,Bærum kommune,Framework agreement for the purchase of packaging for the Institutional Kitchen in Bærum municipality.,39222100,2028-11-30,stated end date,1.0,False,,,,False,,,NOR
+not_due,694751-2024,2024-11-14,Horisont Miljøpark IKS,Tyres and tyre services Horisont Miljøpark IKS,34350000,2028-10-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,430625-2025,2025-07-03,STATSBYGG,2025/2041 Framework agreement for suction and flushing vehicle services in Bodø and surrounding areas.,90500000,2029-07-02,start + duration,1.0,False,,,,False,,,NOR
+not_due,688849-2025,2025-10-20,Forsvarsbygg,Suction and flushing services for Nordland as well as Agder and Rogaland - two independent sub-contracts (R01722 and R01723),90400000,2030-10-03,start + duration,,False,,,,False,,,NOR
+not_due,627887-2025,2025-09-25,GKI Grenlandskommunenes Innkjøpsenhet,"Cleaning products, soft paper and disposable products.",39830000,2029-09-24,start + duration,,False,,,,False,,,NOR
+not_due,642908-2024,2024-10-23,Drammen Eiendom KF,Krokstad nursing home - turnkey contract with interaction in early phase.,45000000,2028-01-31,stated end date,,False,,,,False,,,NOR
+not_due,613037-2025,2025-09-19,Asker kommune,Renovation of Asker Town Hall - collaboration contract,45210000,2029-04-02,stated end date,4.0,False,,,,False,,,NOR
+not_due,779631-2025,2025-11-25,Bybanen AS,Foliation of wagons for Bybanen AS,50800000,2035-11-24,start + duration,1.0,False,,,,False,,,NOR
+not_due,164403-2024,2024-03-19,Oslobygg KF,Recruiting services,79600000,2028-03-17,stated end date,,False,,,,False,,,NOR
+not_due,26632-2025,2025-01-15,Havforskningsinstituttet,24/00442 Multi-year contract hire vessel quantity estimation NVG Herring 2025 - 2028,60650000,2028-12-31,years in title,,True,433149-2026,2026-06-25,Two hire vessels for estimation of mackerel ecosystem 2027-2028,False,206.0,526.0,NOR
+not_due,402283-2025,2025-06-24,Møre og Romsdal Fylkeskommune,"2025-012 Consumables for cleaning, operation and kitchen",33760000,2028-04-13,start + duration,2.0,False,,,,False,,,NOR
+not_due,164643-2024,2024-03-19,Alver kommune,2023/8443 Purchase of business waste services for Alver municipality.,90500000,2028-05-01,stated end date,,False,,,,False,,,NOR
+not_due,722495-2025,2025-10-31,Interkommunalt Renovasjonsselskap i Midt- og Aust-Telemark AS,Transport and treatment of sludge IRMAT,90512000,2027-12-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,618449-2025,2025-09-22,STAVANGER KONSERTHUS IKS,"Printing services, framework agreement.",79800000,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,360082-2025,2025-06-04,BIR AS,Procurement of a wheeled loader and sorting machine,42418000,2030-06-02,start + duration,,False,,,,False,,,NOR
+not_due,459949-2025,2025-07-15,Rogaland fylkeskommune,Skeisvang Sixth Form College. Renovation and new construction - E360 Ventilation work,45000000,2028-05-29,stated end date,5.0,True,251738-2026,2026-04-14,Karmsund Sixth Form College. New workshop premises - E701 Outdoor works,False,134.0,273.0,NOR
+not_due,93317-2025,2025-02-11,SYKEHUSINNKJØP HF,Waste management and recycling to Helse Bergen HF,90500000,2029-01-15,stated end date,2.0,False,,,,False,,,NOR
+not_due,754921-2025,2025-11-14,VEAS SELVKOST AS,Framework agreement for the procurement of legal services,75231000,2029-12-31,stated end date,10.0,False,,,,False,,,NOR
+not_due,338506-2025,2025-05-26,Kulturit AS,Framework agreement licenses,48000000,2029-05-22,start + duration,0.0,False,,,,False,,,NOR
+not_due,421152-2025,2025-06-30,Norges vassdrags- og energidirektorat (NVE),Framework agreement on submersible level transmitters,38425300,2029-05-15,stated end date,4.0,False,,,,False,,,NOR
+not_due,601040-2025,2025-09-15,Andøy kommune,Licences with license management,72000000,2028-09-07,stated end date,,False,,,,False,,,NOR
+not_due,425634-2025,2025-07-01,Norwegian Police Shared Services (PFT),Procurement of point of sale and booking system,72260000,2028-05-27,start + duration,2.0,False,,,,False,,,NOR
+not_due,394666-2025,2025-06-18,Høyanger kommune,Contract for tools for contract management.,79994000,2028-06-15,start + duration,1.0,False,,,,False,,,NOR
+not_due,325981-2024,2024-06-03,Norsk Helsenett SF,Framework agreement for mapping and installation services 2024,51612000,2028-06-17,stated end date,1.0,False,,,,False,,,NOR
+not_due,39328-2024,2024-01-19,SYKEHUSINNKJØP HF,Vaccination equipment for pandemic for the Norwegian Directorate of Health,33140000,2028-02-29,stated end date,,False,,,,False,,,NOR
+not_due,722323-2025,2025-10-31,Norec,"Procurement of development, operation and maintenance of a website.",72212200,2029-09-30,start + duration,5.0,False,,,,False,,,NOR
+not_due,9200-2025,2025-01-08,Bybanen Utbygging,E86 Framework agreement redevelopment of buildings,45111100,2028-12-31,stated end date,,False,,,,False,,,NOR
+not_due,23844-2024,2024-01-12,Kongsvinger Kommune,Contract award: Travel agency services for municipalities in Innlandet 2023 - 2027,63510000,2027-12-31,years in title,,False,,,,False,,,NOR
+not_due,662015-2025,2025-10-09,Viken Vest Innkjøpssamarbeid (VVI),"(2025/1906) Water meters with an option for software, framework agreement.",38421100,2027-12-05,stated end date,,False,,,,False,,,NOR
+not_due,333775-2025,2025-05-23,Oslo kommune v/ Konsernenheten,Procurement of security guard services Hartvig Nissen Sixth Form College.,79710000,2031-06-30,stated end date,4.0,False,,,,False,,,NOR
+not_due,309228-2025,2025-05-14,ARBEIDS- OG VELFERDSETATEN,Accounting worker with practice - Oslo,80590000,2029-06-30,stated end date,,False,,,,False,,,NOR
+not_due,380710-2025,2025-06-12,Oslo kommune v/ Byrådsavdeling for utdanning,Service for admission and space administration in nurseries for Oslo municipality.,72000000,2028-06-02,start + duration,,False,,,,False,,,NOR
+not_due,736246-2025,2025-11-06,Bergen kommune - Innkjøp konsern,IK-EEA 067-2025 Transport of assistive aids,60000000,2028-01-09,stated end date,,False,,,,False,,,NOR
+not_due,740207-2025,2025-11-07,SYKEHUSINNKJØP HF,Transport services for pharmacy products and treatment aids for patients in Helse Midt-Norway,60000000,2031-11-04,start + duration,2.0,True,266205-2026,2026-04-20,Non-emergency patient transport (day vehicle) for Helse Bergen HF,False,140.0,164.0,NOR
+not_due,568528-2025,2025-09-01,STATSBYGG,2025/3219 - Consultancy services for Statsbygg ́s integration platform.,72000000,2028-08-31,start + duration,2.0,False,,,,False,,,NOR
+not_due,633071-2024,2024-10-18,Havforskningsinstituttet,24/00915 The Coast Reference Fleet - 11 vessels 2024-2028,63726700,2028-10-31,stated end date,10.0,True,119804-2026,2026-02-19,26/00195 The Coast Reference Fleet - 13 vessels 2026-2030,False,80.0,489.0,NOR
+not_due,772749-2025,2025-11-21,Molde Kommune,New crew vehicle - Nordmøre and Romsdal fire and rescue IKS (NORBR),34144213,2035-11-18,start + duration,2.0,False,,,,False,,,NOR
+not_due,348802-2024,2024-06-13,STATSBYGG,Project New Government Block - BUT category 4 - K853 - Procurement of signs and foliation for the new Government Quarter.,44423400,2032-12-31,stated end date,7.0,False,,,,False,,,NOR
+not_due,658273-2025,2025-10-08,Statens vegvesen,C15556 E39 Vikane - Eikangervåg,45000000,2028-02-29,start + duration,9.0,False,,,,False,,,NOR
+not_due,307033-2025,2025-05-13,Vestfold fylkeskommune,Procurement of a quality system,72000000,2031-01-25,stated end date,3.0,False,,,,False,,,NOR
+not_due,716936-2025,2025-10-30,STATSBYGG,1259401 - BUF Lierfoss Turnkey Contract K101,45000000,2028-09-27,start + duration,5.0,False,,,,False,,,NOR
+not_due,461179-2024,2024-07-31,Norsk Helsenett SF,Agreement on plant services with the hire of plants - The Norwegian Health Network SF,77310000,2030-05-31,stated end date,,False,,,,False,,,NOR
+not_due,509463-2025,2025-08-04,GÉANT Vereniging,Open Cloud for Research and Education (OCRE) - IaaS+ Cloud Tender 2024,72000000,2030-02-03,start + duration,0.0,False,,,,False,,,NOR
+not_due,530696-2025,2025-08-13,Sør-Fron Kommune,Procurement of winter maintenance for period 2025/26- 2028/2029 Sør-Fron municipality,90620000,2031-07-07,start + duration,2.0,False,,,,False,,,NOR
+not_due,402672-2024,2024-07-05,Lier Kommune,External warning reception for warning of critiqued conditions 2024,79100000,2028-09-29,stated end date,,False,,,,False,,,NOR
+not_due,227715-2025,2025-04-08,Øvre Romerike Innkjøpssamarbeid,Suction - flushing vehicle for Ullensaker municipality,34100000,2028-05-15,stated end date,1.0,False,,,,False,,,NOR
+not_due,650003-2024,2024-10-25,Innherred Anskaffelser,Company Health Services,85147000,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,732617-2025,2025-11-05,Haugesund Kommune,Framework agreement - Groceries for institutional households - Meat and meat products,15100000,2029-11-15,stated end date,4.0,True,53237-2026,2026-01-23,Framework agreement - Groceries for institutional households - Dairy products,False,53.0,79.0,NOR
+not_due,494495-2024,2024-08-19,Iveland kommune,Competition for a contract for winter maintenance Iveland municipality 2024-2028/30 - Snow clearing area 2,90620000,2028-04-14,stated end date,1.0,True,283995-2026,2026-04-24,Competition for a contract for winter maintenance Iveland municipality 2026-2028/30,False,144.0,613.0,NOR
+not_due,65691-2025,2025-01-30,AVINOR AS,Avinor AS - T-191755 - Procurement - ETD machines,35113000,2027-12-11,stated end date,,False,,,,False,,,NOR
+not_due,440858-2025,2025-07-07,SYKEHUSINNKJØP HF,New notice Trade services Helse Førde HF - Electrical services,51110000,2029-02-28,stated end date,1.0,False,,,,False,,,NOR
+not_due,755077-2025,2025-11-14,Oslo kommune v/ Boligbygg Oslo KF,"Framework agreement for services in welding, iron and metal work and other small repairs.",50000000,2029-11-08,start + duration,4.0,False,,,,False,,,NOR
+not_due,734985-2025,2025-11-06,Modum kommune,Procurement of a control system for street lights,72000000,2028-09-23,stated end date,3.0,False,,,,False,,,NOR
+not_due,729492-2024,2024-11-29,FORSVARSMATERIELL,Procurement of a framework agreement for Flatiron's Pinpoint assistance,72000000,2028-11-20,stated end date,1.0,False,,,,False,,,NOR
+not_due,381341-2025,2025-06-13,SYKEHUSINNKJØP HF,Installation services for Sykehuspartner HF,51000000,2029-06-13,start + duration,0.0,False,,,,False,,,NOR
+not_due,726460-2025,2025-11-03,Politiets fellestjenester,Hire of track installations for driving training on iced water.,80000000,2029-09-14,stated end date,1.0,False,,,,False,,,NOR
+not_due,749266-2025,2025-11-12,STATSBYGG,2025/3845 Framework agreement with one tenderer for service and leakage control of cooling and cooling installations in Østfold and Follo.,50730000,2029-11-05,start + duration,5.0,False,,,,False,,,NOR
+not_due,593128-2025,2025-09-11,BIR AS,Procurement of various chemicals for BIR,24315000,2029-09-09,start + duration,0.0,False,,,,False,,,NOR
+not_due,483750-2025,2025-07-24,Movar Iks,Contract M5 - Sludge treatment - Dewatering and unloading,45300000,2029-09-30,stated end date,1.0,False,,,,False,,,NOR
+not_due,782760-2025,2025-11-26,Departementenes sikkerhets- og serviceorganisasjon,Fellesavtale for levering av drikkevannsløsning i departementsfellesskapet,41110000,2029-11-24,start + duration,,False,,,,False,,,NOR
+not_due,366816-2025,2025-06-06,Innkjøpsservice Advokatfirma AS,Winter maintenance for lot 1 – 8 and lot 30 – Senja municipality,90620000,2030-04-30,stated end date,0.0,False,,,,False,,,NOR
+not_due,571760-2025,2025-09-02,Høgskolen i Molde,Framework agreement for communication for the procurement of communication and graphic services.,79340000,2029-11-02,stated end date,,False,,,,False,,,NOR
+not_due,386955-2024,2024-06-28,Holmestrand kommune,Main bank agreement,66000000,2028-12-01,stated end date,,False,,,,False,,,NOR
+not_due,443391-2025,2025-07-08,Registerenheten i Brønnøysund,Dynamic purchasing system - Testing and test management,72254100,2029-08-17,stated end date,,False,,,,False,,,NOR
+not_due,551307-2025,2025-08-25,Politiets fellestjenester,Hire of track installations for driving training.,80000000,2029-08-25,start + duration,0.0,False,,,,False,,,NOR
+not_due,743670-2025,2025-11-10,Klima- og miljødepartementet,Nordic Roadmap for the introduction of sustainable zero-carbon fuels in shipping Phase 2: Implementation and realisation 2025-2027,90700000,2027-12-31,stated end date,1.0,False,,,,False,,,NOR
+not_due,460703-2025,2025-07-15,Rogaland fylkeskommune,Skeisvang Sixth Form College. Renovation and new construction - E203 Concrete work including concrete elements and steel.,45262300,2028-05-29,stated end date,3.0,False,,,,False,,,NOR
+not_due,575913-2025,2025-09-03,Oslo Universitetssykehus HF (hovedenhet),"77462 RH KLM Department for Microbiology, Blood Culture Cabinet",33000000,2035-08-29,stated end date,,False,,,,False,,,NOR
+not_due,458445-2025,2025-07-14,Digitaliseringsdirektoratet,Cleaning services for Digdir's office premises on the Økern portal.,90911000,2029-10-01,stated end date,,False,,,,False,,,NOR
+not_due,785341-2025,2025-11-26,Helse Sør-Øst RHF,Prequalification Contract 6202 Automatic beds - New Aker.,45313100,2031-12-31,stated end date,3.0,True,138270-2026,2026-02-27,Prequalification Contract 6202 Bed and storage automation - New Rikshospitalet.,False,88.0,93.0,NOR
+not_due,525172-2024,2024-09-02,Folketrygdfondet,Framework agreement recruitment services,79600000,2028-08-19,stated end date,4.0,False,,,,False,,,NOR
+not_due,329222-2025,2025-05-22,Nasjonalt organ for kvalitet i utdanningen (NOKUT),Procurement of a framework agreement for IT consultancy services and consultancy assignments.,72000000,2029-05-20,stated end date,,False,,,,False,,,NOR
+not_due,359902-2025,2025-06-04,ARBEIDS- OG VELFERDSETATEN,Follow-up in the Centre for Job Mastering - Oslo,85312300,2030-05-13,stated end date,,True,765048-2026,2026-11-04,Job mastering follow-up Nav Vest-Viken,False,338.0,518.0,NOR
+not_due,460489-2025,2025-07-15,Rogaland fylkeskommune,Skeisvang Sixth Form College. Renovation and new construction - E202 Ground works including outdoor work.,45000000,2028-05-29,stated end date,2.0,True,251738-2026,2026-04-14,Karmsund Sixth Form College. New workshop premises - E701 Outdoor works,False,134.0,273.0,NOR
+not_due,143521-2024,2024-03-08,Moss kommune,Vehicles - leasing 57 small electric vehicles,66114000,2028-08-14,stated end date,,False,,,,False,,,NOR
+not_due,716462-2025,2025-10-30,SYKEHUSINNKJØP HF,Capsule dose copy for Helse Bergen HF,33100000,2031-08-10,stated end date,4.0,False,,,,False,,,NOR
+not_due,638000-2024,2024-10-22,Rigspolitiet,"Contract award notice for the tender ""CS-gas""",35000000,2028-09-20,start + duration,1.0,False,,,,False,,,NOR
+not_due,786876-2025,2025-11-27,Oslo kommune v/ Vann- og avløpsetaten,Procurement of a wheeled excavator,43261000,2033-11-17,start + duration,,False,,,,False,,,NOR
+not_due,84526-2024,2024-02-09,INNLANDET FYLKESKOMMUNE,Passenger car/minibus 2024: Hamar region,60100000,2028-06-30,stated end date,,True,220269-2026,2026-03-31,Passenger transport 2027,False,120.0,781.0,NOR
+not_due,752928-2023,2023-12-12,Regionalt Innkjøp i Kongsvingerregionen,"Contract award: Medicines, multi-doses and pharmaceutical services for the municipalities in the Kongsvinger region 2023-2027",33000000,2027-12-31,years in title,,False,,,,False,,,NOR
+not_due,282187-2024,2024-05-14,Karmøy kommune,Emptying private and public interceptors for sludge,90000000,2028-08-31,stated end date,,False,,,,False,,,NOR
+not_due,29253-2025,2025-01-15,Oslo kommune v/ Utviklings- og kompetanseetaten,Purchase of passenger transport,60170000,2029-01-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,769580-2025,2025-11-20,STATSBYGG,Framework agreement with one service provider for the service and maintenance of manual extinguishing equipment on properties in Molde and the surrounding area.,71000000,2029-11-05,start + duration,4.0,True,11224-2026,2026-01-09,2025-5846 - Framework agreement service and maintenance extinguishing equipment - Rogaland,False,39.0,50.0,NOR
+not_due,797731-2024,2024-12-30,Bane NOR SF,6-axle flat freight railway wagons for heavy load,34621100,2028-11-27,stated end date,2.0,False,,,,False,,,NOR
+not_due,748942-2025,2025-11-12,SYKEHUSINNKJØP HF,Gas: Delivery of propane gas and the hire of a gas tank for delivery to Helse Bergen HF,65200000,2030-01-15,stated end date,4.0,False,,,,False,,,NOR
+not_due,93898-2024,2024-02-14,SØIR Husholdning AS,Transport of containers SØIR,90512000,2028-02-29,stated end date,,False,,,,False,,,NOR
+not_due,261859-2025,2025-04-23,Universitetet i Oslo,Management of green areas,77300000,2029-04-08,stated end date,,False,,,,False,,,NOR
+not_due,647085-2025,2025-10-03,"Barne-, Ungdoms- og Familiedirektoratet",Framework agreements for communication services and campaigns.,79340000,2029-09-30,start + duration,5.0,False,,,,False,,,NOR
+not_due,567847-2024,2024-09-20,Bybanen Utbygging,"E104 Framework agreement for hourly services in project, engineering design and construction management etc.",71500000,2028-07-07,stated end date,17.0,False,,,,False,,,NOR
+not_due,522204-2024,2024-08-30,Stortinget,Consultants for the IT platform with a response time agreement - framework agreement.,72600000,2028-07-11,stated end date,3.0,False,,,,False,,,NOR
+not_due,795083-2024,2024-12-24,Lofoten Avfallsselskap IKS,Collection and transport of sludge,90500000,2028-12-31,stated end date,,False,,,,False,,,NOR
+not_due,624613-2025,2025-09-24,ARBEIDS- OG VELFERDSETATEN,Procurement of a cabinet washing machine for Nav Hjelpemiddelsentral Vest-Viken,42716000,2036-07-08,stated end date,,True,402093-2026,2026-06-11,26-5690 Cabinet washing machine Nav Assistive Aids Central East Viken,False,192.0,260.0,NOR
+not_due,99106-2024,2024-02-16,Vigo IKS,Licence management of Qlik licences.,72268000,2028-01-31,stated end date,,False,,,,False,,,NOR
+not_due,731379-2025,2025-11-05,Sykkylven Kommune,Carpentry,50000000,2029-11-02,stated end date,,False,,,,False,,,NOR
+not_due,738856-2025,2025-11-07,Forsvarsbygg,R01747 Consultancy services UNIT4 ERP,72000000,2029-09-26,stated end date,3.0,False,,,,False,,,NOR
+not_due,237389-2024,2024-04-22,Norsk Tipping AS,Anti hvitvaskingsverktøy (Anti money laundering solution AML),72000000,2028-02-29,stated end date,3.0,False,,,,False,,,NOR
+not_due,356976-2024,2024-06-17,Husbanken,Procurement of a Security Partner,79710000,2030-03-01,stated end date,3.0,False,,,,False,,,NOR
+not_due,523732-2024,2024-09-02,The National Archives of Norway,IT consultants,72000000,2028-08-06,stated end date,5.0,False,,,,False,,,NOR
+not_due,608156-2025,2025-09-17,Statens vegvesen,"Framework agreement for the procurement of services in connection with traffic, transport and socio-economic analysis.",71240000,2029-06-04,start + duration,11.0,False,,,,False,,,NOR
+not_due,279970-2024,2024-05-13,Innkjøpsservice Advokatfirma AS,Temporary staff/hire of health personnel.,85000000,2028-06-13,stated end date,0.0,False,,,,False,,,NOR
+not_due,743711-2025,2025-11-10,Helse Midt-Norge RHF,"Patient journeys in Helse Nord Trøndelag HF, Leka municipality",60112000,2029-04-05,start + duration,1.0,True,357555-2026,2026-05-26,Patient journeys Nordre Sunnmøre to Helse Møre og Romsdal,False,176.0,197.0,NOR
+not_due,191652-2025,2025-03-25,Kongsvinger Kommune,Food products institutional kitchen for municipalities in the Kongsvinger region 2025 - 2029,15000000,2029-12-31,years in title,1.0,True,419556-2026,2026-06-18,Framework agreement food products for minor consumables for Kongsvinger municipality 2026-2030.,False,199.0,450.0,NOR
+not_due,28928-2025,2025-01-15,Modum kommune,Vinterdrift Modum kommune 2024 -2028,90620000,2028-05-15,stated end date,,False,,,,False,,,NOR
+not_due,775843-2024,2024-12-18,Norges miljø- og biovitenskapelige universitet,LED for growth chambres and greenhouses,31500000,2028-04-15,stated end date,,False,,,,False,,,NOR
+not_due,428903-2025,2025-07-02,OsloMet - storbyuniversitetet,Hire of loose floormats,39530000,2028-06-19,start + duration,,False,,,,False,,,NOR
+not_due,86883-2025,2025-02-07,Finanstilsynet,Canteen services,55512000,2030-05-15,stated end date,,False,,,,False,,,NOR
+not_due,734986-2025,2025-11-06,Drammen Eiendom KF,Framework agreement for pest control,90922000,2029-12-01,stated end date,3.0,False,,,,False,,,NOR
+not_due,390579-2024,2024-07-01,Innkjøpsservice Advokatfirma AS,Case and archive system Fauske kommune,72000000,2035-04-16,stated end date,2.0,False,,,,False,,,NOR
+not_due,779718-2025,2025-11-25,GJØVIK KOMMUNE FELLESENHET ANSKAFFELSER,RA-25-002-ALLE-Art materials and toys,37800000,2029-11-25,start + duration,,False,,,,False,,,NOR
+not_due,492572-2024,2024-08-16,Malvik kommune,Malvik municipality: Contract award notice for the procurement of Multi-function machines (MFP).,30000000,2029-05-30,stated end date,,False,,,,False,,,NOR
+not_due,297097-2025,2025-05-08,Lunner Kommune,"Water and sewage materials, framework agreement.",44160000,2029-04-25,start + duration,0.0,False,,,,False,,,NOR
+not_due,373008-2025,2025-06-11,Amgros I/S,Joint Nordic Procurement of Pharmaceuticals - 2025 - NF2.1302.a,33600000,2029-03-31,stated end date,0.0,True,171810-2026,2026-03-12,Joint Nordic Procurement of Pharmaceuticals 2027 NF2.701.b,False,101.0,274.0,NOR
+not_due,601311-2025,2025-09-15,Bergen kommune - Innkjøp konsern,IK-EEA 046-2025 Leasing vehicles and vehicle administration,34100000,2030-09-30,stated end date,2.0,False,,,,False,,,NOR
+not_due,542905-2024,2024-09-10,SYKEHUSINNKJØP HF,"Framework agreement for consultant engineer for electro (RIE), Helse Fonna HF",71300000,2028-11-01,stated end date,4.0,False,,,,False,,,NOR
+not_due,757586-2025,2025-11-14,Skatteetaten,20250044 Recruitment Tool,79600000,2029-11-14,start + duration,,True,47737-2026,2026-01-22,20260001 Recruitment Tool,False,52.0,69.0,NOR
+not_due,96630-2025,2025-02-12,Gjøvikregionen - Anskaffelser,118134-1 Framework agreement for the purchase of ICT equipment for the Gjøvik region.,30200000,2032-02-04,stated end date,3.0,False,,,,False,,,NOR
+not_due,614857-2025,2025-09-19,ULVIK KOMMUNE,EPJ system for 2 municipalities.,72000000,2035-08-31,stated end date,,False,,,,False,,,NOR
+not_due,326850-2025,2025-05-21,Lunner Kommune,"Winter maintenance, snow clearing and gritting on municipal roads.",90620000,2033-05-19,stated end date,,False,,,,False,,,NOR
+not_due,660317-2025,2025-10-08,SYKEHUSINNKJØP HF,Endoscopic Ultrasound for Østfold Hospital,33112200,2035-09-29,start + duration,2.0,True,283689-2026,2026-04-24,Ultrasound echo to Østfold Hospital,False,144.0,198.0,NOR
+not_due,699075-2025,2025-10-23,"Anskaffelser i Akershus, Buskerud og Østfold KO",Electric tractors to sixth form colleges.,16700000,2030-10-07,start + duration,1.0,True,453299-2026,2026-07-02,Purchase of an electric tractor for Hvam VGS,False,213.0,252.0,NOR
+not_due,557973-2025,2025-08-27,Norske tog Forsikring AS,Brokerage of Reinsurance for Norske tog Forsikring AS,66000000,2033-08-22,start + duration,2.0,False,,,,False,,,NOR
+not_due,687496-2025,2025-10-20,"Oslo kommune, Bymiljøetaten",Procurement of operation and care of parks and spaces.,77000000,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,656229-2025,2025-10-07,Drammen Eiendom KF,"Framework agreement, security services and security services.",79713000,2029-03-31,stated end date,,False,,,,False,,,NOR
+not_due,612588-2025,2025-09-18,Politiets fellestjenester,Body bags and plastic sheets,33922000,2029-09-18,start + duration,3.0,False,,,,False,,,NOR
+not_due,690199-2025,2025-10-20,DSNA DTI,Maintien en condition opérationnelle des anciens systèmes d'atterrissage aux instruments ILS de catégorie 1,50210000,2033-09-01,start + duration,,False,,,,False,,,NOR
+not_due,513273-2025,2025-08-05,OFA IKS,"Framework agreement food articles - Food, drinks and accompanying accessories for: Nurseries, primary and secondary schools and some minor units.",15000000,2029-06-18,start + duration,2.0,False,,,,False,,,NOR
+not_due,104096-2024,2024-02-20,GASSCO AS,Security guard services,79000000,2028-05-22,stated end date,,False,,,,False,,,NOR
+not_due,756602-2025,2025-11-14,Stortinget,Window cleaning and washing of doors,90911300,2029-10-17,start + duration,1.0,False,,,,False,,,NOR
+not_due,226338-2024,2024-04-17,"NIBIO, Norsk institutt for bioøkonomi",23/01412 Procurement of a dynamic purchasing system for the procurement of a competence person for company visits for local food manufacturers,80590000,2029-01-19,stated end date,1.0,False,,,,False,,,NOR
+not_due,576229-2025,2025-09-04,Oslobygg KF,Landscape architect services - OBF,71000000,2029-05-25,stated end date,20.0,False,,,,False,,,NOR
+not_due,544865-2025,2025-08-20,Norges geologiske undersøkelse,Framework agreement for the hire of helicopters in order to conduct geophysical measurements in the Norway,60400000,2029-06-02,stated end date,,False,,,,False,,,NOR
+not_due,389822-2025,2025-06-17,Andøya Space,Theoretical and operational delivery/teaching - programme subjects sixth form college drone,80212000,2029-07-31,stated end date,1.0,False,,,,False,,,NOR
+not_due,425865-2025,2025-07-02,Bane NOR SF,"Securing tunnels and portals, NB 2025",45221000,2028-12-31,stated end date,5.0,False,,,,False,,,NOR
+not_due,632707-2025,2025-09-26,STATSBYGG,"2025/2735 Framework agreement with one tenderer for service and maintenance of cooling installations and heat pumps in Molde, Hustad and Kristiansund.",50730000,2029-09-22,start + duration,,False,,,,False,,,NOR
+not_due,669970-2024,2024-11-05,Viken Vest Innkjøpssamarbeid (VVI),(2023-7690) Banking services,66000000,2034-11-30,stated end date,,False,,,,False,,,NOR
+not_due,231274-2025,2025-04-09,NTNU,Fuel - Framework agreement,09000000,2029-03-22,stated end date,,False,,,,False,,,NOR
+not_due,70024-2025,2025-01-31,SYKEHUSINNKJØP HF,"Transport of snow, procurement and transportation of gritting 4-8 and road salt for Akershus University Hospital.",90620000,2028-10-17,stated end date,,True,614900-2026,2026-09-07,Snow clearing Hospital Innlandet HF,False,280.0,584.0,NOR
+not_due,519449-2025,2025-08-07,Ruter As,Information invitations,34924000,2030-08-04,stated end date,3.0,False,,,,False,,,NOR
+not_due,613466-2025,2025-09-19,Forsvarsbygg,Service and operation of PFAS treatment plant Rygge.,50000000,2030-09-18,start + duration,4.0,False,,,,False,,,NOR
+not_due,338042-2024,2024-06-07,Gol kommune,"Transport and hire of sludge containers, framework agreement.",90513700,2030-05-19,stated end date,,False,,,,False,,,NOR
+not_due,508199-2025,2025-08-04,BIR AS,"Purchase of various steel waste containers, including hook hooks and flexicontainers",44613700,2029-07-18,start + duration,,False,,,,False,,,NOR
+not_due,275452-2025,2025-04-29,Bane NOR SF,Storage boxes,63100000,2030-12-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,534938-2025,2025-08-18,Vestnes kommune,24 hour health and welfare services for the service recipient.,85000000,2031-07-18,start + duration,3.0,False,,,,False,,,NOR
+not_due,38627-2025,2025-01-20,Norsk Helsenett SF,24/01446 Framework agreement for the procurement of gas for laboratory purposes - FHI,24100000,2028-12-31,stated end date,,False,,,,False,,,NOR
+not_due,612673-2025,2025-09-19,NORGES BANK,"IT subscription, research and analysis services.",71621000,2029-05-14,start + duration,1.0,False,,,,False,,,NOR
+not_due,603553-2025,2025-09-16,Oslo kommune v/ Utviklings- og kompetanseetaten,Network Cabling,51000000,2029-09-11,start + duration,9.0,False,,,,False,,,NOR
+not_due,81733-2025,2025-02-06,SYKEHUSINNKJØP HF,Hire of fixed mats for Helse Bergen HF and Helse Stavanger HF,66132000,2029-02-28,stated end date,1.0,False,,,,False,,,NOR
+not_due,161467-2025,2025-03-12,Vestfold fylkeskommune,3920 Electro Vestfold 2025-2030,65320000,2030-08-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,522175-2025,2025-08-08,Stiftelsen Tradebroker,Tender for Waste Services 2025,90500000,2028-09-30,stated end date,,False,,,,False,,,NOR
+not_due,592163-2025,2025-09-11,Narvik kommune,Winter operation of the Melkedalen area 2025-2030,90620000,2030-04-30,stated end date,3.0,True,296827-2026,2026-04-30,Fixed price for winter operation of the Outer Ankenes area 2026-2031,False,150.0,231.0,NOR
+not_due,424699-2025,2025-07-01,Trøndelag fylkeskommune,Maritime simulators for sixth form education in Trøndelag.,34931400,2031-07-31,stated end date,3.0,False,,,,False,,,NOR
+not_due,330876-2025,2025-05-22,BIR AS,Procurement of various plastic products,19640000,2029-05-15,start + duration,,False,,,,False,,,NOR
+not_due,649647-2024,2024-10-25,Asker kommune,Main bank agreement,66000000,2030-05-30,stated end date,3.0,False,,,,False,,,NOR
+not_due,540325-2025,2025-08-19,Oslo kommune v/ Bymiljøetaten,124-BYM-2024 Procurement of cleaning filters for Åsland Snow Disposal Site,42912300,2030-07-18,start + duration,,False,,,,False,,,NOR
+not_due,781550-2025,2025-11-25,Skatteetaten,20240041 Cleaning Services,90910000,2029-11-24,start + duration,3.0,False,,,,False,,,NOR
+not_due,169668-2024,2024-03-21,Vestland fylkeskommune,Multi-function printers and accompanying print looping.,51600000,2030-03-01,stated end date,,False,,,,False,,,NOR
+not_due,779541-2024,2024-12-19,FORSVARSMATERIELL,Procurement of a framework agreement for Kaba assistance.,72000000,2028-12-31,stated end date,,False,,,,False,,,NOR
+not_due,723841-2025,2025-11-03,Ringerike Kommune,"Framework agreement for fibre, with materials and the accompanying services such as excavation and laying of a new fibre cable.",72000000,2029-06-25,stated end date,5.0,False,,,,False,,,NOR
+not_due,527108-2025,2025-08-12,Oslo kommune v/ Velferdsetaten,Procurement of temporary residential offers target group 2 and 3,85000000,2027-12-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,432763-2025,2025-07-03,Statens vegvesen,E134 Oslofjord connection - Procurement of well follow-up and environmental surveys of waterways/recipients.,90714500,2030-07-01,start + duration,3.0,False,,,,False,,,NOR
+not_due,666931-2025,2025-10-10,Lørenskog kommune,School camp for primary and secondary schools,55243000,2031-10-01,start + duration,8.0,False,,,,False,,,NOR
+not_due,626163-2025,2025-09-25,Novari IKS,Procurement of FME Form and FME Flow,48000000,2028-09-17,start + duration,2.0,False,,,,False,,,NOR
+not_due,537130-2025,2025-08-18,NTNU,Visualization Theatres,72000000,2029-08-18,start + duration,0.0,True,313286-2026,2026-05-07,Visualisation system for Fjordlab Visualisation theatres.,False,157.0,262.0,NOR
+not_due,454367-2025,2025-07-11,Vestland fylkeskommune,Framework agreement for student PCs for pupils in Vestland county.,30213000,2029-06-30,start + duration,4.0,False,,,,False,,,NOR
+not_due,333003-2025,2025-05-23,SYKEHUSINNKJØP HF,"Fruit baskets for Helse Bergen HF, Helse Stavanger HF, Sykehusinnkjøp HF and Helse Vest IKT AS",15300000,2029-05-04,stated end date,,False,,,,False,,,NOR
+not_due,778647-2025,2025-11-24,Kulturtanken - Den Kulturelle Skolesekken Norge,Procurement of canteen operations,55512000,2028-01-31,stated end date,3.0,False,,,,False,,,NOR
+not_due,538860-2024,2024-09-09,Vestfold Avfall og Ressurs AS,Vesar bus transport services,60172000,2029-07-31,stated end date,,False,,,,False,,,NOR
+not_due,235087-2025,2025-04-11,Den norske kirke,Procurement of a deviation system (qualification phase),72260000,2031-02-25,stated end date,3.0,False,,,,False,,,NOR
+not_due,728798-2025,2025-11-04,Politiets fellestjenester,Car glass and accompanying services,14820000,2029-10-30,start + duration,,False,,,,False,,,NOR
+not_due,615925-2025,2025-09-19,Forsvarsbygg,R01846 - Service and repairs of pumps in the Eastern Region.,50000000,2030-09-16,start + duration,2.0,True,837528-2025,2025-12-17,Service and repairs of pumps in the Eastern region.,False,16.0,89.0,NOR
+not_due,250081-2025,2025-04-16,VESTBY KOMMUNE,Procurement of food products,15800000,2029-01-12,stated end date,,False,,,,False,,,NOR
+not_due,737665-2025,2025-11-06,Forsvarsbygg,Framework agreement - R01781 - Consultant engineer environment (RIM),71310000,2030-10-31,start + duration,,False,,,,False,,,NOR
+not_due,382634-2025,2025-06-13,Sirkula IKS,Framework agreement - pick analyses,79723000,2029-12-31,stated end date,3.0,False,,,,False,,,NOR
+not_due,234394-2024,2024-04-19,Bane NOR SF,Rods and pole heads for points ́ changers/barriers.,34941100,2028-04-10,stated end date,1.0,False,,,,False,,,NOR
+not_due,414512-2025,2025-06-26,Vestland fylkeskommune,Laboratory services within development/maintenance roads and installations.,71900000,2029-06-30,stated end date,1.0,False,,,,False,,,NOR
+not_due,324103-2025,2025-05-20,Statens vegvesen,Framework agreement consultancy services Digital security,72000000,2029-03-06,start + duration,8.0,True,764752-2026,2026-11-04,Framework agreement consultancy services IT Geomatics,False,338.0,533.0,NOR
+not_due,338658-2024,2024-06-07,SYKEHUSINNKJØP HF,CT for the Proton Centre at Helse Bergen HF - Contract signing with Siemens Healthcare AS,33115100,2034-04-24,stated end date,2.0,False,,,,False,,,NOR
+not_due,787072-2025,2025-11-27,Troms fylkeskommune,Computer centre for Troms County.,48800000,2030-10-20,start + duration,4.0,False,,,,False,,,NOR
+not_due,785259-2025,2025-11-26,Helse Sør-Øst RHF,Prequalification 1092 Traffic Management - New Rikshospitalet,63712710,2031-11-04,start + duration,4.0,False,,,,False,,,NOR
+not_due,344624-2024,2024-06-11,Bergen kommune - Innkjøp konsern,IK-HS 027-2027 User choice - practical assistance household (PBH),98513100,2028-08-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,615469-2025,2025-09-19,FORSVARSMATERIELL,"Technical material and support, aeronauting systems",34731000,2029-08-12,start + duration,1.0,False,,,,False,,,NOR
+not_due,82601-2025,2025-02-06,Innkjøpsservice Advokatfirma AS,Fresh fish cooperating municipalities,15000000,2029-02-16,stated end date,0.0,False,,,,False,,,NOR
+not_due,563779-2025,2025-08-29,NORWEGIAN DEFENCE MATERIAL AGENCY,2024038963 - Framework agreement for port services (GSP),98362000,2029-07-11,start + duration,,False,,,,False,,,NOR
+not_due,5957-2025,2025-01-07,Politiets fellestjenester,24/284016 - Consultancy services for id-professional competence.,73000000,2028-01-12,stated end date,1.0,False,,,,False,,,NOR
+not_due,525460-2025,2025-08-11,Fredrikstad kommune,Paving,45233251,2029-08-07,start + duration,,False,,,,False,,,NOR
+not_due,532162-2024,2024-09-05,Austrheim Kommune,Framework agreement engineering design services W&S for Austrheim municipality,71300000,2028-06-09,stated end date,,False,,,,False,,,NOR
+not_due,619245-2024,2024-10-14,Trøndelag fylkeskommune,Project organisation for the modernisation project for the Gråkallbanen,79421000,2028-04-30,stated end date,4.0,False,,,,False,,,NOR
+not_due,453242-2025,2025-07-11,Sola kommune,A25SU - Sanitation services and container hire,90500000,2030-08-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,739987-2024,2024-12-04,Namsos Kommune,Tourism commitment in Namdalen,79340000,2029-12-31,stated end date,5.0,False,,,,False,,,NOR
+not_due,208200-2025,2025-04-01,Øvre Romerike Innkjøpssamarbeid,Control services in accordance with the Alcohol and Tobacco Injury Act as well as infection protection,75111000,2028-04-18,stated end date,2.0,False,,,,False,,,NOR
+not_due,703136-2024,2024-11-19,HAFSLUND OSLO CELSIO AS,Framework agreement industrial chemicals and staking agents - Stage 1 Prequalification,24000000,2032-10-17,stated end date,10.0,False,,,,False,,,NOR
+not_due,551267-2025,2025-08-25,SYKEHUSINNKJØP HF,Inspection of steel tanks for Akershus University Hospital.,50510000,2031-08-14,start + duration,1.0,True,216391-2026,2026-03-30,UPS for Akershus University Hospital,False,119.0,217.0,NOR
+not_due,217133-2025,2025-04-04,NTNU,Combustion Research Unit (CRU) - Marine Zero carbon fuel,38000000,2032-06-01,stated end date,,False,,,,False,,,NOR
+not_due,108900-2025,2025-02-18,Statens vegvesen,9107 Gudbrandsdalen 2025-2030,63712200,2030-08-30,stated end date,7.0,False,,,,False,,,NOR
+not_due,431750-2025,2025-07-03,Kunnskapsdepartementet,Audit of the National Offices for Erasmus+,73200000,2028-03-15,stated end date,1.0,False,,,,False,,,NOR
+not_due,418576-2025,2025-06-30,Trondheim kommune,Dairy,15500000,2029-04-30,stated end date,1.0,False,,,,False,,,NOR
+not_due,588291-2025,2025-09-09,SYKEHUSINNKJØP HF,Kiosk merchandise for Helse Stavanger HF,44423000,2029-09-14,stated end date,1.0,False,,,,False,,,NOR
+not_due,692519-2025,2025-10-21,Forsvarsbygg,Framework agreement - R01775 - Consultant engineer for geotechnics (RIG).,71310000,2030-10-03,start + duration,,False,,,,False,,,NOR
+not_due,644705-2025,2025-10-02,Sirkulær Bestiller AS,"Transport, treatment and final disposal of sewage sludge from municipal treatment plants.",90420000,2032-01-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,509775-2024,2024-08-26,Bærum kommune,Operation and cleaning of downtown areas and car parks in Bærum municipality.,90600000,2029-05-31,stated end date,,False,,,,False,,,NOR
+not_due,581580-2025,2025-09-05,Narvik kommune,Winter operation of the Melkedalen area 2025-2030,90620000,2030-04-30,stated end date,3.0,True,296827-2026,2026-04-30,Fixed price for winter operation of the Outer Ankenes area 2026-2031,False,150.0,237.0,NOR
+not_due,98219-2025,2025-02-13,Moss kommune,Operation of a senior centre.,98133100,2030-05-31,stated end date,1.0,False,,,,False,,,NOR
+not_due,707934-2025,2025-10-27,Oslo Universitetssykehus HF (hovedenhet),77332 RA KRE Department for cancer treatment Aferese machines,33000000,2035-10-24,start + duration,1.0,False,,,,False,,,NOR
+not_due,320507-2025,2025-05-19,NORCE,Furniture and fixtures for office environments in NORCE Research AS,39000000,2029-08-01,stated end date,,False,,,,False,,,NOR
+not_due,741822-2024,2024-12-04,INNLANDET FYLKESKOMMUNE,Lamps,31000000,2028-10-31,stated end date,5.0,False,,,,False,,,NOR
+not_due,531814-2025,2025-08-13,Trondheim kommune,Fruit and vegetables,15300000,2029-04-30,stated end date,2.0,False,,,,False,,,NOR
+not_due,733321-2025,2025-11-05,Retrans Midt AS,Residue waste ReTrans,90510000,2028-12-31,stated end date,1.0,False,,,,False,,,NOR
+not_due,218720-2024,2024-04-12,Moss Havn KF,Procurement of an operator for the Moss Port.,63721000,2031-12-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,422099-2025,2025-06-30,"Barne-, Ungdoms- og Familiedirektoratet","Framework agreement for development, updating and maintenance of eLearning courses and training videos.",80420000,2029-06-24,start + duration,7.0,False,,,,False,,,NOR
+not_due,585440-2025,2025-09-08,Nofima AS,"Framework agreement - Office supplies, consumables and copy paper.",30190000,2030-09-04,start + duration,2.0,False,,,,False,,,NOR
+not_due,579897-2025,2025-09-05,Tromsø kommune,Snow clearing Tromsø harbour - the area in the centre (large machine),90620000,2028-05-14,stated end date,1.0,True,64454-2026,2026-01-29,"Snow clearing of area 0126 Kvaløysletta south, Kaldfjorden and Hakøya - roads",False,59.0,146.0,NOR
+not_due,451039-2025,2025-07-10,Møre og Romsdal Fylkeskommune,Competition - Route package 7 - Agreement on the purchase of bus services - Møre og Romsdal,60000000,2040-10-07,stated end date,3.0,False,,,,False,,,NOR
+not_due,203136-2024,2024-04-08,HAFSLUND OSLO CELSIO AS,Framework agreement advertising agency - Stage 1 Prequalification,79340000,2030-03-11,stated end date,,False,,,,False,,,NOR
+not_due,303331-2025,2025-05-13,Statens vegvesen,Framework agreement for Standardised Cloud Services and Additional Services.,72000000,2031-04-13,start + duration,4.0,False,,,,False,,,NOR
+not_due,531866-2025,2025-08-13,Trondheim kommune,Bread and confectionery products,15810000,2029-04-30,stated end date,1.0,False,,,,False,,,NOR
+not_due,437094-2025,2025-07-07,UiT Norges arktiske universitet,Maintenance Divvun,72000000,2028-07-01,start + duration,2.0,False,,,,False,,,NOR
+not_due,422333-2025,2025-07-01,Bane NOR SF,"Maintenance work bridges and culverts, NB 2025",45221000,2028-12-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,232493-2025,2025-04-10,Trøndelag fylkeskommune,Fire protection equipment and services in Trøndelag,35110000,2029-03-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,265451-2024,2024-05-03,Innkjøpsservice Advokatfirma AS,Medical aids Fauske kommune,33196000,2028-03-25,stated end date,,False,,,,False,,,NOR
+not_due,152780-2025,2025-03-10,Asker kommune,(24347) TV and internet in municipal residences,72400000,2028-03-10,stated end date,,False,,,,False,,,NOR
+not_due,726352-2025,2025-11-03,SYKEHUSINNKJØP HF,"(NEW) Consultancy services, procurements, logistics and finance for the health authorities in Norway",79400000,2029-10-21,stated end date,9.0,True,655734-2026,2026-09-23,Consultancy services recruitment to the health authorities in Norway,False,296.0,324.0,NOR
+not_due,154571-2025,2025-03-10,Utlendingsdirektoratet,"Security guard services, the National Arrival Centre.",79713000,2031-04-30,stated end date,4.0,False,,,,False,,,NOR
+not_due,676083-2025,2025-10-15,"Anskaffelser i Akershus, Buskerud og Østfold KO",Knowledge base regional development in Buskerud,73000000,2028-10-31,stated end date,3.0,False,,,,False,,,NOR
+not_due,30156-2024,2024-01-16,Øygarden kommune,Contract award - Education administrative system,72260000,2030-05-01,stated end date,,False,,,,False,,,NOR
+not_due,649324-2025,2025-10-03,Harstad kommune,Procurement of user-controlled personal assistance (BPA),85000000,2028-05-10,stated end date,14.0,False,,,,False,,,NOR
+not_due,199071-2025,2025-03-27,Oslo kommune v/ Velferdsetaten,Procurement of follow-up services in housing for persons over the age of 18.,85000000,2031-07-14,stated end date,1.0,False,,,,False,,,NOR
+not_due,534971-2025,2025-08-18,Ålesund kommune,Procurement - Vehicle as service 2025,60000000,2028-06-22,start + duration,1.0,False,,,,False,,,NOR
+not_due,605719-2025,2025-09-17,AVINOR AS,Avinor AS - T-192633 - Procurement - Framework agreement for grouting services including joint masses.,50800000,2029-09-08,stated end date,,False,,,,False,,,NOR
+not_due,775041-2024,2024-12-18,Møre og Romsdal Fylkeskommune,2024-067 Cleaning services for the Vocational College Møre og Romsdal Ålesund.,90919300,2029-11-30,stated end date,6.0,False,,,,False,,,NOR
+not_due,534249-2024,2024-09-05,STATSBYGG,2023/3032 - Framework agreement for consultancy services within quality assurance management in Statsbygg.,79418000,2033-12-31,years in title,,True,818930-2025,2025-12-10,2025/5336 - Parallel framework agreements for security consultancy services within information and object security.,False,9.0,461.0,NOR
+not_due,746027-2025,2025-11-11,Nofima AS,"Cleaning services in the company ́s premises in Bergen, Kjerreidviken 16",90911000,2030-10-20,start + duration,6.0,True,703337-2026,2026-10-12,"Cleaning services in the company ́s premises in Ås, Osloveien 1, 2026",False,315.0,335.0,NOR
+not_due,17905-2025,2025-01-10,Bane NOR SF,Procurement - Pension scheme and personal insurance.,66500000,2028-12-31,stated end date,,False,,,,False,,,NOR
+not_due,511875-2025,2025-08-05,Ålesund kommune,"Procurement - Presystem municipal property fees, 2025",79999200,2028-07-10,start + duration,2.0,False,,,,False,,,NOR
+not_due,87687-2025,2025-02-10,SYKEHUSINNKJØP HF,"Antistatic occupational clogs for Helse Bergen HF, Helse Stavanger HF, Helse Fonna HF and Haraldsplass Diakonale Sykehus",18800000,2029-01-31,stated end date,1.0,False,,,,False,,,NOR
+not_due,747624-2024,2024-12-06,VEAS SELVKOST AS,Framework agreement - consultancy engineering services electrical and automation techniques.,71000000,2029-12-31,stated end date,,False,,,,False,,,NOR
+not_due,783046-2025,2025-11-26,Norges miljø- og biovitenskapelige universitet,Cleaning services at Sandnes,90911000,2027-12-31,stated end date,5.0,True,255188-2026,2026-04-15,Cleaning services Sandnes,False,135.0,140.0,NOR
+not_due,714032-2025,2025-10-29,BIR AS,Procurement of welding services including steel and plate works.,50112111,2029-10-13,start + duration,,False,,,,False,,,NOR
+not_due,200090-2025,2025-03-28,Norsk Helsenett SF,24/02131 Framework Agreement for the Provision of Methylation and Mitochondrial Sequencing Analysis Services - NIPH,71900000,2032-06-01,stated end date,,False,,,,False,,,NOR
+not_due,329676-2025,2025-05-22,KONGSVINGER KOMMUNE,School books for the municipalities in the Kongsvinger regions 2025 - 2029.,22111000,2029-05-31,stated end date,,False,,,,False,,,NOR
+not_due,711875-2024,2024-11-21,Bærum kommune,Øyrenovasjon in Bærum kommune,90500000,2028-10-14,stated end date,,False,,,,False,,,NOR
+not_due,289439-2024,2024-05-16,Romerike Avfallsforedling IKS,Time and Rota System,48000000,2030-02-10,stated end date,,False,,,,False,,,NOR
+not_due,726945-2025,2025-11-03,Miljødirektoratet,Monitoring reference rivers (RefElv),90711500,2031-05-15,stated end date,2.0,True,729156-2026,2026-10-21,OSPAR litter monitoring - beaches and rivers 2027-2030,False,324.0,352.0,NOR
+not_due,676185-2025,2025-10-15,VOIS - Vestfold Offentlige Innkjøpssamarbeid,VOIS - Service and maintenance of lifts,42416100,2029-12-31,stated end date,,False,,,,False,,,NOR
+not_due,792118-2025,2025-11-28,KRISTIANSAND KOMMUNE,Framework agreement - Road salt.,34927100,2029-11-26,start + duration,2.0,False,,,,False,,,NOR
+not_due,376024-2025,2025-06-11,Rælingen kommune,The procurement of a tractor 2025,16700000,2028-09-30,stated end date,3.0,False,,,,False,,,NOR
+not_due,408863-2025,2025-06-25,Energinet Systemansvar A/S,Application Management for Nordic Unavailability Collection System,72230000,2030-06-16,start + duration,2.0,False,,,,False,,,NOR
+not_due,653389-2025,2025-10-06,ARTSDATABANKEN,Framework agreement for the operation and development of websites and Drupal publication system.,72000000,2029-08-28,start + duration,,False,,,,False,,,NOR
+not_due,629108-2025,2025-09-25,Øvre Romerike Innkjøpssamarbeid,"Winter operations road, Eidsvoll municipality",90620000,2028-06-16,start + duration,9.0,True,91037-2026,2026-02-09,Winter operations Nannestad,False,70.0,137.0,NOR
+not_due,686010-2025,2025-10-17,Statens vegvesen,Contract for the purchase of cleaning and canteen services Kobbelv Facility,90910000,2031-10-30,stated end date,,True,262957-2026,2026-04-17,Contract for the purchase of cleaning and/or canteen services for Kobbelv installations.,False,137.0,182.0,NOR
+not_due,712542-2025,2025-10-28,Haugesund Kommune,Delivery of electricity and accompanying portfolio management.,09300000,2029-10-01,stated end date,4.0,False,,,,False,,,NOR
+not_due,321079-2025,2025-05-19,Ås kommune,Veterinary duty,85000000,2029-08-31,stated end date,,False,,,,False,,,NOR
+not_due,279684-2025,2025-04-30,Saltdal kommune,Electricity contract for 2 municipalities in Nordland.,09000000,2028-03-31,stated end date,,False,,,,False,,,NOR
+not_due,134083-2024,2024-03-05,Lødingen Municipality,Lødingen Municipality and Lødingen Næringshage AS - Procurement of electricity. Delivery 2025 - 2027,09310000,2027-12-31,stated end date,,True,560489-2026,2026-08-13,Lødingen Municipality - Framework agreement electric power for delivery 2028 - 2030,False,255.0,891.0,NOR
+not_due,721668-2025,2025-10-31,Hå kommune,Snow clearing and winter maintenance,90620000,2030-10-01,start + duration,1.0,False,,,,False,,,NOR
+not_due,727562-2025,2025-11-04,Ringerike Kommune,"Winter maintenance, Hønefoss town centre Lot 46.",90620000,2029-04-01,stated end date,0.0,True,211680-2026,2026-03-27,Winter maintenance - parts of lot 46 in down town Hønefoss,False,116.0,143.0,NOR
+not_due,789700-2025,2025-11-28,Trondheim kommune,Tonstad school - Invitation to competition - turnkey contract with interaction (stage 1).,45000000,2029-06-01,stated end date,,False,,,,False,,,NOR
+not_due,522380-2025,2025-08-08,STATSBYGG,2025/2571 - Consultancy services for a digitalisation project in Document Management.,72224000,2027-12-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,549742-2025,2025-08-22,Sogndal kommune,Purchase of a wheeled loader,34144710,2030-08-18,start + duration,3.0,False,,,,False,,,NOR
+not_due,179348-2024,2024-03-26,Lillestrøm Kommune,Purchase of consultancy services for gas measurements.,90000000,2028-01-31,stated end date,,False,,,,False,,,NOR
+not_due,631528-2024,2024-10-18,Trondheim kommune,Temporary residential offers for men and non-binary persons with known substance abuse problems.,85000000,2028-12-31,stated end date,1.0,True,758478-2026,2026-11-02,Temporary residential offers for families with children,False,336.0,745.0,NOR
+not_due,785701-2025,2025-11-26,Norske tog AS,"Framework agreement for technical advisory services, modification, repair and overhaul",50222000,2029-08-04,start + duration,31.0,False,,,,False,,,NOR
+not_due,435509-2025,2025-07-04,Miljødirektoratet,Project - Wolverines as predator for cattle,73210000,2029-06-13,start + duration,,False,,,,False,,,NOR
+not_due,595077-2025,2025-09-11,Gjøvikregionen - Anskaffelser,"223135 KGV and KAV for procurements, joint unit in the Gjøvik region.",72250000,2035-09-02,start + duration,1.0,False,,,,False,,,NOR
+not_due,343011-2025,2025-05-28,Agder fylkeskommune,Consultancy services for upgrading and establishing of a bus facility in Agder.,71000000,2028-05-15,start + duration,8.0,False,,,,False,,,NOR
+not_due,432978-2025,2025-07-03,Froland kommune,Framework agreement for Water and Sewage Consultant,71300000,2033-06-06,start + duration,7.0,False,,,,False,,,NOR
+not_due,397401-2025,2025-06-19,Nærings- og fiskeridepartementet,Framework agreement for management support for the fishing area.,73000000,2028-04-30,stated end date,5.0,False,,,,False,,,NOR
+not_due,38088-2025,2025-01-20,Ørsted Services A/S,Tender for Digital Personal Devices,30213000,2032-12-01,start + duration,,False,,,,False,,,NOR
+not_due,401976-2025,2025-06-20,Statens vegvesen,9162 Akershus and Østfold Elektro 2025-2030,65320000,2030-08-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,394039-2025,2025-06-18,Renovasjonsselskapet for Drammensregionen IKS(RFD),Framework agreement for the procurement of workwear and protective equipment for the Sanitation Company for the Drammen Region IKS (RfD).,18110000,2029-05-01,stated end date,7.0,False,,,,False,,,NOR
+not_due,784279-2025,2025-11-26,STATSBYGG,2025/3645 Framework agreement with one tenderer for painting and covering work in Ørsta and Volda.,45000000,2029-11-06,start + duration,1.0,False,,,,False,,,NOR
+not_due,780279-2024,2024-12-19,Glitrevannverket IKS,Laboratory services,71900000,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,173269-2024,2024-03-22,Forsvaret v/Forsvarets logistikkorganisasjon,2023031063 Car hire services Norway,50111100,2028-05-31,stated end date,,False,,,,False,,,NOR
+not_due,372574-2024,2024-06-24,Statens vegvesen,Procurement of traffic insurance for daily test marks,66516100,2027-12-31,stated end date,0.0,False,,,,False,,,NOR
+not_due,615926-2025,2025-09-19,Universitetet i Sørøst-Norge (USN),Management and organisation development,79400000,2029-09-15,start + duration,,False,,,,False,,,NOR
+not_due,787563-2025,2025-11-27,Statsforvalterens fellestjenester,Monitoring programme Ytre Kyst Vestland,90711500,2029-03-30,stated end date,2.0,True,99981-2026,2026-02-11,"Monitoring programme for Prestfjorden, Steinlandsfjorden and Romsetfjorden.",False,72.0,76.0,NOR
+not_due,611270-2025,2025-09-18,Eksportfinansiering Norge,"Reforsikringsmegler, framework agreement",66700000,2028-09-15,stated end date,,False,,,,False,,,NOR
+not_due,279199-2024,2024-05-13,Norsk Tipping AS,Kundedataplattform,72000000,2028-02-29,stated end date,4.0,False,,,,False,,,NOR
+not_due,392928-2025,2025-06-18,FORSVARSMATERIELL,Procurement of crusher works with accompanying CLS agreement,43600000,2040-06-11,start + duration,2.0,False,,,,False,,,NOR
+not_due,541574-2025,2025-08-19,Farsund kommune,Framework agreement - Trade services,50000000,2029-07-09,start + duration,1.0,False,,,,False,,,NOR
+not_due,651283-2024,2024-10-25,Oslo kommune v/ Eiendoms- og byfornyelsesetaten,Procurement of a framework agreement for cutting grass and winter maintenance,77314000,2028-10-13,stated end date,4.0,False,,,,False,,,NOR
+not_due,689517-2025,2025-10-20,KRISTIANSAND KOMMUNE,Cleaning 30 municipal buildings - Kristiansand municipality,90911000,2031-07-01,stated end date,4.0,False,,,,False,,,NOR
+not_due,407118-2025,2025-06-25,Universitetet i Stavanger,Shuttle,60172000,2029-06-20,start + duration,,False,,,,False,,,NOR
+not_due,565411-2025,2025-08-29,Norsk rikskringkasting AS,NRK 2025/69 Service Contract Banking Services,66110000,2032-12-12,stated end date,,False,,,,False,,,NOR
+not_due,632762-2025,2025-09-29,Sjøfartsdirektoratet,Framework agreement - consultancy assignments for environmental projects for the Norwegian Maritime Directorate.,90700000,2029-09-02,start + duration,,False,,,,False,,,NOR
+not_due,531636-2025,2025-08-13,Molde Kommune,Framework agreement operation of hoppid.no office for Molde municipality 2025 - 2029,79411100,2029-06-26,start + duration,1.0,False,,,,False,,,NOR
+not_due,677110-2025,2025-10-15,Løten Kommune,Framework agreement for plumbing services,50000000,2029-05-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,748238-2024,2024-12-06,Søndre Helgeland Miljøverk IKS (SHMIL),Sludge sanitation SHMIL - New notice,90460000,2028-12-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,784713-2024,2024-12-20,Trondheim kommune,Consultant - 99672907 Heggstadmoen landfill - Gas follow-up and consultancy services from 2025.,90731500,2029-02-28,stated end date,,False,,,,False,,,NOR
+not_due,563953-2025,2025-08-29,SYKEHUSINNKJØP HF,Ultrasound for gyn at The Hospital in Vestfold HF,33112200,2035-08-19,start + duration,,True,62877-2026,2026-01-28,Ultrasound apparatuses BDS for Sykehuset Innlandet HF,False,58.0,152.0,NOR
+not_due,213211-2025,2025-04-02,Trøndelag fylkeskommune,Operational contract road 5005 Røros 2025-2030 Trøndelag County,45233141,2030-08-31,stated end date,,True,803982-2025,2025-12-04,Operational contract road 5008 Steinkjer 2026 - 2031 Trøndelag County.,False,3.0,246.0,NOR
+not_due,699963-2024,2024-11-18,Sirkula IKS,Procurement of a wheeled loader for Mjøsanlegget AS,34144710,2031-12-31,stated end date,3.0,True,753080-2026,2026-10-30,Compact Wheel Loader,False,333.0,711.0,NOR
+not_due,335345-2025,2025-05-23,Kulturit AS,Framework agreement IT equipment,30000000,2029-05-20,start + duration,0.0,False,,,,False,,,NOR
+not_due,701771-2025,2025-10-23,Fredrikstad kommune,Financial management,66171000,2032-01-01,stated end date,0.0,False,,,,False,,,NOR
+not_due,777388-2025,2025-11-24,STATSBYGG,2025/3831 Framework agreement with one tenderer for ventilation and cooling work in Sunnfjord and Nordfjord.,71311000,2029-11-12,start + duration,2.0,True,585679-2026,2026-08-25,"2026/3313 Framework agreement for ventilation and cooling work in Harstad, Fjelldal, Narvik and Svolvær.",False,267.0,274.0,NOR
+not_due,675604-2025,2025-10-15,Norges miljø- og biovitenskapelige universitet,Security guard services CAMPUS Ås and NMBU Sandnes,79710000,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,734078-2025,2025-11-05,Helsedirektoratet,Procurement of market monitoring in the e-health area - relationship contract.,72221000,2030-11-05,start + duration,2.0,False,,,,False,,,NOR
+not_due,661527-2025,2025-10-09,VEAS SELVKOST AS,"Framework agreement for the purchase of industrial doors and doors, including service and maintenance.",44221200,2029-10-09,start + duration,0.0,False,,,,False,,,NOR
+not_due,428642-2025,2025-07-02,Bærum kommune,"Snow clearing and gritting on municipal roads, foot and cycle paths",90620000,2030-09-30,stated end date,19.0,True,290381-2026,2026-04-28,Snow clearing and gritting on municipal road areas,False,148.0,300.0,NOR
+not_due,702582-2025,2025-10-24,The Norwegian Defence Materiel Agency,Procurement of recruitment services,79600000,2029-06-16,start + duration,,False,,,,False,,,NOR
+not_due,395342-2025,2025-06-18,Lier Kommune,Surveying services,71355000,2029-06-01,stated end date,,False,,,,False,,,NOR
+not_due,358516-2025,2025-06-04,Bærum kommune,Collection and transport of waste,90511000,2032-08-31,stated end date,,False,,,,False,,,NOR
+not_due,737546-2025,2025-11-06,Midt-Telemark kommune,"Framework agreement for office supplies, free school materials and copy paper.",30192000,2029-11-01,stated end date,5.0,False,,,,False,,,NOR
+not_due,767919-2024,2024-12-16,Vefsn Municipality,Vefsn kommune - Framework agreement electric power 2025 - 2027 with an option for 2028.,09310000,2028-12-31,stated end date,3.0,False,,,,False,,,NOR
+not_due,735536-2024,2024-12-03,Stiftelsen Tradebroker,Fuel - Card products,30163100,2027-12-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,180636-2025,2025-03-20,Direktoratet for samfunnssikkerhet og beredskap (DSB),Framework agreement for uniforms for the Norwegian Civil Defence.,18130000,2029-02-17,stated end date,6.0,False,,,,False,,,NOR
+not_due,757960-2025,2025-11-14,Ringerike Kommune,Prequalification - Procurement of an IAM system (stage 1).,72260000,2035-10-01,stated end date,2.0,False,,,,False,,,NOR
+not_due,439960-2025,2025-07-07,Universitetet i Oslo,Confocal microscope for The Faculty of Medicine,38510000,2030-07-03,start + duration,3.0,False,,,,False,,,NOR
+not_due,783582-2025,2025-11-26,NORCE Research AS,25-0067 - Consulting services for corporate governance,79400000,2029-10-31,start + duration,,False,,,,False,,,NOR
+not_due,272863-2025,2025-04-28,Arendal kommune,Main bank agreements - Arendal and Grimstad 2025,66100000,2029-10-31,stated end date,,False,,,,False,,,NOR
+not_due,117982-2025,2025-02-21,Bærum kommune,Framework agreement - Consultant engineer for fire (RIBr),71310000,2029-02-16,stated end date,,True,765873-2026,2026-11-04,"Framework agreement with several tenderers for consulting engineer services in heating, ventilation and sanitary engineering (RIV)",False,338.0,621.0,NOR
+not_due,747641-2024,2024-12-06,Norsk Helsenett SF,24/01139 Instrument for extraction of DNA/RNA from viruses with consumables and service - FHI,38437000,2028-11-30,stated end date,3.0,False,,,,False,,,NOR
+not_due,601232-2025,2025-09-15,OFA IKS,Service concession for providing user controlled personal assistance (BPA) in Kvinesdal municipality.,85000000,2030-09-01,start + duration,,True,363440-2026,2026-05-28,Service concession for providing user controlled personal assistance (BPA) in Grimstad municipality.,False,178.0,255.0,NOR
+not_due,520462-2025,2025-08-08,GKI Grenlandskommunenes Innkjøpsenhet,"Framework agreement for consultancy services, planning and building applications.",75100000,2029-08-01,start + duration,,False,,,,False,,,NOR
+not_due,576915-2025,2025-09-04,Politiets fellestjenester,Procurement of media monitoring,92400000,2028-09-01,start + duration,3.0,False,,,,False,,,NOR
+not_due,312563-2025,2025-05-15,Statens vegvesen,Registration system for employees ́ ownership interests and positions.,48170000,2031-05-09,start + duration,3.0,False,,,,False,,,NOR
+not_due,303183-2024,2024-05-23,Skyss,"Public transport services in Nordfjord, Hardanger-Voss and Modalen-Vaksdal.",60000000,2035-06-19,stated end date,5.0,False,,,,False,,,NOR
+not_due,741228-2023,2023-12-06,Tromsø kommune,Banking,66000000,2028-05-31,stated end date,,False,,,,False,,,NOR
+not_due,641597-2025,2025-10-01,Høgskolen i Østfold,"Framework agreement for coffee machines, water dispensers and the accompanying consumables",15000000,2028-09-08,start + duration,4.0,False,,,,False,,,NOR
+not_due,196295-2025,2025-03-27,Tromsø kommune,New Tromsøhall - partnering contract,45000000,2028-12-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,43749-2025,2025-01-22,Bane NOR SF,Construction Manager,71000000,2027-12-31,stated end date,9.0,False,,,,False,,,NOR
+not_due,409794-2025,2025-06-25,Bergen kommune - Innkjøp konsern,IK-EEA 049-2025 Assistance with the development and management of automated work processes,72600000,2031-06-02,stated end date,,False,,,,False,,,NOR
+not_due,631804-2025,2025-09-26,KRISTIANSAND KOMMUNE,Framework agreement - Taxi services,60120000,2029-09-23,start + duration,2.0,False,,,,False,,,NOR
+not_due,741472-2025,2025-11-07,Stiftelsen Tradebroker,Flights,60400000,2029-06-30,stated end date,,False,,,,False,,,NOR
+not_due,348862-2025,2025-05-30,Norges Handelshøyskole,Cleaning services for The Norwegian School of Economics and Business Administration.,90911000,2031-07-31,stated end date,,False,,,,False,,,NOR
+not_due,587122-2025,2025-09-09,Asker kommune,Telephony services - Subscriptions and calls/data for landlines and mobile telephones.,64200000,2028-12-14,stated end date,2.0,False,,,,False,,,NOR
+not_due,57637-2025,2025-01-28,Direktoratet for samfunnssikkerhet og beredskap (DSB),Framework agreement for tools,44500000,2029-03-17,stated end date,0.0,False,,,,False,,,NOR
+not_due,390749-2025,2025-06-17,Lørenskog kommune,Parking charges,63712400,2031-06-11,start + duration,3.0,False,,,,False,,,NOR
+not_due,766670-2024,2024-12-16,Alstahaug Municipality,Alstahaug Municipality- Framework agreement electric power 2025 - 2027,09310000,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,177423-2025,2025-03-19,Øvre Romerike Innkjøpssamarbeid,Farm and activity offers,85312400,2028-07-31,stated end date,5.0,False,,,,False,,,NOR
+not_due,720472-2025,2025-10-31,Statens vegvesen,9382 Operational contract ferry quays south of Stad 2026-2031,50230000,2031-03-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,654238-2025,2025-10-07,SYKEHUSINNKJØP HF,Ultrasound apparatuses for the gyn and maternity ward at Innlandet Hospital.,33112200,2035-09-22,start + duration,,True,62877-2026,2026-01-28,Ultrasound apparatuses BDS for Sykehuset Innlandet HF,False,58.0,113.0,NOR
+not_due,69567-2025,2025-01-31,SYKEHUSINNKJØP HF,"Framework agreement for project and construction management (PL and BL), Helse Fonna HF",71540000,2028-11-01,stated end date,,False,,,,False,,,NOR
+not_due,206297-2024,2024-04-08,Bane NOR S,LED in main signal,34942000,2029-02-27,stated end date,1.0,False,,,,False,,,NOR
+not_due,81994-2025,2025-02-06,Lier Kommune,Procurement of a new track machine for Lier municipality.,34143000,2029-12-01,stated end date,2.0,False,,,,False,,,NOR
+not_due,724364-2025,2025-11-03,IKT Nordhordland kommunalt oppgåvefellesskap,Nursery administrative professional system,48000000,2033-10-14,start + duration,3.0,False,,,,False,,,NOR
+not_due,598800-2025,2025-09-12,Birkenes kommune,Framework agreement for winter maintenance for area 4 in Birkenes municipality.,90620000,2031-04-15,stated end date,1.0,False,,,,False,,,NOR
+not_due,62242-2025,2025-01-29,Statens vegvesen,Purchase of inspection services for steel work national road 555 New Sotrabru,71631450,2028-06-30,stated end date,4.0,True,459595-2026,2026-07-03,National road 555 New Sotra bridge - Procurement of inspection services for steel work.,False,214.0,520.0,NOR
+not_due,228106-2025,2025-04-09,Bærum kommune,Framework agreement for annual inspections of playground equipment,50870000,2029-03-31,stated end date,3.0,True,461580-2026,2026-07-06,Framework agreement for maintenance services of playground equipment.,False,217.0,453.0,NOR
+not_due,525575-2024,2024-09-02,Sandefjord Lufthavn AS,Parking services at Torp,63712400,2032-12-31,stated end date,,False,,,,False,,,NOR
+not_due,783848-2025,2025-11-26,Bodø Kommune,2025/5045 - Delivery of flowers,03121200,2029-11-16,start + duration,2.0,False,,,,False,,,NOR
+not_due,529034-2025,2025-08-13,SYKEHUSINNKJØP HF,Capsule dose copy Health Mid-Norway,33168000,2029-08-01,start + duration,3.0,True,110339-2026,2026-02-16,Stapling and laparoscopy for the health authorities in Helse Midt-Norway,False,77.0,187.0,NOR
+not_due,176605-2025,2025-03-19,Vestfold fylkeskommune,3953 Vestfold south greenery 2025-2030,77310000,2030-08-31,stated end date,5.0,False,,,,False,,,NOR
+not_due,563595-2025,2025-08-29,"Anskaffelser i Akershus, Buskerud og Østfold KO","Framework agreement for bio-fuel oil, tiles and wood pellets for heating installations",09134230,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,723049-2025,2025-10-31,OsloMet - storbyuniversitetet,Cleaning services Campus Pilestredet,90900000,2031-10-20,start + duration,,False,,,,False,,,NOR
+not_due,408072-2025,2025-06-25,Gran Kommune,Competition - Contract for license partnerships - Microsoft licences etc.,72000000,2035-06-16,stated end date,,False,,,,False,,,NOR
+not_due,702957-2025,2025-10-24,Bergen kommune - Etat for bygg og eiendom,R0005EBE - Framework agreement inspection of fasteners,71000000,2029-09-19,start + duration,1.0,False,,,,False,,,NOR
+not_due,792441-2025,2025-11-28,SYKEHUSINNKJØP HF,Competition: Hernia mesh and fixation for the hospitals in Helse Sør-Øst (the south-east healthregion),33140000,2030-01-27,stated end date,6.0,False,,,,False,,,NOR
+not_due,673703-2025,2025-10-14,BIR AS,A. Transport of food waste from Lønningshaugen 6-12 (Bergen municipality) to Bjørkemoen 44 (Voss municipality). B. Transport of various waste from Bjørkemoen 44 and 60 to various reception facilities in Bergen and,90512000,2032-10-09,start + duration,,False,,,,False,,,NOR
+not_due,441916-2025,2025-07-08,Ålesund kommune v/Vann og avløp,E63 Machine and process 2 Transfer facility (Kongshaugen),45000000,2028-03-02,stated end date,4.0,True,59092-2026,2026-01-27,E64 Machine and process 3 – The transfer plant (Konghaugen reindeer treatment plant),False,57.0,203.0,NOR
+not_due,514902-2025,2025-08-06,Ruter AS,Procurement of an HR system,72000000,2028-07-31,stated end date,5.0,False,,,,False,,,NOR
+not_due,697003-2025,2025-10-22,Forsvarsbygg,Competition R01774 - Consultancy services Indoor climate factors,71600000,2029-09-23,start + duration,2.0,False,,,,False,,,NOR
+not_due,363868-2025,2025-06-05,Statsforvalterens fellestjenester,Procurement of a tool for competence management and employee follow-up.,72000000,2028-05-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,749245-2025,2025-11-12,Øygarden kommune,Framework agreement for the purchase of IT equipment,30000000,2029-10-24,stated end date,5.0,False,,,,False,,,NOR
+not_due,64448-2025,2025-01-30,Orkland Kommune,Veterinary duty services,77000000,2028-01-01,stated end date,3.0,False,,,,False,,,NOR
+not_due,720337-2024,2024-11-26,VÅLER KOMMUNE,Summer maintenance of municipal roads in Åsnes and Våler municipalities 2024-2028,63712200,2028-12-31,years in title,,False,,,,False,,,NOR
+not_due,392784-2025,2025-06-18,INNOVASJON NORGE,Framework agreement for the purchase of media agency services.,79340000,2029-02-20,stated end date,4.0,False,,,,False,,,NOR
+not_due,232722-2025,2025-04-10,Direktoratet for samfunnssikkerhet og beredskap (DSB),Tube management system for use at the Fire and Rescue School - 2nd time notice.,42990000,2035-03-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,585734-2025,2025-09-08,Norges miljø- og biovitenskapelige universitet,Graphic services,79000000,2029-09-05,start + duration,12.0,False,,,,False,,,NOR
+not_due,611551-2025,2025-09-18,Universitetet i Stavanger,Chemicals,24000000,2029-09-08,start + duration,,False,,,,False,,,NOR
+not_due,340096-2024,2024-06-10,Romsdalshalvøya Interkommunale Renovasjonsselskap IKS (RIR),Sludge tender RIR,90460000,2027-12-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,363338-2025,2025-06-05,Oslo kommune v/ Fornebubanen,Skøyen Station (K10),45000000,2029-06-20,stated end date,5.0,False,,,,False,,,NOR
+not_due,221040-2025,2025-04-07,Asker kommune,(24314) Island Renovation,90000000,2029-10-15,stated end date,,False,,,,False,,,NOR
+not_due,359572-2025,2025-06-04,FORSVARSMATERIELL,Security guard services,79713000,2029-06-17,stated end date,1.0,False,,,,False,,,NOR
+not_due,781977-2025,2025-11-25,Tvedestrand kommune,Framework agreement for plumbing services for Tvedestrand municipality.,50000000,2029-11-21,start + duration,,False,,,,False,,,NOR
+not_due,678354-2025,2025-10-15,Nye Veier,Framework agreement for vehicle leasing.,66114000,2029-10-10,start + duration,2.0,False,,,,False,,,NOR
+not_due,344859-2025,2025-05-28,Akershus kollektivterminaler,Rights to dissemination of advertising for Vaterland Bussterminal AS,79341500,2030-12-31,stated end date,,False,,,,False,,,NOR
+not_due,355244-2025,2025-06-02,Stiftelsen Tradebroker,Workwear and protective equipment,18100000,2028-06-30,stated end date,6.0,False,,,,False,,,NOR
+not_due,639691-2025,2025-10-01,Regionalt Innkjøp i Kongsvingerregionen,Tradesman services - ventilation - for the municipalities in the Kongsvinger region 2025-2029,50000000,2029-09-23,start + duration,4.0,False,,,,False,,,NOR
+not_due,382908-2025,2025-06-13,Hol kommune,Winter maintenance,90620000,2028-07-03,stated end date,,False,,,,False,,,NOR
+not_due,679197-2025,2025-10-15,"Anskaffelser i Akershus, Buskerud og Østfold KO",Telephony and data traffic - Framework agreement,64200000,2031-05-31,stated end date,4.0,False,,,,False,,,NOR
+not_due,452234-2025,2025-07-11,Forsvaret v/Forsvarets logistikkorganisasjon,2024005755 - Framework agreement workshop chemicals with associated services.,24320000,2030-04-03,start + duration,,False,,,,False,,,NOR
+not_due,26205-2025,2025-01-15,Namsos Kommune,Sales and licence inspection services.,75240000,2028-12-31,stated end date,,False,,,,False,,,NOR
+not_due,580499-2025,2025-09-05,Tromsø kommune,Snow clearing Tromsø Harbour - The area down town (small machinery and shovelling of hands),90620000,2028-05-14,stated end date,,True,64454-2026,2026-01-29,"Snow clearing of area 0126 Kvaløysletta south, Kaldfjorden and Hakøya - roads",False,59.0,146.0,NOR
+not_due,409435-2025,2025-06-25,NORGES BANK,AI Specialized Consultancy Services,72220000,2029-05-15,start + duration,,True,112777-2026,2026-02-17,SimCorp Consultancy Services,False,78.0,237.0,NOR
+not_due,108067-2025,2025-02-18,Stavanger kommune,Control of sprinkler installations,50000000,2029-02-23,stated end date,1.0,False,,,,False,,,NOR
+not_due,638524-2025,2025-09-30,REMIDT IKS,"Framework agreement, procurement of biogas driven refuse collection vehicles 2025",34144512,2030-09-01,stated end date,1.0,False,,,,False,,,NOR
+not_due,194019-2025,2025-03-26,Oppdal Kommune,Legal services - Oppdal kommune,75231000,2028-04-30,stated end date,,False,,,,False,,,NOR
+not_due,1964-2025,2025-01-03,Gran Kommune,756 SLMS - K101 Turnkey contract with interaction.,45000000,2028-09-30,stated end date,5.0,False,,,,False,,,NOR
+not_due,447327-2025,2025-07-09,Oslo kommune v/ Vann- og avløpsetaten,"Procurement of electric goods vans with a payload of approx. 1,000 kg (seven items)",34115000,2034-06-03,start + duration,,False,,,,False,,,NOR
+not_due,717202-2025,2025-10-30,FORSVARSMATERIELL,"Contract award notice - Procurement of woollen clothing, sub-area 3.",18000000,2028-04-10,stated end date,5.0,False,,,,False,,,NOR
+not_due,83058-2025,2025-02-06,Innkjøpsservice Advokatfirma AS,"Frozen fish, cooperating municipalities",15200000,2029-02-16,stated end date,0.0,False,,,,False,,,NOR
+not_due,542232-2025,2025-08-20,Statens vegvesen,Framework agreement for the procurement of electrical boards and cupboards for ATK,44316400,2028-08-13,start + duration,1.0,False,,,,False,,,NOR
+not_due,128912-2025,2025-02-26,"Anskaffelser i Akershus, Buskerud og Østfold KO",Administration of Privileged Accesses (PAM),48000000,2028-02-23,stated end date,3.0,False,,,,False,,,NOR
+not_due,38971-2024,2024-01-19,Innkjøpsservice Advokatfirma AS,Medical aids for the cooperating municipalities.,33000000,2028-02-29,stated end date,,False,,,,False,,,NOR
+not_due,530611-2025,2025-08-13,Departementenes sikkerhets- og serviceorganisasjon,Framework agreement for the procurement of institutional kitchen equipment and service,39312200,2029-08-05,start + duration,,False,,,,False,,,NOR
+not_due,746096-2025,2025-11-11,Farsund kommune,Winter operations - snow clearing and clearing on municipal roads,90620000,2031-10-07,start + duration,0.0,False,,,,False,,,NOR
+not_due,682933-2024,2024-11-08,The Norwegian Directorate of Immigration,Reception centre for unaccompanied minor asylum seekers in the Northern Region of Norway,85320000,2029-12-01,stated end date,,False,,,,False,,,NOR
+not_due,603075-2024,2024-10-07,Levanger Kommune,Winter maintenance Levanger municipality - 2024/2025 to 2027/2028,90620000,2028-07-01,stated end date,,False,,,,False,,,NOR
+not_due,718441-2025,2025-10-30,Registerenheten i Brønnøysund,"Framework agreement, competence development programme for IT employees",80533000,2029-11-01,stated end date,,False,,,,False,,,NOR
+not_due,661723-2024,2024-10-30,Statens vegvesen,Hire of office barracks Liamyrane-Røldal,71500000,2032-09-30,stated end date,2.0,False,,,,False,,,NOR
+not_due,715196-2024,2024-11-22,Vestfold Avfall og Ressurs AS,Municipal waste collection Vesar,90511000,2032-08-31,stated end date,3.0,True,633024-2026,2026-09-15,Transport and treatment of residue waste Vesar,False,288.0,662.0,NOR
+not_due,214999-2025,2025-04-03,FORSVARSMATERIELL,Procurement of consultancy services - Project Manager for the ULA project.,72224000,2029-04-01,stated end date,1.0,True,130268-2026,2026-02-24,Project Coordinator MIME,False,85.0,327.0,NOR
+not_due,359495-2025,2025-06-04,AVINOR AS,Avinor AS - T-192496 - Strategic consultancy and analysis services,79000000,2029-08-31,stated end date,,False,,,,False,,,NOR
+not_due,528008-2024,2024-09-03,Stryn kommune,Winter maintenance 2024-2029,90620000,2029-04-14,stated end date,,False,,,,False,,,NOR
+not_due,212429-2025,2025-04-02,Trøndelag fylkeskommune,Operations contract road 5002 Hitra 2025-2030 Trøndelag County,45233141,2030-08-30,stated end date,,True,803982-2025,2025-12-04,Operational contract road 5008 Steinkjer 2026 - 2031 Trøndelag County.,False,3.0,246.0,NOR
+not_due,89967-2025,2025-02-10,Agder kollektivtrafikk AS,"Bus services in Flekkefjord, Kvinesdal and Sirdal 2026",60000000,2029-12-30,stated end date,3.0,False,,,,False,,,NOR
+not_due,606764-2025,2025-09-17,Lillehammer Kommune,Framework agreement for pharmaceuticals multi-dose and pharmaceutical inspection.,33000000,2029-08-27,start + duration,2.0,False,,,,False,,,NOR
+not_due,554832-2025,2025-08-26,Farsund kommune,"Framework agreement, purchase of building materials, work clothes, protective equipment and tools.",44100000,2029-06-27,start + duration,2.0,False,,,,False,,,NOR
+not_due,769361-2025,2025-11-20,Sandnes kommune,Framework agreement for independent financial adviser,66171000,2029-11-01,start + duration,4.0,False,,,,False,,,NOR
+not_due,442607-2025,2025-07-08,Vestland fylkeskommune,Procurement of auditing services for audits.,79200000,2029-06-30,stated end date,2.0,False,,,,False,,,NOR
+not_due,544219-2025,2025-08-20,Nye Veier,Framework agreement cleaning services,90910000,2029-08-11,start + duration,5.0,False,,,,False,,,NOR
+not_due,361886-2025,2025-06-04,Nesodden kommune,"Renovation of Nesoddtangen primary school and a new multi-purpose hall, partnering contract",45000000,2028-11-30,stated end date,,False,,,,False,,,NOR
+not_due,648663-2025,2025-10-03,Skyss,"QUALIFICATION - Operation of the boat routes between Bergen, Nordfjord, Sogn og Flåm.",60600000,2029-12-01,stated end date,2.0,True,451457-2026,2026-07-01,QUALIFICATION - Operation of boat route Sunnhordland,False,212.0,271.0,NOR
+not_due,707114-2025,2025-10-27,SYKEHUSINNKJØP HF,Products for cultivation of cells to the health authorities in Helse Sør-Øst and the Norwegian Institute of Public Health,38000000,2029-10-27,start + duration,0.0,True,794258-2025,2025-12-01,Laboratory freezers for the health companies in Helse Sør-Øst and the Norwegian Institute of Public Health - Part 2.,False,0.0,35.0,NOR
+not_due,256261-2024,2024-04-30,Statens vegvesen,"Main Inspection Bridge 2024-2027 area north, mid, west and south",71631450,2027-12-31,years in title,5.0,False,,,,False,,,NOR
+not_due,582248-2025,2025-09-05,IKT Nordhordland kommunalt oppgåvefellesskap,"Delivery of copy, print out and scanning as a service.",30121100,2031-08-01,start + duration,2.0,False,,,,False,,,NOR
+not_due,313125-2025,2025-05-15,Norsk Tipping AS,Consultancy broker services for Norsk Tipping.,72220000,2029-09-30,stated end date,,False,,,,False,,,NOR
+not_due,790605-2025,2025-11-28,Helse Sør-Øst RHF,Prequalification Contract 2021 Framework and sealed building MNO - New Rikshospitalet,45215100,2029-06-19,start + duration,5.0,True,109154-2026,2026-02-16,Prequalification Contract 2612 Building J Roof and facade - New Rikshospitalet,False,77.0,80.0,NOR
+not_due,713220-2025,2025-10-29,Statens vegvesen,"Establishment, operation and maintenance of a 24 hour resting place for heavy transport along the E6/E45 in Alta.",70000000,2037-10-22,start + duration,1.0,True,416611-2026,2026-06-17,"Establishment, operation and maintenance of 24 hour resting place along the E6 Oslo-Moss",False,198.0,231.0,NOR
+not_due,715831-2024,2024-11-25,Overhalla Kommune,2024 - Framework agreement for the procurement of wood pellets for bio-fuel systems.,09111400,2028-12-31,stated end date,,False,,,,False,,,NOR
+not_due,218215-2025,2025-04-04,Kongsvinger Kommune,Temporary staff services within health for municipalities in the Kongsvinger region 2025 - 2029.,85141200,2029-04-15,stated end date,26.0,True,333155-2026,2026-05-15,24 hour health and care services for the municipalities in Kongsvinger region.,False,165.0,406.0,NOR
+not_due,548674-2025,2025-08-22,Stiftelsen Tradebroker,Procurement of electricity/electricity and accompanying services 2025,09310000,2028-08-21,start + duration,,False,,,,False,,,NOR
+not_due,73960-2024,2024-02-05,Innkjøpsservice Advokatfirma AS,Fuel over pumps and car accessories,09000000,2028-02-04,stated end date,,False,,,,False,,,NOR
+not_due,488381-2024,2024-08-13,Innkjøpsservice Advokatfirma AS,Fauske kommune transport services,60000000,2028-12-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,770669-2025,2025-11-20,Fiskeridirektoratet,Hire and maintenance of Microsoft licences,72267100,2028-12-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,394484-2025,2025-06-18,Øygarden Vatn Avløp og Renovasjon AS,Receipt and treatment of residue waste and food waste ØyVAR,90510000,2028-09-30,stated end date,2.0,False,,,,False,,,NOR
+not_due,620184-2025,2025-09-23,Miljødirektoratet,Marine Nature Map,71354000,2027-12-10,stated end date,2.0,False,,,,False,,,NOR
+not_due,791046-2025,2025-11-28,SYKEHUSINNKJØP HF,Laboratory freezers for the health companies in Helse Sør-Øst and the Norwegian Institute of Public Health - New notice.,38000000,2029-10-24,start + duration,2.0,True,794258-2025,2025-12-01,Laboratory freezers for the health companies in Helse Sør-Øst and the Norwegian Institute of Public Health - Part 2.,False,0.0,3.0,NOR
+not_due,621087-2025,2025-09-23,STATSBYGG,2024/5267 - Consultancy services for migration to and operational services for Oracle Cloud Infrastructure,72220000,2027-12-19,start + duration,3.0,False,,,,False,,,NOR
+not_due,641539-2025,2025-10-01,KONGSBERG KOMMUNE,Winter operations on municipal roads In Kongsberg municipality,90620000,2028-09-29,start + duration,,False,,,,False,,,NOR
+not_due,446090-2025,2025-07-09,Sandnes kommune,Procurement of an electronic locking system (e-Locking),44521120,2028-06-29,start + duration,,False,,,,False,,,NOR
+not_due,466931-2025,2025-07-17,STATSBYGG,"1148704 NTNU campus collection BUT consultancy services, Contract consultant/procurement resource.",79418000,2030-07-15,start + duration,3.0,False,,,,False,,,NOR
+not_due,576864-2024,2024-09-25,Romerike Avfallsforedling IKS,ERP system,48000000,2031-08-05,stated end date,5.0,False,,,,False,,,NOR
+not_due,145209-2025,2025-03-05,Utlendingsdirektoratet,Security guard services UDI ́s main office Valle and Landinfo ́s premises Oslo,79713000,2031-02-28,stated end date,2.0,False,,,,False,,,NOR
+not_due,738876-2025,2025-11-07,Asker kommune,(25126) Skogsborg - VEAS - E02 Ground work and external pipeline network,45000000,2028-05-06,start + duration,,False,,,,False,,,NOR
+not_due,508578-2025,2025-08-04,Namsos Kommune,"Project manager, architect and consultancy services for the new health building.",71530000,2030-12-31,stated end date,17.0,False,,,,False,,,NOR
+not_due,541601-2024,2024-09-10,SYKEHUSINNKJØP HF,"Framework agreements for consultant engineers for construction (RIB), and consulting engineer for heating, ventilation and sanitary installations; HVAC (RIV), Helse Bergen HF",71300000,2028-11-01,stated end date,8.0,False,,,,False,,,NOR
+not_due,629335-2024,2024-10-17,Norsk Polarinstitutt,Analyses of environmental toxins,71620000,2028-09-15,stated end date,,False,,,,False,,,NOR
+not_due,782935-2024,2024-12-20,Norsk Tipping AS,Oracle Exadata,48000000,2029-02-28,stated end date,,False,,,,False,,,NOR
+not_due,512222-2025,2025-08-05,Namsos Kommune,Medicines 2025,33000000,2029-04-30,stated end date,1.0,False,,,,False,,,NOR
+not_due,526062-2025,2025-08-12,Oslo kommune v/ Utdanningsetaten,03-UDE-2025 Simulators for sailors and ship mechanics (1),34930000,2028-07-03,start + duration,3.0,False,,,,False,,,NOR
+not_due,360965-2024,2024-06-19,KRISTIANSAND KOMMUNE,Framework agreement - Books for the Public Library and the school libraries in Kristiansand.,22113000,2028-05-27,stated end date,1.0,False,,,,False,,,NOR
+not_due,567937-2025,2025-09-01,VOIS - Vestfold Offentlige Innkjøpssamarbeid,VOIS - Mobile telephones and mobile accessories.,32250000,2029-08-14,start + duration,4.0,False,,,,False,,,NOR
+not_due,284526-2024,2024-05-14,Vestland fylkeskommune,Management audit for Vestland County.,79200000,2028-06-29,stated end date,3.0,False,,,,False,,,NOR
+not_due,634283-2024,2024-10-21,ARBEIDS- OG VELFERDSETATEN,Procurement - Job seeker course Vestland,85312300,2028-10-31,stated end date,5.0,False,,,,False,,,NOR
+not_due,30505-2025,2025-01-16,Havforskningsinstituttet,24/00445 Multi-year contract hire vessel Herring marking 2025 - 2028.,60650000,2028-12-31,years in title,1.0,True,434576-2026,2026-06-25,Hire vessel for quantity estimation of NVG herring 2027-2028,False,206.0,525.0,NOR
+not_due,374196-2025,2025-06-11,Kultur- og likestillingsdepartementet,Attitude survey on ethnic and religious minorities 2025-2027,73200000,2027-12-01,stated end date,1.0,False,,,,False,,,NOR
+not_due,767770-2025,2025-11-19,Bane NOR SF,RA Building and Construction Region North 2026 TED,45000000,2027-12-31,stated end date,,True,103754-2026,2026-02-13,NEW RA building and constructions Region North and Mid,False,74.0,86.0,NOR
+not_due,25954-2025,2025-01-15,Nord-Odal Kommune,Laundry services for Nord-Odal municipality - 2024,98310000,2028-12-31,stated end date,,False,,,,False,,,NOR
+not_due,653978-2025,2025-10-06,Oslo kommune v/ Oslobygg KF,Procurement of a turnkey contract Ellingsrudåsen school,45000000,2028-07-03,stated end date,,True,76637-2026,2026-02-03,Procurement of a turnkey contract Hellerud VGS - renovation,False,64.0,120.0,NOR
+not_due,501235-2025,2025-07-31,Senja kommune,Hire/operational leasing of vehicles - 2 sub-contracts.,34100000,2029-06-30,start + duration,4.0,True,40127-2026,2026-01-20,Hire/operational leasing of electric passenger cars/SUV,False,50.0,173.0,NOR
+not_due,346181-2025,2025-05-28,Statens vegvesen,E6 Megården - Sommerset,45000000,2031-06-01,stated end date,,False,,,,False,,,NOR
+not_due,701791-2025,2025-10-23,Fiskeridirektoratet,Procurement of internal auditing services.,79212200,2029-10-17,start + duration,4.0,False,,,,False,,,NOR
+not_due,414766-2024,2024-07-11,NTNU,Framework agreement fittings and small drilling tubing systems,38000000,2028-07-31,stated end date,,False,,,,False,,,NOR
+not_due,240742-2025,2025-04-14,Øvre Romerike Innkjøpssamarbeid,The transport and spreading of biomass for Ullensaker,90513700,2028-04-13,stated end date,2.0,True,389410-2026,2026-06-08,Transport and spreading of biomass Bårlidalen Eidsvoll,False,189.0,420.0,NOR
+not_due,407993-2025,2025-06-25,NORSK UTENRIKSPOLITISK INSTITUTT,Cleaning services,90900000,2028-09-30,stated end date,,False,,,,False,,,NOR
+not_due,710964-2025,2025-10-28,Ruter AS,Procurement of a document handling system.,72000000,2028-10-19,stated end date,,False,,,,False,,,NOR
+not_due,731295-2025,2025-11-05,NORDRE FOLLO KOMMUNE,White goods and small electrical appliances,39000000,2029-10-14,start + duration,1.0,False,,,,False,,,NOR
+not_due,237997-2025,2025-04-11,Alver kommune,"2023/8974 Framework agreement for engineering design and consultancy services for roads, lakes and sewage.",71800000,2028-12-15,stated end date,13.0,False,,,,False,,,NOR
+not_due,363812-2025,2025-06-05,Norsk Helsenett SF,25-00829 Consultancy services - International Nuclear Security - DSA,73200000,2029-05-01,stated end date,4.0,False,,,,False,,,NOR
+not_due,110155-2025,2025-02-19,Statens vegvesen,9108 Hedmark 2025-2030,63712200,2030-08-30,stated end date,9.0,True,846725-2025,2025-12-19,Asphalt contract 34-2026-02 Hedmark,False,18.0,303.0,NOR
+not_due,614073-2024,2024-10-11,Oslo kommune v/ Vann- og avløpsetaten,Collection and disposal of sand and grit,90500000,2028-01-06,stated end date,1.0,False,,,,False,,,NOR
+not_due,524037-2025,2025-08-11,Sunnhordland Innkjøpsforum v/ Stord kommune,Framework agreement for electrical installations and materials.,51110000,2029-08-01,start + duration,2.0,False,,,,False,,,NOR
+not_due,696112-2025,2025-10-22,SYKEHUSINNKJØP HF,Instruments and consumables for analysing glucose close to the patient.,38000000,2031-09-02,start + duration,2.0,False,,,,False,,,NOR
+not_due,763260-2025,2025-11-18,Hattfjelldal kommune,Hattfjelldal municipality - Framework agreement electric power delivery 2026 - 2028.,09310000,2028-12-31,stated end date,,False,,,,False,,,NOR
+not_due,218377-2025,2025-04-04,Dalane Miljøverk AS,Container transport DIM,90512000,2029-12-31,stated end date,1.0,True,133577-2026,2026-02-25,Collection and transport of sludge - Dalane Miljøverk,False,86.0,327.0,NOR
+not_due,653409-2025,2025-10-06,Helse Sør-Øst RHF,Prequalification Contract 3611 Ventilation Somatics Base/HSI - New Aker,45300000,2031-07-01,stated end date,3.0,True,775625-2026,2026-11-09,Prequalification Contract 3612 Ventilation somatics high-rises - New Aker,False,343.0,399.0,NOR
+not_due,722667-2025,2025-10-31,INNLANDET FYLKESKOMMUNE,Total contract bridge 2025,45000000,2028-11-29,start + duration,6.0,False,,,,False,,,NOR
+not_due,764434-2025,2025-11-18,Vestland fylkeskommune,Framework agreement minor road measures Nordhordland 2026-2030,45000000,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,265218-2025,2025-04-24,Rogaland teater AS,Cleaning services,90910000,2029-07-01,stated end date,2.0,False,,,,False,,,NOR
+not_due,212642-2025,2025-04-02,Vestby kommune,Industrial sanitation,90000000,2029-03-27,stated end date,,False,,,,False,,,NOR
+not_due,634855-2025,2025-09-29,Møre og Romsdal Fylkeskommune,2025-032 Cleaning Services Campus Kristiansund,90919000,2029-10-06,stated end date,5.0,False,,,,False,,,NOR
+not_due,301641-2025,2025-05-13,Det Norske Teatret,Operation of restaurant/bar/canteen and catering at Det Norske Teatret,55300000,2028-08-04,stated end date,,False,,,,False,,,NOR
+not_due,541042-2024,2024-09-09,Norges vassdrags- og energidirektorat (NVE),Review of protected waterways,79400000,2027-12-31,stated end date,3.0,False,,,,False,,,NOR
+not_due,782943-2025,2025-11-26,Helse Sør-Øst RHF,Prequalification Contract 4011 Electro Somatics base - New Aker,45315100,2031-12-31,stated end date,5.0,True,185598-2026,2026-03-18,Prequalification Contract 4401 Lighting Equipment - New Aker,False,107.0,112.0,NOR
+not_due,412845-2025,2025-06-26,Stange kommune,"25/465 Glazier services, including the procurement of glass and panes.",50700000,2029-04-30,stated end date,1.0,False,,,,False,,,NOR
+not_due,682693-2025,2025-10-16,Statens innkjøpssenter v/DFØ,Cloud infrastructure and platform services (CIPS),72000000,2029-09-12,start + duration,4.0,False,,,,False,,,NOR
+not_due,758754-2025,2025-11-17,"Anskaffelser i Akershus, Buskerud og Østfold KO",Procurement of e-books and e-audiobooks.,72000000,2029-10-31,stated end date,1.0,False,,,,False,,,NOR
+not_due,371662-2024,2024-06-24,Miljødirektoratet,Monitoring of flashing crayfish and spreading of signal crayps 2024 - 2029,90721700,2029-12-31,years in title,1.0,False,,,,False,,,NOR
+not_due,597578-2025,2025-09-12,STATSBYGG,Framework agreement for indoor climate testing for royal properties.,71621000,2029-09-01,start + duration,3.0,False,,,,False,,,NOR
+not_due,690308-2025,2025-10-20,KRISTIANSAND KOMMUNE,Framework agreement: Film and video production services,92111000,2029-08-31,stated end date,7.0,False,,,,False,,,NOR
+not_due,717034-2025,2025-10-30,Norsk Tipping AS,Consultancy services for stand-by and strategic communication consulting.,79400000,2029-11-30,stated end date,4.0,False,,,,False,,,NOR
+not_due,126953-2025,2025-02-26,Vestland fylkeskommune,Framework agreement for road lighting fixtures for Vestland County.,31500000,2029-01-31,stated end date,,False,,,,False,,,NOR
+not_due,695952-2025,2025-10-22,Farsund kommune,Framework agreement water and sewage materials,44160000,2033-10-20,start + duration,2.0,False,,,,False,,,NOR
+not_due,431220-2025,2025-07-03,Energidepartementet,Analysis of crude oils and NGLs markets,79310000,2030-06-30,stated end date,2.0,False,,,,False,,,NOR
+not_due,643720-2025,2025-10-02,Sirdal kommune,Framework agreements for winter maintenance 2025 - Lot 13 Litleli,90620000,2029-06-01,stated end date,1.0,False,,,,False,,,NOR
+not_due,430508-2025,2025-07-03,Lillehammer Kommune,Framework agreement for bus transport (school swimming and touring),60140000,2029-07-02,start + duration,,False,,,,False,,,NOR
+not_due,395852-2024,2024-07-03,Oslo kommune v/ Utdanningsetaten,6-UDE-2024 - Framework agreement printed teaching aids,22111000,2028-04-30,stated end date,1.0,False,,,,False,,,NOR
+not_due,491528-2025,2025-07-28,Kragerø Kommune,Framework agreement for builder assistance,71310000,2029-05-16,start + duration,,True,594439-2026,2026-08-28,Builder assistance Kragerø reserve water supply,False,270.0,396.0,NOR
+not_due,636972-2025,2025-09-30,ARBEIDS- OG VELFERDSETATEN,Job mastering follow-up - Oslo,85312300,2030-06-30,stated end date,7.0,True,765048-2026,2026-11-04,Job mastering follow-up Nav Vest-Viken,False,338.0,400.0,NOR
+not_due,204291-2025,2025-03-31,NTNU,Drawing and document database,48000000,2027-12-31,stated end date,,False,,,,False,,,NOR
+not_due,303099-2025,2025-05-13,Norec,Procurement of a case and archive system,92512000,2029-03-25,start + duration,3.0,False,,,,False,,,NOR
+not_due,708706-2025,2025-10-27,Narvik kommune,E5 Safety Net,37400000,2029-12-31,stated end date,2.0,False,,,,False,,,NOR
+not_due,63648-2024,2024-01-31,Arkivverket,"Operational support, framework agreement",72266000,2028-01-29,stated end date,,False,,,,False,,,NOR
+not_due,241898-2024,2024-04-24,Romsdalshalvøya Interkommunale Renovasjonsselskap AS,Operation of the recycling station Rauma,90510000,2029-06-30,stated end date,1.0,False,,,,False,,,NOR
+not_due,780228-2025,2025-11-25,Stiftelsen Tradebroker,Purchase of glasses and eye examinations,33734000,2028-07-15,start + duration,,False,,,,False,,,NOR
+not_due,530746-2024,2024-09-04,Universitetet i Oslo,Procurement of sanitation services for the University of Oslo.,90500000,2028-08-01,stated end date,,False,,,,False,,,NOR
+not_due,562918-2025,2025-08-28,KRISTIANSAND KOMMUNE,Framework agreement - Ventilation filters,42913500,2029-08-31,stated end date,12.0,False,,,,False,,,NOR
+not_due,302025-2025,2025-05-13,Lier Kommune,Accounting Audit Services 2024,79210000,2031-06-30,stated end date,,False,,,,False,,,NOR
+not_due,683612-2025,2025-10-17,FORSVARSMATERIELL,Housing articles,39143112,2029-10-17,start + duration,4.0,True,24265-2026,2026-01-14,Housing articles,False,44.0,89.0,NOR
+not_due,598917-2025,2025-09-15,Bergen kommune - Etat for bygg og eiendom,K0001EBE - Procurement of a digital cleaning tool,72260000,2028-09-14,stated end date,,False,,,,False,,,NOR
+not_due,4327-2024,2024-01-03,Søndre Helgeland Miljøverk IKS,Renovasjon SHMIL,90511000,2030-09-30,stated end date,1.0,False,,,,False,,,NOR
+not_due,351526-2025,2025-06-02,NORGES BANK,Computer Assisted Translation Tool (CAT) - qualification,72260000,2029-05-12,start + duration,,False,,,,False,,,NOR
+not_due,509813-2024,2024-08-26,Trøndelag fylkeskommune,Broadband system for Trøndelag fylkeskommune 2024,72720000,2030-11-18,stated end date,2.0,False,,,,False,,,NOR
+not_due,684173-2025,2025-10-17,Jernbanedirektoratet,Maintenance agreement for the Tilde tender database.,72212600,2028-10-12,stated end date,2.0,False,,,,False,,,NOR
+not_due,100510-2025,2025-02-14,STATSBYGG,Project New Government Block - BUT category 4 - K808 - Curtains and access screening,39515000,2032-12-31,stated end date,,False,,,,False,,,NOR
+not_due,472000-2025,2025-07-18,Sarpsborg kommune,"Framework agreement - playground equipment, sports equipment, as well as furniture for parks and urban areas.",43325000,2029-06-16,start + duration,,False,,,,False,,,NOR
+not_due,577792-2025,2025-09-04,Miljødirektoratet,Production of lowland nature maps,71354100,2027-12-10,stated end date,3.0,False,,,,False,,,NOR
+not_due,728783-2025,2025-11-04,Politiets fellestjenester,Company Health Services,85147000,2028-10-27,start + duration,,False,,,,False,,,NOR
+not_due,728815-2025,2025-11-04,SYKEHUSINNKJØP HF,Corset treatment pectus carinatum to Helse Bergen,18322000,2029-11-04,start + duration,3.0,True,161449-2026,2026-03-09,Corset treatment for pectus carinatum to Helse Bergen (second publication),False,98.0,125.0,NOR
+not_due,4471-2025,2025-01-06,Harstad kommune,Electronic medication support,85140000,2028-06-17,stated end date,3.0,False,,,,False,,,NOR
+not_due,328906-2025,2025-05-21,ARBEIDS- OG VELFERDSETATEN,Follow-up: Career guidance and job search - Oslo,85312300,2030-03-31,stated end date,8.0,False,,,,False,,,NOR
+not_due,640186-2024,2024-10-22,Oslo kommune v/ Vann- og avløpsetaten,Framework agreement for the purchase of aluminium coagulants,24312123,2030-01-08,stated end date,1.0,True,4437-2026,2026-01-06,Purchase of iron sulphate,False,36.0,441.0,NOR
+not_due,414620-2025,2025-06-26,Gran Kommune,Competition - Framework agreement for asphalting services.,50000000,2029-05-19,stated end date,,False,,,,False,,,NOR
